@@ -74,7 +74,9 @@ def main():
     # ---- pipeline completo: Completion Rate, tiempo, CV
     if a.consultas or a.cv:
         from pollen_pipeline import ErrorConsulta, PollenSystem, load_image
-        data = Path(db.config["data_dir"])
+        data = Path(db.config.get("data_dir", ""))
+        if not data.is_dir():                                         # base construida en otro equipo
+            data = ROOT / "data" / "referencia"
         sys_ = PollenSystem(a.db, a.sam, a.models).cargar()
         sys_.consultar(data / meta.at[0, "rel_path"], k=1)           # calentamiento (no se mide)
         rng = np.random.default_rng(a.semilla)

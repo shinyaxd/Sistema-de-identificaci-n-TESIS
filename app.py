@@ -60,7 +60,9 @@ c2.image(r.crop, caption="Grano aislado (entrada del modelo)", use_container_wid
 st.caption(f"Tiempo total de inferencia: {r.tiempo_s:.2f} s")
 
 st.subheader(f"Top-{len(r.resultados)} candidatos")
-data_dir = Path(sis.db.config.get("data_dir", ROOT / "data" / "referencia"))
+data_dir = Path(sis.db.config.get("data_dir", ""))
+if not data_dir.is_dir():                       # la base se construyó en otro equipo: usar la carpeta local
+    data_dir = ROOT / "data" / "referencia"
 cols = st.columns(min(5, len(r.resultados)))
 for i, row in r.resultados.iterrows():
     with cols[i % len(cols)]:
