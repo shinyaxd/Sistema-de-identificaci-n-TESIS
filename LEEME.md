@@ -1,5 +1,4 @@
-# Sistema de identificación de granos de polen — código alineado con la tesis
-
+# Sistema de identificación de granos de polen
 ## Dónde poner los archivos
 Copia esta carpeta **encima de tu proyecto** (la que ya tiene `data/`, `outputs/` y `src/pollen_tools.py`).
 No se modifica `pollen_tools.py`: solo se reutilizan `sam_segmentation` y `init_sam`.
