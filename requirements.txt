@@ -14,3 +14,7 @@ segment-anything>=1.0
  
 # Interfaz
 streamlit>=1.35
+plotly>=5.18
+
+# Exportar resultados a Excel
+openpyxl>=3.1

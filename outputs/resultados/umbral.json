@@ -1,0 +1,14 @@
+{
+  "auc": 0.5318131868131868,
+  "auc_ic95": [
+    0.48854262493952405,
+    0.5764909488787385
+  ],
+  "aplicable": false,
+  "umbral_coseno": 0.6518085577788177,
+  "umbral_pct": 82.5904278889409,
+  "tpr_conocidas": 0.5384615384615384,
+  "fpr_desconocidas": 0.4707692307692308,
+  "n_conocidas": 364,
+  "n_desconocidas": 325
+}

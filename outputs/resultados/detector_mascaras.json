@@ -1,0 +1,9 @@
+{
+  "revisadas": 713,
+  "errores_manuales": 24,
+  "detectados": 8,
+  "falsos_positivos": 5,
+  "no_detectados": 16,
+  "recall_%": 33.333333333333336,
+  "precision_%": 61.53846153846154
+}

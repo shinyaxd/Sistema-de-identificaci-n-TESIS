@@ -1,0 +1,15 @@
+# Apariencia y seguridad de la app (se lee automáticamente al ejecutar streamlit run app.py)
+[client]
+toolbarMode = "minimal"        # oculta el menú de desarrollador
+showErrorDetails = false       # nunca muestra código ni trazas al usuario
+
+[browser]
+gatherUsageStats = false
+
+[server]
+maxUploadSize = 20             # MB por imagen
+address = "127.0.0.1"          # solo este equipo (RNF-07)
+
+[theme]
+base = "light"
+primaryColor = "#0072B2"

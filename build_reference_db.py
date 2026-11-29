@@ -18,11 +18,14 @@ import numpy as np
 import pandas as pd
 from PIL import Image
 
+if hasattr(sys.stdout, "reconfigure"):          # consola de Windows (cp1252) -> tildes legibles
+    sys.stdout.reconfigure(encoding="utf-8")
+
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "src"))
 
 from pollen_db import create_reference_db                                   # noqa: E402
-from pollen_pipeline import (ALLOWED_EXT, CropConfig, DinoEmbedder, MaskRules, assess_mask,  # noqa: E402
+from pollen_pipeline import (_entrada, ALLOWED_EXT, CropConfig, DinoEmbedder, MaskRules, assess_mask,  # noqa: E402
                              load_image, segmentar, sharpness, square_crop)
 from sklearn.preprocessing import StandardScaler                            # noqa: E402
 
@@ -50,6 +53,9 @@ def main():
     ap.add_argument("--excluir-auto", action="store_true", help="excluir también las máscaras sospechosas automáticas")
     ap.add_argument("--sin-mascara", action="store_true", help="NO quitar el fondo (para comparar)")
     ap.add_argument("--pooling", default="cls", choices=["cls", "mean", "cls_mean"])
+    ap.add_argument("--tamano", type=int, default=224, help="resolución del recorte y de DINOv2 (224 o 448; D16)")
+    ap.add_argument("--orientaciones", type=int, default=1, choices=[1, 4, 8],
+                    help="promediar el embedding sobre rotaciones (4) o rotaciones+reflejo (8); ver DECISIONES.md D12")
     ap.add_argument("--dino", default="facebook/dinov2-base",
                     choices=["facebook/dinov2-small", "facebook/dinov2-base"],
                     help="modelo de embeddings (decídelo con comparar_variantes.py)")
@@ -59,10 +65,9 @@ def main():
     masks_dir, audit_dir = out / "masks", out / "auditoria"
     files = sorted(p for p in data.rglob("*") if p.is_file() and p.suffix.lower() in ALLOWED_EXT)
     print(f"{len(files)} imágenes (JPG/PNG) en {data}")
-    cfg = CropConfig(apply_mask=not a.sin_mascara, pooling=a.pooling)
+    cfg = CropConfig(out_size=a.tamano, apply_mask=not a.sin_mascara, pooling=a.pooling, orientaciones=a.orientaciones)
     rules = MaskRules()
 
-    # ---- 1-3. máscaras + registro de revisión
     rows, sharp_vals = [], []
     for i, p in enumerate(files, 1):
         rel = p.relative_to(data).as_posix()
@@ -106,8 +111,8 @@ def main():
     print(f"Revisión: {int(man_err.sum())} errores manuales | {int((~rev['auto_ok']).sum())} sospechosas automáticas "
           f"| revisadas {int(rev['revision_manual'].isin(['ok', 'error']).sum())}/{len(rev)}")
 
-    # ---- 4-5. recorte + embeddings de la galería
-    emb = DinoEmbedder(model_name=a.dino, local_dir=Path(a.models) / a.dino.split("/")[-1], pooling=cfg.pooling)
+    emb = DinoEmbedder(model_name=a.dino, local_dir=Path(a.models) / a.dino.split("/")[-1], pooling=cfg.pooling,
+                       orientaciones=cfg.orientaciones, input_size=_entrada(cfg.out_size))
     keep = rev[~excl].reset_index(drop=True)
     vecs = []
     for i, r in enumerate(keep.itertuples(index=False), 1):
@@ -119,7 +124,8 @@ def main():
 
     tax = Path(a.taxonomia)
     if tax.exists():
-        keep = keep.merge(pd.read_csv(tax)[["species", "family"]].drop_duplicates("species"), on="species", how="left")
+        from pollen_eval import agregar_taxonomia
+        keep = agregar_taxonomia(keep.drop(columns=["family"], errors="ignore"), tax)
     else:
         keep["family"] = None
 

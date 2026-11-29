@@ -119,11 +119,19 @@ class ReferenceDB:
 
     @property
     def umbral_pct(self):
+        """Umbral de 'especie no registrada'. None si evaluate.py no lo validó (umbral_aplicable != True)."""
+        if str(self.config.get("umbral_aplicable", "False")) != "True":
+            return None
         return self._opt_float("umbral_pct")
 
     # ---- búsqueda
     def transform(self, vec: np.ndarray) -> np.ndarray:
         return (np.asarray(vec, dtype=np.float64) - self.mean) / self.scale
+
+    def similitudes(self, vec_raw: np.ndarray) -> np.ndarray:
+        """Coseno de la consulta con CADA imagen de la base (mismo espacio que search)."""
+        q = _l2(self.transform(vec_raw)[None]).astype(np.float32)[0]
+        return self.Xn @ q
 
     def search(self, vec_raw: np.ndarray, k: int = 5, exclude_rel_path: str | None = None,
                por_especie: bool = True) -> pd.DataFrame:

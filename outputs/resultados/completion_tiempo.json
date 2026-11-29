@@ -1,0 +1,25 @@
+{
+  "consultas": 689,
+  "completadas": 688,
+  "completion_rate_%": 99.85486211901306,
+  "tiempo_medio_s": 7.038271238082353,
+  "tiempo_de_s": 1.0699346841140283,
+  "tiempo_min_s": 5.4110887999413535,
+  "tiempo_max_s": 11.473340700031258,
+  "tiempo_p95_s": 8.016473320010117,
+  "consultas_<=5s_%": 0.0,
+  "tiempo_medio_por_etapa_s": {
+    "t_validacion": 0.7108551193320404,
+    "t_segmentacion": 5.951786793458585,
+    "t_embedding": 0.3597430792159325,
+    "t_ranking": 0.015880638515904308
+  },
+  "segmentacion_por_metodo": {
+    "sam": 684,
+    "respaldo_otsu": 4,
+    "": 1
+  },
+  "errores_por_tipo": {
+    "SEGMENTACION": 1
+  }
+}
