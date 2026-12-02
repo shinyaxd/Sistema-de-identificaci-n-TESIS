@@ -28,7 +28,6 @@ def genero(species: str) -> str:
 
 
 def listar_bases(outputs_dir: Path) -> dict[str, ReferenceDB]:
-    """Carga todas las .db válidas de la carpeta (cada una es una variante de embedding)."""
     bases = {}
     for p in sorted(Path(outputs_dir).glob("*.db")):
         try:
@@ -61,9 +60,6 @@ def matriz(db: ReferenceDB, espacio: str) -> np.ndarray:
 
 
 def vecinos(X: np.ndarray, i: int, k: int, species=None, por_especie=False):
-    """Vecinos por distancia euclidiana en el espacio elegido (sin la propia imagen).
-    Devuelve índices, distancia euclidiana y coseno.
-    Con vectores L2-normalizados: ||a-b||^2 = 2 - 2 cos(a,b) -> mismo orden que el coseno."""
     d = np.linalg.norm(X - X[i], axis=1)
     d[i] = np.inf
     Xn = _l2(X)
@@ -82,10 +78,6 @@ def vecinos(X: np.ndarray, i: int, k: int, species=None, por_especie=False):
 
 
 def angulos_locales(X: np.ndarray, i: int, idx: np.ndarray) -> np.ndarray:
-    """Ángulo (grados) de cada vecino alrededor de la consulta i.
-    Se proyectan los vectores (vecino - consulta) sobre sus 2 direcciones principales,
-    así vecinos parecidos entre sí quedan hacia el mismo lado. El RADIO se pone aparte
-    con la distancia real, por lo que el orden del ranking se respeta exactamente."""
     idx = np.asarray(idx, dtype=int)
     if len(idx) < 2:
         return np.zeros(len(idx))
@@ -96,10 +88,6 @@ def angulos_locales(X: np.ndarray, i: int, idx: np.ndarray) -> np.ndarray:
 
 
 def mapa_centrado(X: np.ndarray, i: int):
-    """Coordenadas 2D de TODAS las imágenes con la consulta i en el origen.
-    Radio = distancia euclidiana REAL a la consulta (exacta).
-    Ángulo = dirección de (x - consulta) sobre sus 2 direcciones principales (aproximada).
-    Devuelve x, y, d."""
     V = X - X[i]
     d = np.linalg.norm(V, axis=1)
     otros = np.arange(len(X)) != i
@@ -112,7 +100,6 @@ def mapa_centrado(X: np.ndarray, i: int):
 
 
 def proyectar(X: np.ndarray, metodo: str, dim: int, seed: int = 42):
-    """Devuelve coordenadas y, si es PCA, la varianza explicada total."""
     if metodo == "PCA":
         pca = PCA(n_components=dim, random_state=seed)
         P = pca.fit_transform(X)
@@ -128,9 +115,6 @@ def proyectar(X: np.ndarray, metodo: str, dim: int, seed: int = 42):
 
 
 def leave_one_out(X: np.ndarray, species: np.ndarray, ks=(1, 3, 5, 10)) -> dict:
-    """Top-k por especie y por género, igual que search(por_especie=True):
-    se excluye la consulta y se cuenta la posición de la primera especie/género correcto
-    entre candidatos únicos. Solo se evalúan consultas con >= 2 imágenes del grupo."""
     species = np.asarray(species)
     gen = np.array([genero(s) for s in species])
     sq = (X ** 2).sum(axis=1)
