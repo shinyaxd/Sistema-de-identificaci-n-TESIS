@@ -1,24 +1,4 @@
-"""Ficha de validación por expertos (informe: recolección, paso 6, e instrumento d).
 
-Prueba ciega: a cada palinólogo se le muestran la imagen de consulta y sus candidatos Top-K en el orden
-del ranking, SIN puntajes de similitud y SIN la especie esperada. El experto marca, por candidato, si es
-taxonómicamente pertinente para la muestra.
-
-    python ficha_expertos.py generar --n 30            # crea outputs\\validacion_expertos\\
-    python ficha_expertos.py resumir --ficha outputs\\validacion_expertos\\ficha_validacion.csv
-
-Archivos que genera:
-    ficha_validacion.csv   -> para el experto (rellenar columnas pertinente_1..K con si / no)
-    ficha_validacion.html  -> la misma ficha con imágenes, para verla en el navegador (abre archivos locales)
-    clave_autores.csv      -> especie esperada y cosenos. NO entregar al experto.
-
-Las imágenes NO se copian ni se publican: el HTML apunta a la carpeta local del laboratorio
-(uso académico, según el acuerdo con el laboratorio).
-
-Los candidatos se toman de la base de referencia con la consulta excluida (leave-one-out [12]), con
-el mismo ranking por especie que la app. Por defecto las consultas salen del conjunto ciego de
-evaluate.py (misma semilla), para no elegirlas a mano.
-"""
 import argparse
 import html
 import sys

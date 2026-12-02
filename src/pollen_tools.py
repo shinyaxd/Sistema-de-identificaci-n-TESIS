@@ -201,10 +201,6 @@ def choose_foreground(mask_a: np.ndarray, mask_b: np.ndarray) -> np.ndarray:
 
 
 def largest_component(mask: np.ndarray) -> np.ndarray:
-    """
-    V17 OPTIMIZADA: Extrae la pieza más grande aplicando morfología local.
-    Evita colapsar la RAM al no operar sobre toda la imagen en 4K.
-    """
     labels = measure.label(mask)
     if labels.max() == 0:
         return mask
@@ -224,7 +220,6 @@ def largest_component(mask: np.ndarray) -> np.ndarray:
     
     final_mask = (labels == region.label)
     
-    # --- Morfología Aislada y Rápida ---
     minr, minc, maxr, maxc = region.bbox
     box_mask = final_mask[minr:maxr, minc:maxc]
     
@@ -324,8 +319,7 @@ def sam_segmentation(rgb: np.ndarray) -> np.ndarray:
     img_uint8 = (rgb * 255).astype(np.uint8)
     SAM_PREDICTOR.set_image(img_uint8)
     h, w = img_uint8.shape[:2]
-    
-    # --- LA VERSIÓN DEFINITIVA (Multi-Otsu + Punto Inmortal) ---
+  
     scale = min(1.0, 600 / max(h, w))
     if scale < 1.0:
         small_rgb = transform.resize(rgb, (int(h * scale), int(w * scale)), anti_aliasing=True)
@@ -435,7 +429,6 @@ def sam_segmentation(rgb: np.ndarray) -> np.ndarray:
         
         p_cy, p_cx = int(best_region.centroid[0]), int(best_region.centroid[1])
         
-        # EL PUNTO INMORTAL
         if signal[p_cy, p_cx] < (signal.max() * 0.5):
             y_coords, x_coords = np.where(labels == best_region.label)
             best_idx = np.argmax(signal[y_coords, x_coords])

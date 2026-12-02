@@ -1,365 +1,365 @@
-﻿idx,rel_path,species,R,P@1,AP@1,P@5,AP@5,P@10,AP@10,P@20,AP@20,P@NR
-2,Acalypha macrostachya/Acalypha macrostachya_vista ecuatorial.JPG,Acalypha macrostachya,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-3,Acalypha macrostachya/Acalypha macrostachya_vista polar.JPG,Acalypha macrostachya,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-4,Acanthoxanthium spinosum/Acanthoxanthium spinosum_VISTA ECUATORIAL.JPG,Acanthoxanthium spinosum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-5,Acanthoxanthium spinosum/Acanthoxanthium spinosum_VISTA POLAR.JPG,Acanthoxanthium spinosum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-7,Acmella alba/Acmella alba_VISTA ECUATORIAL.JPG,Acmella alba,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-8,Acmella alba/Acmella alba_VISTA POLAR.JPG,Acmella alba,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-9,Acnistus arborescens/Acnistus arborescens_vista ecuatorial.JPG,Acnistus arborescens,1,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.09090909090909091,0.0
-10,Acnistus arborescens/Acnistus arborescens_vista polar.JPG,Acnistus arborescens,1,0.0,0.0,0.2,0.5,0.1,0.5,0.05,0.5,0.0
-12,Ageratina simulans/Ageratina simulans_VISTA ECUATORIAL.JPG,Ageratina simulans,1,0.0,0.0,0.2,0.5,0.1,0.5,0.05,0.5,0.0
-13,Ageratina simulans/Ageratina simulans_VISTA POLAR.JPG,Ageratina simulans,1,0.0,0.0,0.2,0.5,0.1,0.5,0.05,0.5,0.0
-14,Ageratina sternbergiana/Ageratina sternbergiana_VISTA ECUATORIAL.JPG,Ageratina sternbergiana,1,0.0,0.0,0.2,0.25,0.1,0.25,0.05,0.25,0.0
-15,Ageratina sternbergiana/Ageratina sternbergiana_VISTA POLAR.JPG,Ageratina sternbergiana,1,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.07142857142857142,0.0
-16,Ageratum conyzoides/Ageratum conyzoides_VISTA ECUATORIAL.JPG,Ageratum conyzoides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-17,Ageratum conyzoides/Ageratum conyzoides_VISTA POLAR.JPG,Ageratum conyzoides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-20,Alchornea discolor/Alchornea discolor_vista ecuatorial.JPG,Alchornea discolor,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-21,Alchornea discolor/Alchornea discolor_vista polar.JPG,Alchornea discolor,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-35,Ambrosia dentata/Ambrosia dentata_VISTA ECUATORIAL.JPG,Ambrosia dentata,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-36,Ambrosia dentata/Ambrosia dentata_VISTA POLAR.JPG,Ambrosia dentata,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-37,Ambrosia peruviana/Ambrosia peruviana_VISTA ECUATORIAL.JPG,Ambrosia peruviana,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-38,Ambrosia peruviana/Ambrosia peruviana_VISTA POLAR.JPG,Ambrosia peruviana,1,0.0,0.0,0.2,0.3333333333333333,0.1,0.3333333333333333,0.05,0.3333333333333333,0.0
-39,Anacardium occidentale/Anacardium occidentale_VISTA ECUATORIAL.JPG,Anacardium occidentale,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-40,Anacardium occidentale/Anacardium occidentale_VISTA POLAR.JPG,Anacardium occidentale,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-41,Anagallis arvensis/Anagallis arvensis_vista ecuatorial.JPG,Anagallis arvensis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-42,Anagallis arvensis/Anagallis arvensis_vista polar.JPG,Anagallis arvensis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-44,annona muricata/annona muricata_VISTA 1.JPG,annona muricata,1,0.0,0.0,0.2,0.25,0.1,0.25,0.05,0.25,0.0
-45,annona muricata/annona muricata_VISTA 2.JPG,annona muricata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-48,Apium graveolens/Apium graveolens_VISTA ECUATORIAL.JPG,Apium graveolens,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-49,Apium graveolens/Apium graveolens_VISTA POLAR.JPG,Apium graveolens,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-50,Arcytophyllum thymifolium/Arcytophyllum thymifolium_vista ecuatorial.JPG,Arcytophyllum thymifolium,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-51,Arcytophyllum thymifolium/Arcytophyllum thymifolium_vista polar.JPG,Arcytophyllum thymifolium,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-53,Aristeguietia discolor/Aristeguietia discolor_VISTA ECUATORIAL.JPG,Aristeguietia discolor,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-54,Aristeguietia discolor/Aristeguietia discolor_VISTA POLAR.JPG,Aristeguietia discolor,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-61,Baccharis odorata/Baccharis odorata_VISTA ECUATORIAL.JPG,Baccharis odorata,1,0.0,0.0,0.0,0.0,0.1,0.125,0.05,0.125,0.0
-62,Baccharis odorata/Baccharis odorata_VISTA POLAR.JPG,Baccharis odorata,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-63,Baccharis salicifolia/Baccharis salicifolia_VISTA ECUATORIAL.JPG,Baccharis salicifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.05555555555555555,0.0
-64,Baccharis salicifolia/Baccharis salicifolia_VISTA POLAR.JPG,Baccharis salicifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.06666666666666667,0.0
-67,Bacopa monnieri/Bacopa monnieri_vista ecuatorial.JPG,Bacopa monnieri,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-68,Bacopa monnieri/Bacopa monnieri_vista polar.JPG,Bacopa monnieri,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-70,Balbisia meyeniana/Balbisia meyeniana_IMG_5591.JPG,Balbisia meyeniana,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-71,Balbisia meyeniana/Balbisia meyeniana_IMG_5596.JPG,Balbisia meyeniana,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-75,Begonia geraniifolia/Begonia geraniifolia_VISTA ECUATORIAL.JPG,Begonia geraniifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-76,Begonia geraniifolia/Begonia geraniifolia_VISTA POLAR.JPG,Begonia geraniifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-77,Begonia octopetala/Begonia octopetala_VISTA ECUATORIAL (1).JPG,Begonia octopetala,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-78,Begonia octopetala/Begonia octopetala_VISTA POLAR (2).JPG,Begonia octopetala,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-81,Bidens exigua/Bidens exigua_VISTA ECUATORIAL.JPG,Bidens exigua,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-82,Bidens exigua/Bidens exigua_VISTA POLAR.JPG,Bidens exigua,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-89,Boussingaultia diffusa/Boussingaultia diffusa_ORNAMENTACION VISTA ECUATORIAL.JPG,Boussingaultia diffusa,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-90,Boussingaultia diffusa/Boussingaultia diffusa_VISTA ECUATORIAL.JPG,Boussingaultia diffusa,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-93,Brayopsis alpaminae/Brayopsis alpaminae_VISTA ECUATORIAL.JPG,Brayopsis alpaminae,1,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.08333333333333333,0.0
-94,Brayopsis alpaminae/Brayopsis alpaminae_VISTA POLAR.JPG,Brayopsis alpaminae,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-97,Bunchosia armeniaca/Bunchosia armeniaca_vista ecuatorial.JPG,Bunchosia armeniaca,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-98,Bunchosia armeniaca/Bunchosia armeniaca_vista polar.JPG,Bunchosia armeniaca,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-99,Burdachia prismatocarpa/Burdachia prismatocarpa_vista ecuatorial.JPG,Burdachia prismatocarpa,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-100,Burdachia prismatocarpa/Burdachia prismatocarpa_vista polar.JPG,Burdachia prismatocarpa,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-103,Calamagrostis densiflora/Calamagrostis densiflora_IMG_4357.JPG,Calamagrostis densiflora,2,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.03125,0.0
-104,Calamagrostis densiflora/Calamagrostis densiflora_IMG_4362.JPG,Calamagrostis densiflora,2,1.0,1.0,0.4,1.0,0.2,1.0,0.1,1.0,1.0
-105,Calamagrostis densiflora/Calamagrostis densiflora_IMG_4363.JPG,Calamagrostis densiflora,2,1.0,1.0,0.4,1.0,0.2,1.0,0.1,1.0,1.0
-111,Calceolaria pinnata/Calceolaria pinnata_vista ecuatorial.JPG,Calceolaria pinnata,1,0.0,0.0,0.0,0.0,0.1,0.125,0.05,0.125,0.0
-112,Calceolaria pinnata/Calceolaria pinnata_vista polar.JPG,Calceolaria pinnata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-113,Calceolaria rugulosa/Calceolaria rugulosa_vista ecuatorial.JPG,Calceolaria rugulosa,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-114,Calceolaria rugulosa/Calceolaria rugulosa_vista polar.JPG,Calceolaria rugulosa,1,0.0,0.0,0.0,0.0,0.1,0.1,0.05,0.1,0.0
-115,Calceolaria tripartita/Calceolaria tripartita_vista ecuatorial.JPG,Calceolaria tripartita,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-116,Calceolaria tripartita/Calceolaria tripartita_vista polar.JPG,Calceolaria tripartita,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-118,Campomanesia lineatifolia/Campomanesia lineatifolia_vista ecuatorial.JPG,Campomanesia lineatifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.058823529411764705,0.0
-119,Campomanesia lineatifolia/Campomanesia lineatifolia_vista polar.JPG,Campomanesia lineatifolia,1,0.0,0.0,0.2,0.2,0.1,0.2,0.05,0.2,0.0
-122,Capparis cordata/Capparis cordata_VISTA ECUATORIAL.JPG,Capparis cordata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-123,Capparis cordata/Capparis cordata_VISTA POLAR (2).JPG,Capparis cordata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-124,Capparis crotonoides/Capparis crotonoides_VISTA ECUATORIAL.JPG,Capparis crotonoides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-125,Capparis crotonoides/Capparis crotonoides_VISTA POLAR.JPG,Capparis crotonoides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-126,Capparis prisca/Capparis prisca_VISTA ECUATORIAL.JPG,Capparis prisca,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-127,Capparis prisca/Capparis prisca_VISTA POLAR.JPG,Capparis prisca,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-128,Capparis scabrida/Capparis scabrida_VISTA ECUATORIAL.JPG,Capparis scabrida,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-129,Capparis scabrida/Capparis scabrida_VISTA POLAR.JPG,Capparis scabrida,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-130,Capparis avicenniifolia/Capparis avicenniifolia_VISTA ECUATORIAL.JPG,Capparis avicenniifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-131,Capparis avicenniifolia/Capparis avicenniifolia_VISTA POLAR.JPG,Capparis avicenniifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-132,Capsella bursa pastoris/Capsella bursa pastoris_VISTA ECUATORIAL (2).JPG,Capsella bursa pastoris,1,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.0625,0.0
-133,Capsella bursa pastoris/Capsella bursa pastoris_VISTA POLAR (2).JPG,Capsella bursa pastoris,1,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.0625,0.0
-136,Carica candicans/Carica candicans_VISTA ECUATORIAL.JPG,Carica candicans,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-137,Carica candicans/Carica candicans_VISTA POLAR.JPG,Carica candicans,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-138,CarIca papaya/CarIca papaya_VISTA ECUATORIAL.JPG,CarIca papaya,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-139,CarIca papaya/CarIca papaya_VISTA POLAR.JPG,CarIca papaya,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-140,Carpobrotus aequilateralis/Carpobrotus aequilateralis_VISTA ECUATORIAL.JPG,Carpobrotus aequilateralis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-141,Carpobrotus aequilateralis/Carpobrotus aequilateralis_VISTA POLAR.JPG,Carpobrotus aequilateralis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-142,Carpobrotus edulis/Carpobrotus edulis_VISTA ECUATORIAL.JPG,Carpobrotus edulis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-143,Carpobrotus edulis/Carpobrotus edulis_VISTA POLAR.JPG,Carpobrotus edulis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-145,Castilleja fissifolia/Castilleja fissifolia_vista ecuatorial.JPG,Castilleja fissifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-146,Castilleja fissifolia/Castilleja fissifolia_vista polar.JPG,Castilleja fissifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-148,Ceiba samauma/Ceiba samauma_VISTA ECUATORIAL (2).JPG,Ceiba samauma,1,0.0,0.0,0.2,0.3333333333333333,0.1,0.3333333333333333,0.05,0.3333333333333333,0.0
-149,Ceiba samauma/Ceiba samauma_VISTA POLAR (2).JPG,Ceiba samauma,1,0.0,0.0,0.2,0.3333333333333333,0.1,0.3333333333333333,0.05,0.3333333333333333,0.0
-165,Chromolaena haughtii/Chromolaena haughtii_VISTA ECUATORIAL.JPG,Chromolaena haughtii,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-166,Chromolaena haughtii/Chromolaena haughtii_VISTA POLAR.JPG,Chromolaena haughtii,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-167,Chromolaena serratuloides/Chromolaena serratuloides_VISTA ECUATORIAL.JPG,Chromolaena serratuloides,1,0.0,0.0,0.0,0.0,0.1,0.1111111111111111,0.05,0.1111111111111111,0.0
-168,Chromolaena serratuloides/Chromolaena serratuloides_VISTA POLAR.JPG,Chromolaena serratuloides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-170,Cissus sicyoides/Cissus sicyoides_vista ecuatorial.JPG,Cissus sicyoides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.07692307692307693,0.0
-171,Cissus sicyoides/Cissus sicyoides_vista polar.JPG,Cissus sicyoides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-173,Cistanthe lingulata/Cistanthe lingulata_vista ecuatorial.JPG,Cistanthe lingulata,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-174,Cistanthe lingulata/Cistanthe lingulata_vista polar.JPG,Cistanthe lingulata,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-175,Citrus limon/Citrus limon_vista ecuatorial.JPG,Citrus limon,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-176,Citrus limon/Citrus limon_vista polar.JPG,Citrus limon,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-179,Colletia spinosissima/Colletia spinosissima_vista ecuatorial.JPG,Colletia spinosissima,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-180,Colletia spinosissima/Colletia spinosissima_vista polar.JPG,Colletia spinosissima,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-189,Cotula australis/Cotula australis_VISTA ECUATORIAL.JPG,Cotula australis,1,0.0,0.0,0.2,0.3333333333333333,0.1,0.3333333333333333,0.05,0.3333333333333333,0.0
-190,Cotula australis/Cotula australis_VISTA POLAR.JPG,Cotula australis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-191,Crassula connata/Crassula connata_VISTA ECUATORIAL.JPG,Crassula connata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-192,Crassula connata/Crassula connata_VISTA POLAR.JPG,Crassula connata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-199,Croton alnifolius/Croton alnifolius_exina.JPG,Croton alnifolius,1,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.07692307692307693,0.0
-200,Croton alnifolius/Croton alnifolius_ornamentacion.JPG,Croton alnifolius,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-206,Cuphea strigulosa/Cuphea strigulosa_vista ecuatorial.JPG,Cuphea strigulosa,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-207,Cuphea strigulosa/Cuphea strigulosa_vista polar.JPG,Cuphea strigulosa,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-208,Cuscuta foetida/Cuscuta foetida_VISTA ECUATORIAL.JPG,Cuscuta foetida,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-209,Cuscuta foetida/Cuscuta foetida_VISTA POLAR.JPG,Cuscuta foetida,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-210,Cuscuta grandiflora/Cuscuta grandiflora_VISTA ECUATORIAL.JPG,Cuscuta grandiflora,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-211,Cuscuta grandiflora/Cuscuta grandiflora_VISTA POLAR.JPG,Cuscuta grandiflora,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-212,Cuscuta odorata/Cuscuta odorata_VISTA ECUATORIAL.JPG,Cuscuta odorata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-213,Cuscuta odorata/Cuscuta odorata_VISTA POLAR.JPG,Cuscuta odorata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-215,Cyclospermum laciniatum/Cyclospermum laciniatum_VISTA ECUATORIAL.JPG,Cyclospermum laciniatum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-216,Cyclospermum laciniatum/Cyclospermum laciniatum_VISTA POLAR.JPG,Cyclospermum laciniatum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-222,Desmoscelis villosa/Desmoscelis villosa_vista ecuatorial.JPG,Desmoscelis villosa,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-223,Desmoscelis villosa/Desmoscelis villosa_vista polar.JPG,Desmoscelis villosa,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-224,Dicliptera paponasa/Dicliptera paponasa_VISTA ECUATORIAL.JPG,Dicliptera paponasa,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-225,Dicliptera paponasa/Dicliptera paponasa_VISTA POLAR.JPG,Dicliptera paponasa,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-227,Dictyophragmus englerianus/Dictyophragmus englerianus_VISTA ECUATORIAL.JPG,Dictyophragmus englerianus,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-228,Dictyophragmus englerianus/Dictyophragmus englerianus_VISTA POLAR.JPG,Dictyophragmus englerianus,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-229,Diodia teres/Diodia teres_vista ecuatorial.JPG,Diodia teres,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-230,Diodia teres/Diodia teres_vista polar.JPG,Diodia teres,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-231,Dioscorea chancayensis/Dioscorea chancayensis_polo distal.JPG,Dioscorea chancayensis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-232,Dioscorea chancayensis/Dioscorea chancayensis_vista lateral.JPG,Dioscorea chancayensis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-236,Dodonaea viscosa/Dodonaea viscosa_vista ecuatorial.JPG,Dodonaea viscosa,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-237,Dodonaea viscosa/Dodonaea viscosa_vista polar.JPG,Dodonaea viscosa,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-240,Domeykoa saniculifolia/Domeykoa saniculifolia_VISTA ECUATORIAL.JPG,Domeykoa saniculifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-241,Domeykoa saniculifolia/Domeykoa saniculifolia_VISTA POLAR.JPG,Domeykoa saniculifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-251,Enydra sessilifolia - CRMP 025/Enydra sessilifolia - CRMP 025_VISTA ECUATORIAL.JPG,Enydra sessilifolia - CRMP 025,1,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.08333333333333333,0.0
-252,Enydra sessilifolia - CRMP 025/Enydra sessilifolia - CRMP 025_VISTA POLAR.JPG,Enydra sessilifolia - CRMP 025,1,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.06666666666666667,0.0
-258,Eragrostis pectinacea/Eragrostis pectinacea_IMG_4256.JPG,Eragrostis pectinacea,8,1.0,1.0,0.6,0.52,0.6,0.580952380952381,0.35,0.632422969187675,0.625
-259,Eragrostis pectinacea/Eragrostis pectinacea_IMG_4262.JPG,Eragrostis pectinacea,8,0.0,0.0,0.8,0.5433333333333333,0.6,0.5508928571428571,0.4,0.6929383116883117,0.75
-260,Eragrostis pectinacea/Eragrostis pectinacea_IMG_4263.JPG,Eragrostis pectinacea,8,1.0,1.0,0.8,0.76,0.7,0.7701388888888888,0.4,0.8368055555555556,0.75
-261,Eragrostis pectinacea/Eragrostis pectinacea_IMG_4265.JPG,Eragrostis pectinacea,8,1.0,1.0,1.0,1.0,0.6,0.7321428571428572,0.4,0.8529761904761904,0.75
-262,Eragrostis pectinacea/Eragrostis pectinacea_IMG_4266.JPG,Eragrostis pectinacea,8,1.0,1.0,0.6,0.55,0.5,0.5163690476190477,0.35,0.6574675324675325,0.625
-263,Eragrostis pectinacea/Eragrostis pectinacea_IMG_4269.JPG,Eragrostis pectinacea,8,1.0,1.0,0.8,0.76,0.6,0.6476190476190476,0.4,0.7815934065934066,0.625
-264,Eragrostis pectinacea/Eragrostis pectinacea_IMG_4273.JPG,Eragrostis pectinacea,8,1.0,1.0,0.8,0.76,0.7,0.7455357142857143,0.4,0.8169642857142858,0.75
-265,Eragrostis pectinacea/Eragrostis pectinacea_IMG_4274.JPG,Eragrostis pectinacea,8,1.0,1.0,0.8,0.8,0.4,0.5,0.35,0.6866258741258742,0.5
-266,Eragrostis pectinacea/Eragrostis pectinacea_IMG_4275.JPG,Eragrostis pectinacea,8,1.0,1.0,0.8,0.76,0.5,0.5791666666666666,0.4,0.791693722943723,0.625
-269,Erigeron leptorhizon/Erigeron leptorhizon_VISTA ECUATORIAL.JPG,Erigeron leptorhizon,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-270,Erigeron leptorhizon/Erigeron leptorhizon_VISTA POLAR.JPG,Erigeron leptorhizon,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-273,Erodium cicutarium/Erodium cicutarium_vista ecuatorial.JPG,Erodium cicutarium,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-274,Erodium cicutarium/Erodium cicutarium_vista polar.JPG,Erodium cicutarium,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-278,Euphorbia viridis/Euphorbia viridis_vista ecuatorial.JPG,Euphorbia viridis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-279,Euphorbia viridis/Euphorbia viridis_vista polar.JPG,Euphorbia viridis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-280,Exodeconus maritimus/Exodeconus maritimus_vista ecuatorial.JPG,Exodeconus maritimus,1,0.0,0.0,0.2,0.5,0.1,0.5,0.05,0.5,0.0
-281,Exodeconus maritimus/Exodeconus maritimus_vista polar.JPG,Exodeconus maritimus,1,0.0,0.0,0.2,0.5,0.1,0.5,0.05,0.5,0.0
-282,Exodeconus prostratus/Exodeconus prostratus_vista ecuatorial.JPG,Exodeconus prostratus,1,0.0,0.0,0.2,0.25,0.1,0.25,0.05,0.25,0.0
-283,Exodeconus prostratus/Exodeconus prostratus_vista polar.JPG,Exodeconus prostratus,1,0.0,0.0,0.2,0.25,0.1,0.25,0.05,0.25,0.0
-284,Flaveria bidentis/Flaveria bidentis_ORNAMENTACION VISTA ECUATORIAL.JPG,Flaveria bidentis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-285,Flaveria bidentis/Flaveria bidentis_VISTA POLAR.JPG,Flaveria bidentis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-288,Fumaria capreolata/Fumaria capreolata_DSCN0204.JPG,Fumaria capreolata,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-289,Fumaria capreolata/Fumaria capreolata_vista.JPG,Fumaria capreolata,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-291,Galinsoga parviflora/Galinsoga parviflora_VISTA ECUATORIAL.JPG,Galinsoga parviflora,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-292,Galinsoga parviflora/Galinsoga parviflora_VISTA POLAR.JPG,Galinsoga parviflora,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-296,Geranium huantense/Geranium huantense_vista ecuatorial.JPG,Geranium huantense,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-297,Geranium huantense/Geranium huantense_vista polar.JPG,Geranium huantense,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-302,Gnaphalium elegans/Gnaphalium elegans_VISTA ECUATORIAL.JPG,Gnaphalium elegans,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-303,Gnaphalium elegans/Gnaphalium elegans_VISTA POLAR.JPG,Gnaphalium elegans,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-305,Grabowskia boerhaaviifolia/Grabowskia boerhaaviifolia_vista ecuatorial.JPG,Grabowskia boerhaaviifolia,1,0.0,0.0,0.0,0.0,0.1,0.125,0.05,0.125,0.0
-306,Grabowskia boerhaaviifolia/Grabowskia boerhaaviifolia_vista polar.JPG,Grabowskia boerhaaviifolia,1,0.0,0.0,0.0,0.0,0.1,0.16666666666666666,0.05,0.16666666666666666,0.0
-308,Grindelia montana/Grindelia montana_VISTA ECUATORIAL.JPG,Grindelia montana,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-309,Grindelia montana/Grindelia montana_VISTA POLAR.JPG,Grindelia montana,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-310,Guazuma ulmifolia/Guazuma ulmifolia_vista ecuatorial.JPG,Guazuma ulmifolia,1,0.0,0.0,0.2,0.5,0.1,0.5,0.05,0.5,0.0
-311,Guazuma ulmifolia/Guazuma ulmifolia_vista polar.JPG,Guazuma ulmifolia,1,0.0,0.0,0.2,0.5,0.1,0.5,0.05,0.5,0.0
-312,Gynoxys longistyla/Gynoxys longistyla_VISTA ECUATORIAL.JPG,Gynoxys longistyla,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-313,Gynoxys longistyla/Gynoxys longistyla_VISTA POLAR.JPG,Gynoxys longistyla,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-316,Heliotropium angiospermum/Heliotropium angiospermum_VISTA ECUATORIAL.JPG,Heliotropium angiospermum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-317,Heliotropium angiospermum/Heliotropium angiospermum_VISTA POLAR (2).JPG,Heliotropium angiospermum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-320,Heliotropium pilosum/Heliotropium pilosum_VISTA ECUATORIAL (3).JPG,Heliotropium pilosum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-321,Heliotropium pilosum/Heliotropium pilosum_VISTA POLAR (1).JPG,Heliotropium pilosum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-325,Hibiscus rosa-sinensis/Hibiscus rosa-sinensis_exina.JPG,Hibiscus rosa-sinensis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-326,Hibiscus rosa-sinensis/Hibiscus rosa-sinensis_ornamentacion.JPG,Hibiscus rosa-sinensis,1,0.0,0.0,0.2,0.25,0.1,0.25,0.05,0.25,0.0
-328,Hieracium abscissum/Hieracium abscissum_VISTA ECUATORIAL.JPG,Hieracium abscissum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-329,Hieracium abscissum/Hieracium abscissum_VISTA POLAR.JPG,Hieracium abscissum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-330,Hierobotana inflata/Hierobotana inflata_vista ecuatorial.JPG,Hierobotana inflata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-331,Hierobotana inflata/Hierobotana inflata_vista polar.JPG,Hierobotana inflata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-333,Hypericum silenoides/Hypericum silenoides_vista ecuatorial.JPG,Hypericum silenoides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-334,Hypericum silenoides/Hypericum silenoides_vista polar.JPG,Hypericum silenoides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-336,Hyptis elongata/Hyptis elongata_vista ecuatorial.JPG,Hyptis elongata,1,0.0,0.0,0.2,0.2,0.1,0.2,0.05,0.2,0.0
-337,Hyptis elongata/Hyptis elongata_vista polar.JPG,Hyptis elongata,1,0.0,0.0,0.2,0.2,0.1,0.2,0.05,0.2,0.0
-340,Ilex inundata/Ilex inundata_VISTA ECUATORIAL.JPG,Ilex inundata,1,0.0,0.0,0.2,0.5,0.1,0.5,0.05,0.5,0.0
-341,Ilex inundata/Ilex inundata_VISTA POLAR.JPG,Ilex inundata,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-352,Lavatera arborea/Lavatera arborea_exina.JPG,Lavatera arborea,1,0.0,0.0,0.0,0.0,0.1,0.1,0.05,0.1,0.0
-353,Lavatera arborea/Lavatera arborea_ornamentacion.JPG,Lavatera arborea,1,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.05555555555555555,0.0
-354,Lepidium bipinnatifidum/Lepidium bipinnatifidum_VISTA ECUATORIAL.JPG,Lepidium bipinnatifidum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-355,Lepidium bipinnatifidum/Lepidium bipinnatifidum_VISTA POLAR (1).JPG,Lepidium bipinnatifidum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-360,Leptoglossis schwenckioides/Leptoglossis schwenckioides_vista ecuatorial.JPG,Leptoglossis schwenckioides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-361,Leptoglossis schwenckioides/Leptoglossis schwenckioides_vista polar.JPG,Leptoglossis schwenckioides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-367,Lycianthes lycioides/Lycianthes lycioides_vista ecuatorial.JPG,Lycianthes lycioides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-368,Lycianthes lycioides/Lycianthes lycioides_vista polar.JPG,Lycianthes lycioides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-369,Lycium americanum/Lycium americanum_vista ecuatorial.JPG,Lycium americanum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-370,Lycium americanum/Lycium americanum_vista polar.JPG,Lycium americanum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-371,Lycium stenophyllum/Lycium stenophyllum_vista ecuatorial.JPG,Lycium stenophyllum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-372,Lycium stenophyllum/Lycium stenophyllum_vista polar.JPG,Lycium stenophyllum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-373,Lycopersicon pimpinellifolium/Lycopersicon pimpinellifolium_vista ecuatorial.JPG,Lycopersicon pimpinellifolium,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-374,Lycopersicon pimpinellifolium/Lycopersicon pimpinellifolium_vista polar.JPG,Lycopersicon pimpinellifolium,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-375,Lycopersicon hirsutum/Lycopersicon hirsutum_vista ecuatorial.JPG,Lycopersicon hirsutum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.05263157894736842,0.0
-376,Lycopersicon hirsutum/Lycopersicon hirsutum_vista polar.JPG,Lycopersicon hirsutum,1,0.0,0.0,0.0,0.0,0.1,0.1,0.05,0.1,0.0
-379,Mangifera indica/Mangifera indica_VISTA ECUATORIAL.JPG,Mangifera indica,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-380,Mangifera indica/Mangifera indica_VISTA POLAR 2.JPG,Mangifera indica,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-381,Manihot esculenta/Manihot esculenta_Manihot sculenta v.gnral.2JPG.JPG,Manihot esculenta,1,0.0,0.0,0.0,0.0,0.1,0.14285714285714285,0.05,0.14285714285714285,0.0
-382,Manihot esculenta/Manihot esculenta_Manihot sculenta v.gnral.JPG,Manihot esculenta,1,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.09090909090909091,0.0
-384,Matthiola incana/Matthiola incana_VISTA ECUATORIAL.JPG,Matthiola incana,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-385,Matthiola incana/Matthiola incana_VISTA POLAR.JPG,Matthiola incana,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-388,Mentzelia aspera/Mentzelia aspera_vista ecuatorial.JPG,Mentzelia aspera,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-389,Mentzelia aspera/Mentzelia aspera_vista polar.JPG,Mentzelia aspera,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-390,Mentzelia fendleriana/Mentzelia fendleriana_vista ecuatorial.JPG,Mentzelia fendleriana,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-391,Mentzelia fendleriana/Mentzelia fendleriana_vista polar.JPG,Mentzelia fendleriana,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-392,Mentzelia scabra/Mentzelia scabra_vista ecuatorial.JPG,Mentzelia scabra,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-393,Mentzelia scabra/Mentzelia scabra_vista polar.JPG,Mentzelia scabra,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-395,Merrenia quinquefolia/Merrenia quinquefolia_VISTA ECUATORIAL.JPG,Merrenia quinquefolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-396,Merrenia quinquefolia/Merrenia quinquefolia_VISTA POLAR.JPG,Merrenia quinquefolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-399,Monnina salicifolia/Monnina salicifolia_vista ecuatorial.JPG,Monnina salicifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-400,Monnina salicifolia/Monnina salicifolia_vista polar.JPG,Monnina salicifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-401,Monnina weberbaueri/Monnina weberbaueri_vista ecuatorial.JPG,Monnina weberbaueri,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-402,Monnina weberbaueri/Monnina weberbaueri_vista polar.JPG,Monnina weberbaueri,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-406,Mutisia hastata/Mutisia hastata_VISTA ECUATORIAL.JPG,Mutisia hastata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-407,Mutisia hastata/Mutisia hastata_VISTA POLAR.JPG,Mutisia hastata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.05,0.0
-409,Myrsine manglilla/Myrsine manglilla_vista ecuatorial.JPG,Myrsine manglilla,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-410,Myrsine manglilla/Myrsine manglilla_vista polar.JPG,Myrsine manglilla,1,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.09090909090909091,0.0
-411,Nasa cymbopetala/Nasa cymbopetala_vista ecuatorial.JPG,Nasa cymbopetala,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-412,Nasa cymbopetala/Nasa cymbopetala_vista polar.JPG,Nasa cymbopetala,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-417,Nerium oleander/Nerium oleander_VISTA ECUATORIAL.JPG,Nerium oleander,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-418,Nerium oleander/Nerium oleander_VISTA POLAR.JPG,Nerium oleander,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-421,Nicotiana knightiana/Nicotiana knightiana_vista ecuatorial.JPG,Nicotiana knightiana,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-422,Nicotiana knightiana/Nicotiana knightiana_vista polar.JPG,Nicotiana knightiana,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-423,Nicotiana paniculata/Nicotiana paniculata_vista ecuatorial.JPG,Nicotiana paniculata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-424,Nicotiana paniculata/Nicotiana paniculata_vista polar.JPG,Nicotiana paniculata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-425,Nicotiana undulata/Nicotiana undulata_vista ecuatorial.JPG,Nicotiana undulata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-426,Nicotiana undulata/Nicotiana undulata_vista polar.JPG,Nicotiana undulata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-428,Novenia acaulis/Novenia acaulis_VISTA ECUATORIAL.JPG,Novenia acaulis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-429,Novenia acaulis/Novenia acaulis_VISTA POLAR.jpg,Novenia acaulis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-431,Oenothera rosea/Oenothera rosea_vista ecuatorial.JPG,Oenothera rosea,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-432,Oenothera rosea/Oenothera rosea_vista polar.JPG,Oenothera rosea,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-436,Onoseris albicans/Onoseris albicans_VISTA ECUATORIAL.JPG,Onoseris albicans,1,0.0,0.0,0.2,0.5,0.1,0.5,0.05,0.5,0.0
-437,Onoseris albicans/Onoseris albicans_VISTA POLAR.JPG,Onoseris albicans,1,0.0,0.0,0.2,0.5,0.1,0.5,0.05,0.5,0.0
-443,Ophryosporus peruvianus/Ophryosporus peruvianus_VISTA ECUATORIAL.JPG,Ophryosporus peruvianus,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-444,Ophryosporus peruvianus/Ophryosporus peruvianus_VISTA POLAR.JPG,Ophryosporus peruvianus,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-446,Ophryosporus floribundus/Ophryosporus floribundus_VISTA ECUATORIAL.JPG,Ophryosporus floribundus,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-447,Ophryosporus floribundus/Ophryosporus floribundus_VISTA POLAR.JPG,Ophryosporus floribundus,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-453,Oxalis latifolia/Oxalis latifolia_vista ecuatorial.JPG,Oxalis latifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-454,Oxalis latifolia/Oxalis latifolia_vista polar.JPG,Oxalis latifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-456,Oxalis megalorrhiza/Oxalis megalorrhiza_vista ecuatorial.JPG,Oxalis megalorrhiza,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-457,Oxalis megalorrhiza/Oxalis megalorrhiza_vista polar.JPG,Oxalis megalorrhiza,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-458,Oxalis dombeyi/Oxalis dombeyi_vista ecuatorial.JPG,Oxalis dombeyi,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-459,Oxalis dombeyi/Oxalis dombeyi_vista polar.JPG,Oxalis dombeyi,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-465,Pasithea caerulea/Pasithea caerulea_vista ecuatorial.JPG,Pasithea caerulea,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-466,Pasithea caerulea/Pasithea caerulea_vista polar.JPG,Pasithea caerulea,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-472,Passiflora tripartita/Passiflora tripartita_vista ecuatorial.JPG,Passiflora tripartita,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-473,Passiflora tripartita/Passiflora tripartita_vista polar.JPG,Passiflora tripartita,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-474,Pectocarya anomala/Pectocarya anomala_VISTA ECUATORIAL.JPG,Pectocarya anomala,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-475,Pectocarya anomala/Pectocarya anomala_VISTA POLAR.JPG,Pectocarya anomala,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-476,Pelargonium roseum/Pelargonium roseum_vista ecuatorial.JPG,Pelargonium roseum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-477,Pelargonium roseum/Pelargonium roseum_vista polar.JPG,Pelargonium roseum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-479,Peperomia dolabriformis/Peperomia dolabriformis_IMG_8801.JPG,Peperomia dolabriformis,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-480,Peperomia dolabriformis/Peperomia dolabriformis_vista.JPG,Peperomia dolabriformis,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-482,Perityle emoryi/Perityle emoryi_VISTA ECUATORIAL.JPG,Perityle emoryi,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-483,Perityle emoryi/Perityle emoryi_VISTA POLAR.JPG,Perityle emoryi,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-485,Philoglossa peruviana/Philoglossa peruviana_ORNAMENTACION VISTA ECUATORIAL.JPG,Philoglossa peruviana,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-486,Philoglossa peruviana/Philoglossa peruviana_VISTA POLAR 1.JPG,Philoglossa peruviana,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-489,Phyllanthus graveolens/Phyllanthus graveolens_vista general 1.JPG,Phyllanthus graveolens,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-490,Phyllanthus graveolens/Phyllanthus graveolens_vista general 2.JPG,Phyllanthus graveolens,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-497,Plumbago scandens/Plumbago scandens_vista ecuatorial.JPG,Plumbago scandens,1,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.07692307692307693,0.0
-498,Plumbago scandens/Plumbago scandens_vista polar.JPG,Plumbago scandens,1,0.0,0.0,0.0,0.0,0.1,0.125,0.05,0.125,0.0
-504,Polylepis weberbaueri/Polylepis weberbaueri_vista ecuatorial.JPG,Polylepis weberbaueri,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-505,Polylepis weberbaueri/Polylepis weberbaueri_vista polar.JPG,Polylepis weberbaueri,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-507,Presliophytum heucheraefolium/Presliophytum heucheraefolium_vista ecuatorial.JPG,Presliophytum heucheraefolium,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-508,Presliophytum heucheraefolium/Presliophytum heucheraefolium_vista polar.JPG,Presliophytum heucheraefolium,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-512,Psidium guajava/Psidium guajava_vista ecuatorial.JPG,Psidium guajava,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-513,Psidium guajava/Psidium guajava_vista polar.JPG,Psidium guajava,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-521,Rosa canina/Rosa canina_vista ecuatorial.JPG,Rosa canina,1,0.0,0.0,0.2,0.5,0.1,0.5,0.05,0.5,0.0
-522,Rosa canina/Rosa canina_vista polar.JPG,Rosa canina,1,0.0,0.0,0.2,0.5,0.1,0.5,0.05,0.5,0.0
-525,Rumex obtusifolius/Rumex obtusifolius_vista ecuatorial.JPG,Rumex obtusifolius,1,0.0,0.0,0.2,0.5,0.1,0.5,0.05,0.5,0.0
-526,Rumex obtusifolius/Rumex obtusifolius_vista polar.JPG,Rumex obtusifolius,1,0.0,0.0,0.2,0.5,0.1,0.5,0.05,0.5,0.0
-531,Salvia haenkei/Salvia haenkei_vista ecuatorial.JPG,Salvia haenkei,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-532,Salvia haenkei/Salvia haenkei_vista polar.JPG,Salvia haenkei,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-534,Salvia rhombifolia/Salvia rhombifolia_vista ecuatorial.JPG,Salvia rhombifolia,1,0.0,0.0,0.2,0.3333333333333333,0.1,0.3333333333333333,0.05,0.3333333333333333,0.0
-535,Salvia rhombifolia/Salvia rhombifolia_vista polar.JPG,Salvia rhombifolia,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-536,Salvia tubiflora/Salvia tubiflora_vista ecuatorial.JPG,Salvia tubiflora,1,0.0,0.0,0.2,0.25,0.1,0.25,0.05,0.25,0.0
-537,Salvia tubiflora/Salvia tubiflora_vista polar.JPG,Salvia tubiflora,1,0.0,0.0,0.0,0.0,0.1,0.125,0.05,0.125,0.0
-540,Schefflera ulei/Schefflera ulei_VISTA ECUATORIAL.JPG,Schefflera ulei,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-541,Schefflera ulei/Schefflera ulei_VISTA POLAR.JPG,Schefflera ulei,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-542,Schinus molle/Schinus molle_VISTA ECUATORIAL.JPG,Schinus molle,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-543,Schinus molle/Schinus molle_VISTA POLAR.JPG,Schinus molle,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-545,Schkuhria multiflora var. Aristata/Schkuhria multiflora var. Aristata_VISTA ECUATORIAL.JPG,Schkuhria multiflora var. Aristata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-546,Schkuhria multiflora var. Aristata/Schkuhria multiflora var. Aristata_VISTA POLAR.JPG,Schkuhria multiflora var. Aristata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-549,Scoparia dulcis/Scoparia dulcis_vista ecuatorial.JPG,Scoparia dulcis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-550,Scoparia dulcis/Scoparia dulcis_vista polar.JPG,Scoparia dulcis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-552,Senecio chiquianensis/Senecio chiquianensis_VISTA ECUATORIAL.JPG,Senecio chiquianensis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-553,Senecio chiquianensis/Senecio chiquianensis_VISTA POLAR.JPG,Senecio chiquianensis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.07692307692307693,0.0
-563,Siegesbeckia flosculosa/Siegesbeckia flosculosa_VISTA ECUATORIAL.JPG,Siegesbeckia flosculosa,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-564,Siegesbeckia flosculosa/Siegesbeckia flosculosa_VISTA POLAR.JPG,Siegesbeckia flosculosa,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-567,Simsia dombeyana/Simsia dombeyana_ORNAMENTACION VISTA ECUATORIAL.JPG,Simsia dombeyana,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-568,Simsia dombeyana/Simsia dombeyana_VISTA POLAR (4).JPG,Simsia dombeyana,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-571,Solanum americanum/Solanum americanum_vista ecuatorial.JPG,Solanum americanum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-572,Solanum americanum/Solanum americanum_vista polar.JPG,Solanum americanum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-574,Solanum pimpinellifolium/Solanum pimpinellifolium_vista ecuatorial.JPG,Solanum pimpinellifolium,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-575,Solanum pimpinellifolium/Solanum pimpinellifolium_vista polar.JPG,Solanum pimpinellifolium,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-576,Solanum corymbosum/Solanum corymbosum_vista ecuatorial.JPG,Solanum corymbosum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-577,Solanum corymbosum/Solanum corymbosum_vista polar.JPG,Solanum corymbosum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-579,Solanum kioniotrichum/Solanum kioniotrichum_vista ecuatorial.JPG,Solanum kioniotrichum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-580,Solanum kioniotrichum/Solanum kioniotrichum_vista polar.JPG,Solanum kioniotrichum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-581,Solanum medians/Solanum medians_vista ecuatorial.JPG,Solanum medians,1,0.0,0.0,0.2,0.5,0.1,0.5,0.05,0.5,0.0
-582,Solanum medians/Solanum medians_vista polar.JPG,Solanum medians,1,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.05555555555555555,0.0
-584,Solanum pennellii/Solanum pennellii_vista ecuatorial.JPG,Solanum pennellii,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-585,Solanum pennellii/Solanum pennellii_vista polar.JPG,Solanum pennellii,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-586,Solanum phyllanthum/Solanum phyllanthum_vista ecuatorial.JPG,Solanum phyllanthum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-587,Solanum phyllanthum/Solanum phyllanthum_vista polar.JPG,Solanum phyllanthum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-588,Solanum radicans/Solanum radicans_vista ecuatorial.JPG,Solanum radicans,1,0.0,0.0,0.2,0.5,0.1,0.5,0.05,0.5,0.0
-589,Solanum radicans/Solanum radicans_vista polar.JPG,Solanum radicans,1,0.0,0.0,0.2,0.5,0.1,0.5,0.05,0.5,0.0
-593,Spermacoce tenuior/Spermacoce tenuior_vista ecuatorial.JPG,Spermacoce tenuior,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-594,Spermacoce tenuior/Spermacoce tenuior_vista polar.JPG,Spermacoce tenuior,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-596,Stachys arvensis/Stachys arvensis_vista ecuatorial.JPG,Stachys arvensis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-597,Stachys arvensis/Stachys arvensis_vista polar.JPG,Stachys arvensis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-603,Stevia macbridei/Stevia macbridei_VISTA ECUATORIAL.JPG,Stevia macbridei,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-604,Stevia macbridei/Stevia macbridei_VISTA POLAR.JPG,Stevia macbridei,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-605,Stevia weberbaueri/Stevia weberbaueri_VISTA ECUATORIAL.JPG,Stevia weberbaueri,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-606,Stevia weberbaueri/Stevia weberbaueri_VISTA POLAR.JPG,Stevia weberbaueri,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-610,Tagetes elliptica/Tagetes elliptica_VISTA ECUATORIAL.JPG,Tagetes elliptica,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-611,Tagetes elliptica/Tagetes elliptica_VISTA POLAR.JPG,Tagetes elliptica,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-612,Tagetes multiflora/Tagetes multiflora_VISTA ECUATORIAL.JPG,Tagetes multiflora,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-613,Tagetes multiflora/Tagetes multiflora_VISTA POLAR.JPG,Tagetes multiflora,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-615,Tarasa thyrsoidea/Tarasa thyrsoidea_vista ecuatorial.JPG,Tarasa thyrsoidea,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-616,Tarasa thyrsoidea/Tarasa thyrsoidea_vista polar.JPG,Tarasa thyrsoidea,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-618,Tecoma arequipensis/Tecoma arequipensis_VISTA ECUATORIAL.JPG,Tecoma arequipensis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-619,Tecoma arequipensis/Tecoma arequipensis_VISTA POLAR.JPG,Tecoma arequipensis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-621,Tecoma sambucifolia/Tecoma sambucifolia_VISTA ECUATORIAL (1).JPG,Tecoma sambucifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-622,Tecoma sambucifolia/Tecoma sambucifolia_VISTA POLAR (2).JPG,Tecoma sambucifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-631,Tiquilia dichotoma/Tiquilia dichotoma_VISTA ECUATORIAL.JPG,Tiquilia dichotoma,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-632,Tiquilia dichotoma/Tiquilia dichotoma_VISTA POLAR (1).JPG,Tiquilia dichotoma,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-633,Tiquilia grandiflora/Tiquilia grandiflora_VISTA ECUATORIAL (1).JPG,Tiquilia grandiflora,1,0.0,0.0,0.0,0.0,0.1,0.125,0.05,0.125,0.0
-634,Tiquilia grandiflora/Tiquilia grandiflora_VISTA POLAR (2).JPG,Tiquilia grandiflora,1,0.0,0.0,0.0,0.0,0.1,0.16666666666666666,0.05,0.16666666666666666,0.0
-635,Tiquilia litoralis/Tiquilia litoralis_VISTA ECUATORIAL (2).JPG,Tiquilia litoralis,1,0.0,0.0,0.2,0.3333333333333333,0.1,0.3333333333333333,0.05,0.3333333333333333,0.0
-636,Tiquilia litoralis/Tiquilia litoralis_VISTA POLAR (2).JPG,Tiquilia litoralis,1,0.0,0.0,0.2,0.2,0.1,0.2,0.05,0.2,0.0
-637,Tiquilia paronychioides/Tiquilia paronychioides_VISTA ECUATORIAL (1).JPG,Tiquilia paronychioides,1,0.0,0.0,0.2,0.3333333333333333,0.1,0.3333333333333333,0.05,0.3333333333333333,0.0
-638,Tiquilia paronychioides/Tiquilia paronychioides_VISTA POLAR (2).JPG,Tiquilia paronychioides,1,0.0,0.0,0.2,0.2,0.1,0.2,0.05,0.2,0.0
-640,Tournefortia microcalyx/Tournefortia microcalyx_VISTA ECUATORIAL (2).JPG,Tournefortia microcalyx,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-641,Tournefortia microcalyx/Tournefortia microcalyx_VISTA POLAR (2).JPG,Tournefortia microcalyx,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-643,Trianthema portulacastrum/Trianthema portulacastrum_ORNAMENTACION ECUATORIAL.JPG,Trianthema portulacastrum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-644,Trianthema portulacastrum/Trianthema portulacastrum_VISTA POLAR.JPG,Trianthema portulacastrum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-646,Trichocereus chalaensis/Trichocereus chalaensis_VISTA ECUATORIAL.JPG,Trichocereus chalaensis,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-647,Trichocereus chalaensis/Trichocereus chalaensis_VISTA POLAR.JPG,Trichocereus chalaensis,1,0.0,0.0,0.2,0.3333333333333333,0.1,0.3333333333333333,0.05,0.3333333333333333,0.0
-648,Triodanis perfoliata/Triodanis perfoliata_VISTA ECUATORIAL (1).JPG,Triodanis perfoliata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-649,Triodanis perfoliata/Triodanis perfoliata_VISTA POLAR (1).JPG,Triodanis perfoliata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-653,Trixis cacalioides/Trixis cacalioides_VISTA ECUATORIAL.JPG,Trixis cacalioides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.05555555555555555,0.0
-654,Trixis cacalioides/Trixis cacalioides_VISTA POLAR.JPG,Trixis cacalioides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.0625,0.0
-656,Tropaeolum majus/Tropaeolum majus_vista ecuatorial.JPG,Tropaeolum majus,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-657,Tropaeolum majus/Tropaeolum majus_vista polar.JPG,Tropaeolum majus,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-667,Urtica circularis/Urtica circularis_vista ecuatorial.JPG,Urtica circularis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-668,Urtica circularis/Urtica circularis_vista polar.JPG,Urtica circularis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.05263157894736842,0.0
-670,Valeriana pinnatifida/Valeriana pinnatifida_vista ecuatorial.JPG,Valeriana pinnatifida,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-671,Valeriana pinnatifida/Valeriana pinnatifida_vista polar.JPG,Valeriana pinnatifida,1,1.0,1.0,0.2,1.0,0.1,1.0,0.05,1.0,1.0
-673,Verbena clavata/Verbena clavata_vista ecuatorial.JPG,Verbena clavata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-674,Verbena clavata/Verbena clavata_vista polar.JPG,Verbena clavata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-677,Vernonia patens/Vernonia patens_VISTA ECUATORIAL.JPG,Vernonia patens,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-678,Vernonia patens/Vernonia patens_VISTA POLAR.JPG,Vernonia patens,1,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.07142857142857142,0.0
-684,Wedelia latifolia/Wedelia latifolia_VISTA ECUATORIAL.JPG,Wedelia latifolia,1,0.0,0.0,0.0,0.0,0.1,0.16666666666666666,0.05,0.16666666666666666,0.0
-685,Wedelia latifolia/Wedelia latifolia_VISTA POLAR.JPG,Wedelia latifolia,1,0.0,0.0,0.0,0.0,0.1,0.1111111111111111,0.05,0.1111111111111111,0.0
-686,Werneria nubigena/Werneria nubigena_VISTA ECUATORIAL.JPG,Werneria nubigena,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-687,Werneria nubigena/Werneria nubigena_VISTA POLAR.JPG,Werneria nubigena,1,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.05555555555555555,0.0
+﻿idx,rel_path,species,R,P@1,AP@1,P@5,AP@5,P@10,AP@10,P@15,AP@15,P@20,AP@20,P@NR
+2,Acalypha macrostachya/Acalypha macrostachya_vista ecuatorial.JPG,Acalypha macrostachya,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+3,Acalypha macrostachya/Acalypha macrostachya_vista polar.JPG,Acalypha macrostachya,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+4,Acanthoxanthium spinosum/Acanthoxanthium spinosum_VISTA ECUATORIAL.JPG,Acanthoxanthium spinosum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+5,Acanthoxanthium spinosum/Acanthoxanthium spinosum_VISTA POLAR.JPG,Acanthoxanthium spinosum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+7,Acmella alba/Acmella alba_VISTA ECUATORIAL.JPG,Acmella alba,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+8,Acmella alba/Acmella alba_VISTA POLAR.JPG,Acmella alba,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+9,Acnistus arborescens/Acnistus arborescens_vista ecuatorial.JPG,Acnistus arborescens,1,0.0,0.0,0.0,0.0,0.0,0.0,0.06666666666666667,0.09090909090909091,0.05,0.09090909090909091,0.0
+10,Acnistus arborescens/Acnistus arborescens_vista polar.JPG,Acnistus arborescens,1,0.0,0.0,0.2,0.5,0.1,0.5,0.06666666666666667,0.5,0.05,0.5,0.0
+12,Ageratina simulans/Ageratina simulans_VISTA ECUATORIAL.JPG,Ageratina simulans,1,0.0,0.0,0.2,0.5,0.1,0.5,0.06666666666666667,0.5,0.05,0.5,0.0
+13,Ageratina simulans/Ageratina simulans_VISTA POLAR.JPG,Ageratina simulans,1,0.0,0.0,0.2,0.5,0.1,0.5,0.06666666666666667,0.5,0.05,0.5,0.0
+14,Ageratina sternbergiana/Ageratina sternbergiana_VISTA ECUATORIAL.JPG,Ageratina sternbergiana,1,0.0,0.0,0.2,0.25,0.1,0.25,0.06666666666666667,0.25,0.05,0.25,0.0
+15,Ageratina sternbergiana/Ageratina sternbergiana_VISTA POLAR.JPG,Ageratina sternbergiana,1,0.0,0.0,0.0,0.0,0.0,0.0,0.06666666666666667,0.07142857142857142,0.05,0.07142857142857142,0.0
+16,Ageratum conyzoides/Ageratum conyzoides_VISTA ECUATORIAL.JPG,Ageratum conyzoides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,Ageratum conyzoides/Ageratum conyzoides_VISTA POLAR.JPG,Ageratum conyzoides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+20,Alchornea discolor/Alchornea discolor_vista ecuatorial.JPG,Alchornea discolor,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+21,Alchornea discolor/Alchornea discolor_vista polar.JPG,Alchornea discolor,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+35,Ambrosia dentata/Ambrosia dentata_VISTA ECUATORIAL.JPG,Ambrosia dentata,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+36,Ambrosia dentata/Ambrosia dentata_VISTA POLAR.JPG,Ambrosia dentata,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+37,Ambrosia peruviana/Ambrosia peruviana_VISTA ECUATORIAL.JPG,Ambrosia peruviana,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+38,Ambrosia peruviana/Ambrosia peruviana_VISTA POLAR.JPG,Ambrosia peruviana,1,0.0,0.0,0.2,0.3333333333333333,0.1,0.3333333333333333,0.06666666666666667,0.3333333333333333,0.05,0.3333333333333333,0.0
+39,Anacardium occidentale/Anacardium occidentale_VISTA ECUATORIAL.JPG,Anacardium occidentale,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+40,Anacardium occidentale/Anacardium occidentale_VISTA POLAR.JPG,Anacardium occidentale,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+41,Anagallis arvensis/Anagallis arvensis_vista ecuatorial.JPG,Anagallis arvensis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+42,Anagallis arvensis/Anagallis arvensis_vista polar.JPG,Anagallis arvensis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+44,annona muricata/annona muricata_VISTA 1.JPG,annona muricata,1,0.0,0.0,0.2,0.25,0.1,0.25,0.06666666666666667,0.25,0.05,0.25,0.0
+45,annona muricata/annona muricata_VISTA 2.JPG,annona muricata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Apium graveolens/Apium graveolens_VISTA ECUATORIAL.JPG,Apium graveolens,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+49,Apium graveolens/Apium graveolens_VISTA POLAR.JPG,Apium graveolens,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+50,Arcytophyllum thymifolium/Arcytophyllum thymifolium_vista ecuatorial.JPG,Arcytophyllum thymifolium,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+51,Arcytophyllum thymifolium/Arcytophyllum thymifolium_vista polar.JPG,Arcytophyllum thymifolium,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+53,Aristeguietia discolor/Aristeguietia discolor_VISTA ECUATORIAL.JPG,Aristeguietia discolor,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+54,Aristeguietia discolor/Aristeguietia discolor_VISTA POLAR.JPG,Aristeguietia discolor,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+61,Baccharis odorata/Baccharis odorata_VISTA ECUATORIAL.JPG,Baccharis odorata,1,0.0,0.0,0.0,0.0,0.1,0.125,0.06666666666666667,0.125,0.05,0.125,0.0
+62,Baccharis odorata/Baccharis odorata_VISTA POLAR.JPG,Baccharis odorata,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+63,Baccharis salicifolia/Baccharis salicifolia_VISTA ECUATORIAL.JPG,Baccharis salicifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.05555555555555555,0.0
+64,Baccharis salicifolia/Baccharis salicifolia_VISTA POLAR.JPG,Baccharis salicifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.06666666666666667,0.06666666666666667,0.05,0.06666666666666667,0.0
+67,Bacopa monnieri/Bacopa monnieri_vista ecuatorial.JPG,Bacopa monnieri,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+68,Bacopa monnieri/Bacopa monnieri_vista polar.JPG,Bacopa monnieri,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+70,Balbisia meyeniana/Balbisia meyeniana_IMG_5591.JPG,Balbisia meyeniana,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+71,Balbisia meyeniana/Balbisia meyeniana_IMG_5596.JPG,Balbisia meyeniana,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+75,Begonia geraniifolia/Begonia geraniifolia_VISTA ECUATORIAL.JPG,Begonia geraniifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+76,Begonia geraniifolia/Begonia geraniifolia_VISTA POLAR.JPG,Begonia geraniifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+77,Begonia octopetala/Begonia octopetala_VISTA ECUATORIAL (1).JPG,Begonia octopetala,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+78,Begonia octopetala/Begonia octopetala_VISTA POLAR (2).JPG,Begonia octopetala,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+81,Bidens exigua/Bidens exigua_VISTA ECUATORIAL.JPG,Bidens exigua,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+82,Bidens exigua/Bidens exigua_VISTA POLAR.JPG,Bidens exigua,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+89,Boussingaultia diffusa/Boussingaultia diffusa_ORNAMENTACION VISTA ECUATORIAL.JPG,Boussingaultia diffusa,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+90,Boussingaultia diffusa/Boussingaultia diffusa_VISTA ECUATORIAL.JPG,Boussingaultia diffusa,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+93,Brayopsis alpaminae/Brayopsis alpaminae_VISTA ECUATORIAL.JPG,Brayopsis alpaminae,1,0.0,0.0,0.0,0.0,0.0,0.0,0.06666666666666667,0.08333333333333333,0.05,0.08333333333333333,0.0
+94,Brayopsis alpaminae/Brayopsis alpaminae_VISTA POLAR.JPG,Brayopsis alpaminae,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+97,Bunchosia armeniaca/Bunchosia armeniaca_vista ecuatorial.JPG,Bunchosia armeniaca,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+98,Bunchosia armeniaca/Bunchosia armeniaca_vista polar.JPG,Bunchosia armeniaca,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+99,Burdachia prismatocarpa/Burdachia prismatocarpa_vista ecuatorial.JPG,Burdachia prismatocarpa,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+100,Burdachia prismatocarpa/Burdachia prismatocarpa_vista polar.JPG,Burdachia prismatocarpa,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+103,Calamagrostis densiflora/Calamagrostis densiflora_IMG_4357.JPG,Calamagrostis densiflora,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.03125,0.0
+104,Calamagrostis densiflora/Calamagrostis densiflora_IMG_4362.JPG,Calamagrostis densiflora,2,1.0,1.0,0.4,1.0,0.2,1.0,0.13333333333333333,1.0,0.1,1.0,1.0
+105,Calamagrostis densiflora/Calamagrostis densiflora_IMG_4363.JPG,Calamagrostis densiflora,2,1.0,1.0,0.4,1.0,0.2,1.0,0.13333333333333333,1.0,0.1,1.0,1.0
+111,Calceolaria pinnata/Calceolaria pinnata_vista ecuatorial.JPG,Calceolaria pinnata,1,0.0,0.0,0.0,0.0,0.1,0.125,0.06666666666666667,0.125,0.05,0.125,0.0
+112,Calceolaria pinnata/Calceolaria pinnata_vista polar.JPG,Calceolaria pinnata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+113,Calceolaria rugulosa/Calceolaria rugulosa_vista ecuatorial.JPG,Calceolaria rugulosa,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+114,Calceolaria rugulosa/Calceolaria rugulosa_vista polar.JPG,Calceolaria rugulosa,1,0.0,0.0,0.0,0.0,0.1,0.1,0.06666666666666667,0.1,0.05,0.1,0.0
+115,Calceolaria tripartita/Calceolaria tripartita_vista ecuatorial.JPG,Calceolaria tripartita,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+116,Calceolaria tripartita/Calceolaria tripartita_vista polar.JPG,Calceolaria tripartita,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+118,Campomanesia lineatifolia/Campomanesia lineatifolia_vista ecuatorial.JPG,Campomanesia lineatifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.058823529411764705,0.0
+119,Campomanesia lineatifolia/Campomanesia lineatifolia_vista polar.JPG,Campomanesia lineatifolia,1,0.0,0.0,0.2,0.2,0.1,0.2,0.06666666666666667,0.2,0.05,0.2,0.0
+122,Capparis cordata/Capparis cordata_VISTA ECUATORIAL.JPG,Capparis cordata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+123,Capparis cordata/Capparis cordata_VISTA POLAR (2).JPG,Capparis cordata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+124,Capparis crotonoides/Capparis crotonoides_VISTA ECUATORIAL.JPG,Capparis crotonoides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+125,Capparis crotonoides/Capparis crotonoides_VISTA POLAR.JPG,Capparis crotonoides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+126,Capparis prisca/Capparis prisca_VISTA ECUATORIAL.JPG,Capparis prisca,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+127,Capparis prisca/Capparis prisca_VISTA POLAR.JPG,Capparis prisca,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+128,Capparis scabrida/Capparis scabrida_VISTA ECUATORIAL.JPG,Capparis scabrida,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+129,Capparis scabrida/Capparis scabrida_VISTA POLAR.JPG,Capparis scabrida,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+130,Capparis avicenniifolia/Capparis avicenniifolia_VISTA ECUATORIAL.JPG,Capparis avicenniifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+131,Capparis avicenniifolia/Capparis avicenniifolia_VISTA POLAR.JPG,Capparis avicenniifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+132,Capsella bursa pastoris/Capsella bursa pastoris_VISTA ECUATORIAL (2).JPG,Capsella bursa pastoris,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.0625,0.0
+133,Capsella bursa pastoris/Capsella bursa pastoris_VISTA POLAR (2).JPG,Capsella bursa pastoris,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.0625,0.0
+136,Carica candicans/Carica candicans_VISTA ECUATORIAL.JPG,Carica candicans,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+137,Carica candicans/Carica candicans_VISTA POLAR.JPG,Carica candicans,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+138,CarIca papaya/CarIca papaya_VISTA ECUATORIAL.JPG,CarIca papaya,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+139,CarIca papaya/CarIca papaya_VISTA POLAR.JPG,CarIca papaya,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+140,Carpobrotus aequilateralis/Carpobrotus aequilateralis_VISTA ECUATORIAL.JPG,Carpobrotus aequilateralis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+141,Carpobrotus aequilateralis/Carpobrotus aequilateralis_VISTA POLAR.JPG,Carpobrotus aequilateralis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+142,Carpobrotus edulis/Carpobrotus edulis_VISTA ECUATORIAL.JPG,Carpobrotus edulis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+143,Carpobrotus edulis/Carpobrotus edulis_VISTA POLAR.JPG,Carpobrotus edulis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+145,Castilleja fissifolia/Castilleja fissifolia_vista ecuatorial.JPG,Castilleja fissifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+146,Castilleja fissifolia/Castilleja fissifolia_vista polar.JPG,Castilleja fissifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+148,Ceiba samauma/Ceiba samauma_VISTA ECUATORIAL (2).JPG,Ceiba samauma,1,0.0,0.0,0.2,0.3333333333333333,0.1,0.3333333333333333,0.06666666666666667,0.3333333333333333,0.05,0.3333333333333333,0.0
+149,Ceiba samauma/Ceiba samauma_VISTA POLAR (2).JPG,Ceiba samauma,1,0.0,0.0,0.2,0.3333333333333333,0.1,0.3333333333333333,0.06666666666666667,0.3333333333333333,0.05,0.3333333333333333,0.0
+165,Chromolaena haughtii/Chromolaena haughtii_VISTA ECUATORIAL.JPG,Chromolaena haughtii,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+166,Chromolaena haughtii/Chromolaena haughtii_VISTA POLAR.JPG,Chromolaena haughtii,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+167,Chromolaena serratuloides/Chromolaena serratuloides_VISTA ECUATORIAL.JPG,Chromolaena serratuloides,1,0.0,0.0,0.0,0.0,0.1,0.1111111111111111,0.06666666666666667,0.1111111111111111,0.05,0.1111111111111111,0.0
+168,Chromolaena serratuloides/Chromolaena serratuloides_VISTA POLAR.JPG,Chromolaena serratuloides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+170,Cissus sicyoides/Cissus sicyoides_vista ecuatorial.JPG,Cissus sicyoides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.06666666666666667,0.07692307692307693,0.05,0.07692307692307693,0.0
+171,Cissus sicyoides/Cissus sicyoides_vista polar.JPG,Cissus sicyoides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+173,Cistanthe lingulata/Cistanthe lingulata_vista ecuatorial.JPG,Cistanthe lingulata,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+174,Cistanthe lingulata/Cistanthe lingulata_vista polar.JPG,Cistanthe lingulata,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+175,Citrus limon/Citrus limon_vista ecuatorial.JPG,Citrus limon,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+176,Citrus limon/Citrus limon_vista polar.JPG,Citrus limon,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+179,Colletia spinosissima/Colletia spinosissima_vista ecuatorial.JPG,Colletia spinosissima,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+180,Colletia spinosissima/Colletia spinosissima_vista polar.JPG,Colletia spinosissima,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+189,Cotula australis/Cotula australis_VISTA ECUATORIAL.JPG,Cotula australis,1,0.0,0.0,0.2,0.3333333333333333,0.1,0.3333333333333333,0.06666666666666667,0.3333333333333333,0.05,0.3333333333333333,0.0
+190,Cotula australis/Cotula australis_VISTA POLAR.JPG,Cotula australis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+191,Crassula connata/Crassula connata_VISTA ECUATORIAL.JPG,Crassula connata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+192,Crassula connata/Crassula connata_VISTA POLAR.JPG,Crassula connata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+199,Croton alnifolius/Croton alnifolius_exina.JPG,Croton alnifolius,1,0.0,0.0,0.0,0.0,0.0,0.0,0.06666666666666667,0.07692307692307693,0.05,0.07692307692307693,0.0
+200,Croton alnifolius/Croton alnifolius_ornamentacion.JPG,Croton alnifolius,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+206,Cuphea strigulosa/Cuphea strigulosa_vista ecuatorial.JPG,Cuphea strigulosa,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+207,Cuphea strigulosa/Cuphea strigulosa_vista polar.JPG,Cuphea strigulosa,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+208,Cuscuta foetida/Cuscuta foetida_VISTA ECUATORIAL.JPG,Cuscuta foetida,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+209,Cuscuta foetida/Cuscuta foetida_VISTA POLAR.JPG,Cuscuta foetida,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+210,Cuscuta grandiflora/Cuscuta grandiflora_VISTA ECUATORIAL.JPG,Cuscuta grandiflora,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+211,Cuscuta grandiflora/Cuscuta grandiflora_VISTA POLAR.JPG,Cuscuta grandiflora,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+212,Cuscuta odorata/Cuscuta odorata_VISTA ECUATORIAL.JPG,Cuscuta odorata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+213,Cuscuta odorata/Cuscuta odorata_VISTA POLAR.JPG,Cuscuta odorata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+215,Cyclospermum laciniatum/Cyclospermum laciniatum_VISTA ECUATORIAL.JPG,Cyclospermum laciniatum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+216,Cyclospermum laciniatum/Cyclospermum laciniatum_VISTA POLAR.JPG,Cyclospermum laciniatum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+222,Desmoscelis villosa/Desmoscelis villosa_vista ecuatorial.JPG,Desmoscelis villosa,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+223,Desmoscelis villosa/Desmoscelis villosa_vista polar.JPG,Desmoscelis villosa,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+224,Dicliptera paponasa/Dicliptera paponasa_VISTA ECUATORIAL.JPG,Dicliptera paponasa,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+225,Dicliptera paponasa/Dicliptera paponasa_VISTA POLAR.JPG,Dicliptera paponasa,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+227,Dictyophragmus englerianus/Dictyophragmus englerianus_VISTA ECUATORIAL.JPG,Dictyophragmus englerianus,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+228,Dictyophragmus englerianus/Dictyophragmus englerianus_VISTA POLAR.JPG,Dictyophragmus englerianus,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+229,Diodia teres/Diodia teres_vista ecuatorial.JPG,Diodia teres,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+230,Diodia teres/Diodia teres_vista polar.JPG,Diodia teres,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+231,Dioscorea chancayensis/Dioscorea chancayensis_polo distal.JPG,Dioscorea chancayensis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+232,Dioscorea chancayensis/Dioscorea chancayensis_vista lateral.JPG,Dioscorea chancayensis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+236,Dodonaea viscosa/Dodonaea viscosa_vista ecuatorial.JPG,Dodonaea viscosa,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+237,Dodonaea viscosa/Dodonaea viscosa_vista polar.JPG,Dodonaea viscosa,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+240,Domeykoa saniculifolia/Domeykoa saniculifolia_VISTA ECUATORIAL.JPG,Domeykoa saniculifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+241,Domeykoa saniculifolia/Domeykoa saniculifolia_VISTA POLAR.JPG,Domeykoa saniculifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+251,Enydra sessilifolia - CRMP 025/Enydra sessilifolia - CRMP 025_VISTA ECUATORIAL.JPG,Enydra sessilifolia - CRMP 025,1,0.0,0.0,0.0,0.0,0.0,0.0,0.06666666666666667,0.08333333333333333,0.05,0.08333333333333333,0.0
+252,Enydra sessilifolia - CRMP 025/Enydra sessilifolia - CRMP 025_VISTA POLAR.JPG,Enydra sessilifolia - CRMP 025,1,0.0,0.0,0.0,0.0,0.0,0.0,0.06666666666666667,0.06666666666666667,0.05,0.06666666666666667,0.0
+258,Eragrostis pectinacea/Eragrostis pectinacea_IMG_4256.JPG,Eragrostis pectinacea,8,1.0,1.0,0.6,0.52,0.6,0.580952380952381,0.4,0.580952380952381,0.35,0.632422969187675,0.625
+259,Eragrostis pectinacea/Eragrostis pectinacea_IMG_4262.JPG,Eragrostis pectinacea,8,0.0,0.0,0.8,0.5433333333333333,0.6,0.5508928571428571,0.4666666666666667,0.6304383116883117,0.4,0.6929383116883117,0.75
+260,Eragrostis pectinacea/Eragrostis pectinacea_IMG_4263.JPG,Eragrostis pectinacea,8,1.0,1.0,0.8,0.76,0.7,0.7701388888888888,0.5333333333333333,0.8368055555555555,0.4,0.8368055555555556,0.75
+261,Eragrostis pectinacea/Eragrostis pectinacea_IMG_4265.JPG,Eragrostis pectinacea,8,1.0,1.0,1.0,1.0,0.6,0.7321428571428572,0.4666666666666667,0.7904761904761906,0.4,0.8529761904761904,0.75
+262,Eragrostis pectinacea/Eragrostis pectinacea_IMG_4266.JPG,Eragrostis pectinacea,8,1.0,1.0,0.6,0.55,0.5,0.5163690476190477,0.4666666666666667,0.6574675324675324,0.35,0.6574675324675325,0.625
+263,Eragrostis pectinacea/Eragrostis pectinacea_IMG_4269.JPG,Eragrostis pectinacea,8,1.0,1.0,0.8,0.76,0.6,0.6476190476190476,0.5333333333333333,0.7815934065934066,0.4,0.7815934065934066,0.625
+264,Eragrostis pectinacea/Eragrostis pectinacea_IMG_4273.JPG,Eragrostis pectinacea,8,1.0,1.0,0.8,0.76,0.7,0.7455357142857143,0.5333333333333333,0.8169642857142857,0.4,0.8169642857142858,0.75
+265,Eragrostis pectinacea/Eragrostis pectinacea_IMG_4274.JPG,Eragrostis pectinacea,8,1.0,1.0,0.8,0.8,0.4,0.5,0.4666666666666667,0.6866258741258741,0.35,0.6866258741258742,0.5
+266,Eragrostis pectinacea/Eragrostis pectinacea_IMG_4275.JPG,Eragrostis pectinacea,8,1.0,1.0,0.8,0.76,0.5,0.5791666666666666,0.5333333333333333,0.7916937229437228,0.4,0.791693722943723,0.625
+269,Erigeron leptorhizon/Erigeron leptorhizon_VISTA ECUATORIAL.JPG,Erigeron leptorhizon,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+270,Erigeron leptorhizon/Erigeron leptorhizon_VISTA POLAR.JPG,Erigeron leptorhizon,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+273,Erodium cicutarium/Erodium cicutarium_vista ecuatorial.JPG,Erodium cicutarium,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+274,Erodium cicutarium/Erodium cicutarium_vista polar.JPG,Erodium cicutarium,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+278,Euphorbia viridis/Euphorbia viridis_vista ecuatorial.JPG,Euphorbia viridis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+279,Euphorbia viridis/Euphorbia viridis_vista polar.JPG,Euphorbia viridis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+280,Exodeconus maritimus/Exodeconus maritimus_vista ecuatorial.JPG,Exodeconus maritimus,1,0.0,0.0,0.2,0.5,0.1,0.5,0.06666666666666667,0.5,0.05,0.5,0.0
+281,Exodeconus maritimus/Exodeconus maritimus_vista polar.JPG,Exodeconus maritimus,1,0.0,0.0,0.2,0.5,0.1,0.5,0.06666666666666667,0.5,0.05,0.5,0.0
+282,Exodeconus prostratus/Exodeconus prostratus_vista ecuatorial.JPG,Exodeconus prostratus,1,0.0,0.0,0.2,0.25,0.1,0.25,0.06666666666666667,0.25,0.05,0.25,0.0
+283,Exodeconus prostratus/Exodeconus prostratus_vista polar.JPG,Exodeconus prostratus,1,0.0,0.0,0.2,0.25,0.1,0.25,0.06666666666666667,0.25,0.05,0.25,0.0
+284,Flaveria bidentis/Flaveria bidentis_ORNAMENTACION VISTA ECUATORIAL.JPG,Flaveria bidentis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+285,Flaveria bidentis/Flaveria bidentis_VISTA POLAR.JPG,Flaveria bidentis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+288,Fumaria capreolata/Fumaria capreolata_DSCN0204.JPG,Fumaria capreolata,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+289,Fumaria capreolata/Fumaria capreolata_vista.JPG,Fumaria capreolata,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+291,Galinsoga parviflora/Galinsoga parviflora_VISTA ECUATORIAL.JPG,Galinsoga parviflora,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+292,Galinsoga parviflora/Galinsoga parviflora_VISTA POLAR.JPG,Galinsoga parviflora,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+296,Geranium huantense/Geranium huantense_vista ecuatorial.JPG,Geranium huantense,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+297,Geranium huantense/Geranium huantense_vista polar.JPG,Geranium huantense,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+302,Gnaphalium elegans/Gnaphalium elegans_VISTA ECUATORIAL.JPG,Gnaphalium elegans,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+303,Gnaphalium elegans/Gnaphalium elegans_VISTA POLAR.JPG,Gnaphalium elegans,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+305,Grabowskia boerhaaviifolia/Grabowskia boerhaaviifolia_vista ecuatorial.JPG,Grabowskia boerhaaviifolia,1,0.0,0.0,0.0,0.0,0.1,0.125,0.06666666666666667,0.125,0.05,0.125,0.0
+306,Grabowskia boerhaaviifolia/Grabowskia boerhaaviifolia_vista polar.JPG,Grabowskia boerhaaviifolia,1,0.0,0.0,0.0,0.0,0.1,0.16666666666666666,0.06666666666666667,0.16666666666666666,0.05,0.16666666666666666,0.0
+308,Grindelia montana/Grindelia montana_VISTA ECUATORIAL.JPG,Grindelia montana,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+309,Grindelia montana/Grindelia montana_VISTA POLAR.JPG,Grindelia montana,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+310,Guazuma ulmifolia/Guazuma ulmifolia_vista ecuatorial.JPG,Guazuma ulmifolia,1,0.0,0.0,0.2,0.5,0.1,0.5,0.06666666666666667,0.5,0.05,0.5,0.0
+311,Guazuma ulmifolia/Guazuma ulmifolia_vista polar.JPG,Guazuma ulmifolia,1,0.0,0.0,0.2,0.5,0.1,0.5,0.06666666666666667,0.5,0.05,0.5,0.0
+312,Gynoxys longistyla/Gynoxys longistyla_VISTA ECUATORIAL.JPG,Gynoxys longistyla,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+313,Gynoxys longistyla/Gynoxys longistyla_VISTA POLAR.JPG,Gynoxys longistyla,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+316,Heliotropium angiospermum/Heliotropium angiospermum_VISTA ECUATORIAL.JPG,Heliotropium angiospermum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+317,Heliotropium angiospermum/Heliotropium angiospermum_VISTA POLAR (2).JPG,Heliotropium angiospermum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+320,Heliotropium pilosum/Heliotropium pilosum_VISTA ECUATORIAL (3).JPG,Heliotropium pilosum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+321,Heliotropium pilosum/Heliotropium pilosum_VISTA POLAR (1).JPG,Heliotropium pilosum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+325,Hibiscus rosa-sinensis/Hibiscus rosa-sinensis_exina.JPG,Hibiscus rosa-sinensis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+326,Hibiscus rosa-sinensis/Hibiscus rosa-sinensis_ornamentacion.JPG,Hibiscus rosa-sinensis,1,0.0,0.0,0.2,0.25,0.1,0.25,0.06666666666666667,0.25,0.05,0.25,0.0
+328,Hieracium abscissum/Hieracium abscissum_VISTA ECUATORIAL.JPG,Hieracium abscissum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+329,Hieracium abscissum/Hieracium abscissum_VISTA POLAR.JPG,Hieracium abscissum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+330,Hierobotana inflata/Hierobotana inflata_vista ecuatorial.JPG,Hierobotana inflata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+331,Hierobotana inflata/Hierobotana inflata_vista polar.JPG,Hierobotana inflata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+333,Hypericum silenoides/Hypericum silenoides_vista ecuatorial.JPG,Hypericum silenoides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+334,Hypericum silenoides/Hypericum silenoides_vista polar.JPG,Hypericum silenoides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+336,Hyptis elongata/Hyptis elongata_vista ecuatorial.JPG,Hyptis elongata,1,0.0,0.0,0.2,0.2,0.1,0.2,0.06666666666666667,0.2,0.05,0.2,0.0
+337,Hyptis elongata/Hyptis elongata_vista polar.JPG,Hyptis elongata,1,0.0,0.0,0.2,0.2,0.1,0.2,0.06666666666666667,0.2,0.05,0.2,0.0
+340,Ilex inundata/Ilex inundata_VISTA ECUATORIAL.JPG,Ilex inundata,1,0.0,0.0,0.2,0.5,0.1,0.5,0.06666666666666667,0.5,0.05,0.5,0.0
+341,Ilex inundata/Ilex inundata_VISTA POLAR.JPG,Ilex inundata,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+352,Lavatera arborea/Lavatera arborea_exina.JPG,Lavatera arborea,1,0.0,0.0,0.0,0.0,0.1,0.1,0.06666666666666667,0.1,0.05,0.1,0.0
+353,Lavatera arborea/Lavatera arborea_ornamentacion.JPG,Lavatera arborea,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.05555555555555555,0.0
+354,Lepidium bipinnatifidum/Lepidium bipinnatifidum_VISTA ECUATORIAL.JPG,Lepidium bipinnatifidum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+355,Lepidium bipinnatifidum/Lepidium bipinnatifidum_VISTA POLAR (1).JPG,Lepidium bipinnatifidum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+360,Leptoglossis schwenckioides/Leptoglossis schwenckioides_vista ecuatorial.JPG,Leptoglossis schwenckioides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+361,Leptoglossis schwenckioides/Leptoglossis schwenckioides_vista polar.JPG,Leptoglossis schwenckioides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+367,Lycianthes lycioides/Lycianthes lycioides_vista ecuatorial.JPG,Lycianthes lycioides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+368,Lycianthes lycioides/Lycianthes lycioides_vista polar.JPG,Lycianthes lycioides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+369,Lycium americanum/Lycium americanum_vista ecuatorial.JPG,Lycium americanum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+370,Lycium americanum/Lycium americanum_vista polar.JPG,Lycium americanum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+371,Lycium stenophyllum/Lycium stenophyllum_vista ecuatorial.JPG,Lycium stenophyllum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+372,Lycium stenophyllum/Lycium stenophyllum_vista polar.JPG,Lycium stenophyllum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+373,Lycopersicon pimpinellifolium/Lycopersicon pimpinellifolium_vista ecuatorial.JPG,Lycopersicon pimpinellifolium,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+374,Lycopersicon pimpinellifolium/Lycopersicon pimpinellifolium_vista polar.JPG,Lycopersicon pimpinellifolium,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+375,Lycopersicon hirsutum/Lycopersicon hirsutum_vista ecuatorial.JPG,Lycopersicon hirsutum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.05263157894736842,0.0
+376,Lycopersicon hirsutum/Lycopersicon hirsutum_vista polar.JPG,Lycopersicon hirsutum,1,0.0,0.0,0.0,0.0,0.1,0.1,0.06666666666666667,0.1,0.05,0.1,0.0
+379,Mangifera indica/Mangifera indica_VISTA ECUATORIAL.JPG,Mangifera indica,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+380,Mangifera indica/Mangifera indica_VISTA POLAR 2.JPG,Mangifera indica,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+381,Manihot esculenta/Manihot esculenta_Manihot sculenta v.gnral.2JPG.JPG,Manihot esculenta,1,0.0,0.0,0.0,0.0,0.1,0.14285714285714285,0.06666666666666667,0.14285714285714285,0.05,0.14285714285714285,0.0
+382,Manihot esculenta/Manihot esculenta_Manihot sculenta v.gnral.JPG,Manihot esculenta,1,0.0,0.0,0.0,0.0,0.0,0.0,0.06666666666666667,0.09090909090909091,0.05,0.09090909090909091,0.0
+384,Matthiola incana/Matthiola incana_VISTA ECUATORIAL.JPG,Matthiola incana,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+385,Matthiola incana/Matthiola incana_VISTA POLAR.JPG,Matthiola incana,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+388,Mentzelia aspera/Mentzelia aspera_vista ecuatorial.JPG,Mentzelia aspera,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+389,Mentzelia aspera/Mentzelia aspera_vista polar.JPG,Mentzelia aspera,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+390,Mentzelia fendleriana/Mentzelia fendleriana_vista ecuatorial.JPG,Mentzelia fendleriana,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+391,Mentzelia fendleriana/Mentzelia fendleriana_vista polar.JPG,Mentzelia fendleriana,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+392,Mentzelia scabra/Mentzelia scabra_vista ecuatorial.JPG,Mentzelia scabra,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+393,Mentzelia scabra/Mentzelia scabra_vista polar.JPG,Mentzelia scabra,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+395,Merrenia quinquefolia/Merrenia quinquefolia_VISTA ECUATORIAL.JPG,Merrenia quinquefolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+396,Merrenia quinquefolia/Merrenia quinquefolia_VISTA POLAR.JPG,Merrenia quinquefolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+399,Monnina salicifolia/Monnina salicifolia_vista ecuatorial.JPG,Monnina salicifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+400,Monnina salicifolia/Monnina salicifolia_vista polar.JPG,Monnina salicifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+401,Monnina weberbaueri/Monnina weberbaueri_vista ecuatorial.JPG,Monnina weberbaueri,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+402,Monnina weberbaueri/Monnina weberbaueri_vista polar.JPG,Monnina weberbaueri,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+406,Mutisia hastata/Mutisia hastata_VISTA ECUATORIAL.JPG,Mutisia hastata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+407,Mutisia hastata/Mutisia hastata_VISTA POLAR.JPG,Mutisia hastata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.05,0.0
+409,Myrsine manglilla/Myrsine manglilla_vista ecuatorial.JPG,Myrsine manglilla,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+410,Myrsine manglilla/Myrsine manglilla_vista polar.JPG,Myrsine manglilla,1,0.0,0.0,0.0,0.0,0.0,0.0,0.06666666666666667,0.09090909090909091,0.05,0.09090909090909091,0.0
+411,Nasa cymbopetala/Nasa cymbopetala_vista ecuatorial.JPG,Nasa cymbopetala,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+412,Nasa cymbopetala/Nasa cymbopetala_vista polar.JPG,Nasa cymbopetala,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+417,Nerium oleander/Nerium oleander_VISTA ECUATORIAL.JPG,Nerium oleander,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+418,Nerium oleander/Nerium oleander_VISTA POLAR.JPG,Nerium oleander,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+421,Nicotiana knightiana/Nicotiana knightiana_vista ecuatorial.JPG,Nicotiana knightiana,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+422,Nicotiana knightiana/Nicotiana knightiana_vista polar.JPG,Nicotiana knightiana,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+423,Nicotiana paniculata/Nicotiana paniculata_vista ecuatorial.JPG,Nicotiana paniculata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+424,Nicotiana paniculata/Nicotiana paniculata_vista polar.JPG,Nicotiana paniculata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+425,Nicotiana undulata/Nicotiana undulata_vista ecuatorial.JPG,Nicotiana undulata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+426,Nicotiana undulata/Nicotiana undulata_vista polar.JPG,Nicotiana undulata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+428,Novenia acaulis/Novenia acaulis_VISTA ECUATORIAL.JPG,Novenia acaulis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+429,Novenia acaulis/Novenia acaulis_VISTA POLAR.jpg,Novenia acaulis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+431,Oenothera rosea/Oenothera rosea_vista ecuatorial.JPG,Oenothera rosea,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+432,Oenothera rosea/Oenothera rosea_vista polar.JPG,Oenothera rosea,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+436,Onoseris albicans/Onoseris albicans_VISTA ECUATORIAL.JPG,Onoseris albicans,1,0.0,0.0,0.2,0.5,0.1,0.5,0.06666666666666667,0.5,0.05,0.5,0.0
+437,Onoseris albicans/Onoseris albicans_VISTA POLAR.JPG,Onoseris albicans,1,0.0,0.0,0.2,0.5,0.1,0.5,0.06666666666666667,0.5,0.05,0.5,0.0
+443,Ophryosporus peruvianus/Ophryosporus peruvianus_VISTA ECUATORIAL.JPG,Ophryosporus peruvianus,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+444,Ophryosporus peruvianus/Ophryosporus peruvianus_VISTA POLAR.JPG,Ophryosporus peruvianus,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+446,Ophryosporus floribundus/Ophryosporus floribundus_VISTA ECUATORIAL.JPG,Ophryosporus floribundus,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+447,Ophryosporus floribundus/Ophryosporus floribundus_VISTA POLAR.JPG,Ophryosporus floribundus,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+453,Oxalis latifolia/Oxalis latifolia_vista ecuatorial.JPG,Oxalis latifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+454,Oxalis latifolia/Oxalis latifolia_vista polar.JPG,Oxalis latifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+456,Oxalis megalorrhiza/Oxalis megalorrhiza_vista ecuatorial.JPG,Oxalis megalorrhiza,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+457,Oxalis megalorrhiza/Oxalis megalorrhiza_vista polar.JPG,Oxalis megalorrhiza,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+458,Oxalis dombeyi/Oxalis dombeyi_vista ecuatorial.JPG,Oxalis dombeyi,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+459,Oxalis dombeyi/Oxalis dombeyi_vista polar.JPG,Oxalis dombeyi,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+465,Pasithea caerulea/Pasithea caerulea_vista ecuatorial.JPG,Pasithea caerulea,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+466,Pasithea caerulea/Pasithea caerulea_vista polar.JPG,Pasithea caerulea,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+472,Passiflora tripartita/Passiflora tripartita_vista ecuatorial.JPG,Passiflora tripartita,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+473,Passiflora tripartita/Passiflora tripartita_vista polar.JPG,Passiflora tripartita,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+474,Pectocarya anomala/Pectocarya anomala_VISTA ECUATORIAL.JPG,Pectocarya anomala,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+475,Pectocarya anomala/Pectocarya anomala_VISTA POLAR.JPG,Pectocarya anomala,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+476,Pelargonium roseum/Pelargonium roseum_vista ecuatorial.JPG,Pelargonium roseum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+477,Pelargonium roseum/Pelargonium roseum_vista polar.JPG,Pelargonium roseum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+479,Peperomia dolabriformis/Peperomia dolabriformis_IMG_8801.JPG,Peperomia dolabriformis,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+480,Peperomia dolabriformis/Peperomia dolabriformis_vista.JPG,Peperomia dolabriformis,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+482,Perityle emoryi/Perityle emoryi_VISTA ECUATORIAL.JPG,Perityle emoryi,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+483,Perityle emoryi/Perityle emoryi_VISTA POLAR.JPG,Perityle emoryi,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+485,Philoglossa peruviana/Philoglossa peruviana_ORNAMENTACION VISTA ECUATORIAL.JPG,Philoglossa peruviana,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+486,Philoglossa peruviana/Philoglossa peruviana_VISTA POLAR 1.JPG,Philoglossa peruviana,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+489,Phyllanthus graveolens/Phyllanthus graveolens_vista general 1.JPG,Phyllanthus graveolens,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+490,Phyllanthus graveolens/Phyllanthus graveolens_vista general 2.JPG,Phyllanthus graveolens,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+497,Plumbago scandens/Plumbago scandens_vista ecuatorial.JPG,Plumbago scandens,1,0.0,0.0,0.0,0.0,0.0,0.0,0.06666666666666667,0.07692307692307693,0.05,0.07692307692307693,0.0
+498,Plumbago scandens/Plumbago scandens_vista polar.JPG,Plumbago scandens,1,0.0,0.0,0.0,0.0,0.1,0.125,0.06666666666666667,0.125,0.05,0.125,0.0
+504,Polylepis weberbaueri/Polylepis weberbaueri_vista ecuatorial.JPG,Polylepis weberbaueri,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+505,Polylepis weberbaueri/Polylepis weberbaueri_vista polar.JPG,Polylepis weberbaueri,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+507,Presliophytum heucheraefolium/Presliophytum heucheraefolium_vista ecuatorial.JPG,Presliophytum heucheraefolium,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+508,Presliophytum heucheraefolium/Presliophytum heucheraefolium_vista polar.JPG,Presliophytum heucheraefolium,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+512,Psidium guajava/Psidium guajava_vista ecuatorial.JPG,Psidium guajava,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+513,Psidium guajava/Psidium guajava_vista polar.JPG,Psidium guajava,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+521,Rosa canina/Rosa canina_vista ecuatorial.JPG,Rosa canina,1,0.0,0.0,0.2,0.5,0.1,0.5,0.06666666666666667,0.5,0.05,0.5,0.0
+522,Rosa canina/Rosa canina_vista polar.JPG,Rosa canina,1,0.0,0.0,0.2,0.5,0.1,0.5,0.06666666666666667,0.5,0.05,0.5,0.0
+525,Rumex obtusifolius/Rumex obtusifolius_vista ecuatorial.JPG,Rumex obtusifolius,1,0.0,0.0,0.2,0.5,0.1,0.5,0.06666666666666667,0.5,0.05,0.5,0.0
+526,Rumex obtusifolius/Rumex obtusifolius_vista polar.JPG,Rumex obtusifolius,1,0.0,0.0,0.2,0.5,0.1,0.5,0.06666666666666667,0.5,0.05,0.5,0.0
+531,Salvia haenkei/Salvia haenkei_vista ecuatorial.JPG,Salvia haenkei,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+532,Salvia haenkei/Salvia haenkei_vista polar.JPG,Salvia haenkei,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+534,Salvia rhombifolia/Salvia rhombifolia_vista ecuatorial.JPG,Salvia rhombifolia,1,0.0,0.0,0.2,0.3333333333333333,0.1,0.3333333333333333,0.06666666666666667,0.3333333333333333,0.05,0.3333333333333333,0.0
+535,Salvia rhombifolia/Salvia rhombifolia_vista polar.JPG,Salvia rhombifolia,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+536,Salvia tubiflora/Salvia tubiflora_vista ecuatorial.JPG,Salvia tubiflora,1,0.0,0.0,0.2,0.25,0.1,0.25,0.06666666666666667,0.25,0.05,0.25,0.0
+537,Salvia tubiflora/Salvia tubiflora_vista polar.JPG,Salvia tubiflora,1,0.0,0.0,0.0,0.0,0.1,0.125,0.06666666666666667,0.125,0.05,0.125,0.0
+540,Schefflera ulei/Schefflera ulei_VISTA ECUATORIAL.JPG,Schefflera ulei,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+541,Schefflera ulei/Schefflera ulei_VISTA POLAR.JPG,Schefflera ulei,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+542,Schinus molle/Schinus molle_VISTA ECUATORIAL.JPG,Schinus molle,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+543,Schinus molle/Schinus molle_VISTA POLAR.JPG,Schinus molle,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+545,Schkuhria multiflora var. Aristata/Schkuhria multiflora var. Aristata_VISTA ECUATORIAL.JPG,Schkuhria multiflora var. Aristata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+546,Schkuhria multiflora var. Aristata/Schkuhria multiflora var. Aristata_VISTA POLAR.JPG,Schkuhria multiflora var. Aristata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+549,Scoparia dulcis/Scoparia dulcis_vista ecuatorial.JPG,Scoparia dulcis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+550,Scoparia dulcis/Scoparia dulcis_vista polar.JPG,Scoparia dulcis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+552,Senecio chiquianensis/Senecio chiquianensis_VISTA ECUATORIAL.JPG,Senecio chiquianensis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+553,Senecio chiquianensis/Senecio chiquianensis_VISTA POLAR.JPG,Senecio chiquianensis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.06666666666666667,0.07692307692307693,0.05,0.07692307692307693,0.0
+563,Siegesbeckia flosculosa/Siegesbeckia flosculosa_VISTA ECUATORIAL.JPG,Siegesbeckia flosculosa,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+564,Siegesbeckia flosculosa/Siegesbeckia flosculosa_VISTA POLAR.JPG,Siegesbeckia flosculosa,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+567,Simsia dombeyana/Simsia dombeyana_ORNAMENTACION VISTA ECUATORIAL.JPG,Simsia dombeyana,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+568,Simsia dombeyana/Simsia dombeyana_VISTA POLAR (4).JPG,Simsia dombeyana,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+571,Solanum americanum/Solanum americanum_vista ecuatorial.JPG,Solanum americanum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+572,Solanum americanum/Solanum americanum_vista polar.JPG,Solanum americanum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+574,Solanum pimpinellifolium/Solanum pimpinellifolium_vista ecuatorial.JPG,Solanum pimpinellifolium,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+575,Solanum pimpinellifolium/Solanum pimpinellifolium_vista polar.JPG,Solanum pimpinellifolium,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+576,Solanum corymbosum/Solanum corymbosum_vista ecuatorial.JPG,Solanum corymbosum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+577,Solanum corymbosum/Solanum corymbosum_vista polar.JPG,Solanum corymbosum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+579,Solanum kioniotrichum/Solanum kioniotrichum_vista ecuatorial.JPG,Solanum kioniotrichum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+580,Solanum kioniotrichum/Solanum kioniotrichum_vista polar.JPG,Solanum kioniotrichum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+581,Solanum medians/Solanum medians_vista ecuatorial.JPG,Solanum medians,1,0.0,0.0,0.2,0.5,0.1,0.5,0.06666666666666667,0.5,0.05,0.5,0.0
+582,Solanum medians/Solanum medians_vista polar.JPG,Solanum medians,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.05555555555555555,0.0
+584,Solanum pennellii/Solanum pennellii_vista ecuatorial.JPG,Solanum pennellii,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+585,Solanum pennellii/Solanum pennellii_vista polar.JPG,Solanum pennellii,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+586,Solanum phyllanthum/Solanum phyllanthum_vista ecuatorial.JPG,Solanum phyllanthum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+587,Solanum phyllanthum/Solanum phyllanthum_vista polar.JPG,Solanum phyllanthum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+588,Solanum radicans/Solanum radicans_vista ecuatorial.JPG,Solanum radicans,1,0.0,0.0,0.2,0.5,0.1,0.5,0.06666666666666667,0.5,0.05,0.5,0.0
+589,Solanum radicans/Solanum radicans_vista polar.JPG,Solanum radicans,1,0.0,0.0,0.2,0.5,0.1,0.5,0.06666666666666667,0.5,0.05,0.5,0.0
+593,Spermacoce tenuior/Spermacoce tenuior_vista ecuatorial.JPG,Spermacoce tenuior,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+594,Spermacoce tenuior/Spermacoce tenuior_vista polar.JPG,Spermacoce tenuior,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+596,Stachys arvensis/Stachys arvensis_vista ecuatorial.JPG,Stachys arvensis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+597,Stachys arvensis/Stachys arvensis_vista polar.JPG,Stachys arvensis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+603,Stevia macbridei/Stevia macbridei_VISTA ECUATORIAL.JPG,Stevia macbridei,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+604,Stevia macbridei/Stevia macbridei_VISTA POLAR.JPG,Stevia macbridei,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+605,Stevia weberbaueri/Stevia weberbaueri_VISTA ECUATORIAL.JPG,Stevia weberbaueri,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+606,Stevia weberbaueri/Stevia weberbaueri_VISTA POLAR.JPG,Stevia weberbaueri,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+610,Tagetes elliptica/Tagetes elliptica_VISTA ECUATORIAL.JPG,Tagetes elliptica,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+611,Tagetes elliptica/Tagetes elliptica_VISTA POLAR.JPG,Tagetes elliptica,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+612,Tagetes multiflora/Tagetes multiflora_VISTA ECUATORIAL.JPG,Tagetes multiflora,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+613,Tagetes multiflora/Tagetes multiflora_VISTA POLAR.JPG,Tagetes multiflora,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+615,Tarasa thyrsoidea/Tarasa thyrsoidea_vista ecuatorial.JPG,Tarasa thyrsoidea,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+616,Tarasa thyrsoidea/Tarasa thyrsoidea_vista polar.JPG,Tarasa thyrsoidea,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+618,Tecoma arequipensis/Tecoma arequipensis_VISTA ECUATORIAL.JPG,Tecoma arequipensis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+619,Tecoma arequipensis/Tecoma arequipensis_VISTA POLAR.JPG,Tecoma arequipensis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+621,Tecoma sambucifolia/Tecoma sambucifolia_VISTA ECUATORIAL (1).JPG,Tecoma sambucifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+622,Tecoma sambucifolia/Tecoma sambucifolia_VISTA POLAR (2).JPG,Tecoma sambucifolia,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+631,Tiquilia dichotoma/Tiquilia dichotoma_VISTA ECUATORIAL.JPG,Tiquilia dichotoma,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+632,Tiquilia dichotoma/Tiquilia dichotoma_VISTA POLAR (1).JPG,Tiquilia dichotoma,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+633,Tiquilia grandiflora/Tiquilia grandiflora_VISTA ECUATORIAL (1).JPG,Tiquilia grandiflora,1,0.0,0.0,0.0,0.0,0.1,0.125,0.06666666666666667,0.125,0.05,0.125,0.0
+634,Tiquilia grandiflora/Tiquilia grandiflora_VISTA POLAR (2).JPG,Tiquilia grandiflora,1,0.0,0.0,0.0,0.0,0.1,0.16666666666666666,0.06666666666666667,0.16666666666666666,0.05,0.16666666666666666,0.0
+635,Tiquilia litoralis/Tiquilia litoralis_VISTA ECUATORIAL (2).JPG,Tiquilia litoralis,1,0.0,0.0,0.2,0.3333333333333333,0.1,0.3333333333333333,0.06666666666666667,0.3333333333333333,0.05,0.3333333333333333,0.0
+636,Tiquilia litoralis/Tiquilia litoralis_VISTA POLAR (2).JPG,Tiquilia litoralis,1,0.0,0.0,0.2,0.2,0.1,0.2,0.06666666666666667,0.2,0.05,0.2,0.0
+637,Tiquilia paronychioides/Tiquilia paronychioides_VISTA ECUATORIAL (1).JPG,Tiquilia paronychioides,1,0.0,0.0,0.2,0.3333333333333333,0.1,0.3333333333333333,0.06666666666666667,0.3333333333333333,0.05,0.3333333333333333,0.0
+638,Tiquilia paronychioides/Tiquilia paronychioides_VISTA POLAR (2).JPG,Tiquilia paronychioides,1,0.0,0.0,0.2,0.2,0.1,0.2,0.06666666666666667,0.2,0.05,0.2,0.0
+640,Tournefortia microcalyx/Tournefortia microcalyx_VISTA ECUATORIAL (2).JPG,Tournefortia microcalyx,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+641,Tournefortia microcalyx/Tournefortia microcalyx_VISTA POLAR (2).JPG,Tournefortia microcalyx,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+643,Trianthema portulacastrum/Trianthema portulacastrum_ORNAMENTACION ECUATORIAL.JPG,Trianthema portulacastrum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+644,Trianthema portulacastrum/Trianthema portulacastrum_VISTA POLAR.JPG,Trianthema portulacastrum,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+646,Trichocereus chalaensis/Trichocereus chalaensis_VISTA ECUATORIAL.JPG,Trichocereus chalaensis,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+647,Trichocereus chalaensis/Trichocereus chalaensis_VISTA POLAR.JPG,Trichocereus chalaensis,1,0.0,0.0,0.2,0.3333333333333333,0.1,0.3333333333333333,0.06666666666666667,0.3333333333333333,0.05,0.3333333333333333,0.0
+648,Triodanis perfoliata/Triodanis perfoliata_VISTA ECUATORIAL (1).JPG,Triodanis perfoliata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+649,Triodanis perfoliata/Triodanis perfoliata_VISTA POLAR (1).JPG,Triodanis perfoliata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+653,Trixis cacalioides/Trixis cacalioides_VISTA ECUATORIAL.JPG,Trixis cacalioides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.05555555555555555,0.0
+654,Trixis cacalioides/Trixis cacalioides_VISTA POLAR.JPG,Trixis cacalioides,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.0625,0.0
+656,Tropaeolum majus/Tropaeolum majus_vista ecuatorial.JPG,Tropaeolum majus,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+657,Tropaeolum majus/Tropaeolum majus_vista polar.JPG,Tropaeolum majus,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+667,Urtica circularis/Urtica circularis_vista ecuatorial.JPG,Urtica circularis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+668,Urtica circularis/Urtica circularis_vista polar.JPG,Urtica circularis,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.05263157894736842,0.0
+670,Valeriana pinnatifida/Valeriana pinnatifida_vista ecuatorial.JPG,Valeriana pinnatifida,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+671,Valeriana pinnatifida/Valeriana pinnatifida_vista polar.JPG,Valeriana pinnatifida,1,1.0,1.0,0.2,1.0,0.1,1.0,0.06666666666666667,1.0,0.05,1.0,1.0
+673,Verbena clavata/Verbena clavata_vista ecuatorial.JPG,Verbena clavata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+674,Verbena clavata/Verbena clavata_vista polar.JPG,Verbena clavata,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+677,Vernonia patens/Vernonia patens_VISTA ECUATORIAL.JPG,Vernonia patens,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+678,Vernonia patens/Vernonia patens_VISTA POLAR.JPG,Vernonia patens,1,0.0,0.0,0.0,0.0,0.0,0.0,0.06666666666666667,0.07142857142857142,0.05,0.07142857142857142,0.0
+684,Wedelia latifolia/Wedelia latifolia_VISTA ECUATORIAL.JPG,Wedelia latifolia,1,0.0,0.0,0.0,0.0,0.1,0.16666666666666666,0.06666666666666667,0.16666666666666666,0.05,0.16666666666666666,0.0
+685,Wedelia latifolia/Wedelia latifolia_VISTA POLAR.JPG,Wedelia latifolia,1,0.0,0.0,0.0,0.0,0.1,0.1111111111111111,0.06666666666666667,0.1111111111111111,0.05,0.1111111111111111,0.0
+686,Werneria nubigena/Werneria nubigena_VISTA ECUATORIAL.JPG,Werneria nubigena,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+687,Werneria nubigena/Werneria nubigena_VISTA POLAR.JPG,Werneria nubigena,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.05555555555555555,0.0

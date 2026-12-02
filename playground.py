@@ -1,21 +1,4 @@
-"""Playground del espacio de granos de polen (versión de distancias reales), integrado en la app.
 
-Dentro de la app es la sección «Explorar la colección»: lenguaje sencillo y opciones técnicas ocultas
-tras el interruptor «Mostrar detalles técnicos». También puede abrirse solo, con todo visible:
-    streamlit run playground.py --server.address 127.0.0.1
-
-Configuración fija (diseño original del playground):
-  - Espacio: el del sistema -> (x - mean) / scale  ->  L2   (igual que la búsqueda de la app)
-  - Distancias: euclidianas en el espacio completo (384 dim con dinov2-small); con vectores de norma 1,
-    distancia² = 2 − 2·coseno, así que ordenan igual que la similitud de la app
-  - Vista local: distancia al centro = distancia REAL (el ranking se respeta exactamente)
-  - Mapa centrado: todas las imágenes, radio = distancia real a la muestra
-  - t-SNE 2D opcional (solo organización global; deforma distancias)
-
-Cambios al integrarlo (DECISIONES.md, D19): mismo género = mismo color que en la app; la relación con la
-muestra (misma especie / mismo género / otro género) se indica con texto y símbolo; una sola imagen por
-candidato (el recorte solo en modo técnico); términos sin referencias a los modelos.
-"""
 import sys
 from pathlib import Path
 
@@ -39,8 +22,6 @@ METODO, DIM = "t-SNE", 2
 SIMBOLO = {"especie": "star", "genero": "diamond", "otro": "circle"}
 RELACION = {"especie": "✅ misma especie", "genero": "🟡 mismo género", "otro": "otro género"}
 
-
-# ------------------------------------------------------------------ utilidades
 def _plot(fig, **kw):
     try:
         return st.plotly_chart(fig, width="stretch", **kw)
@@ -61,7 +42,6 @@ def pct(cos):
     return (np.asarray(cos, dtype=float) + 1) / 2 * 100
 
 
-# ------------------------------------------------------------------ carga (cacheada)
 @st.cache_resource(show_spinner="Cargando la colección...")
 def bases():
     return core.listar_bases(OUTPUTS)
@@ -86,7 +66,6 @@ def _abrir(ruta):
     return im
 
 
-# ------------------------------------------------------------------ interfaz
 def explorador(embebido: bool = False):
     BASES = bases()
     if not BASES:
@@ -161,7 +140,6 @@ def explorador(embebido: bool = False):
             return "genero"
         return "otro"
 
-    # ---------------------------------------------------------------- encabezado
     if embebido:
         st.caption("Elija una imagen de la colección como muestra: el sistema la ubica en el centro y muestra qué "
                    "imágenes se le parecen más. Más cerca del centro = más parecida.")
@@ -173,7 +151,6 @@ def explorador(embebido: bool = False):
     else:
         tab_esp, tab_diag, tab_var = st.container(), None, None
 
-    # ---------------------------------------------------------------- ESPACIO
     with tab_esp:
         col_fil, col_sel = st.columns(2)
         with col_fil:
@@ -197,7 +174,6 @@ def explorador(embebido: bool = False):
 
         col_graf, col_img = st.columns([3, 2])
 
-        # ---------- 1) Vista local con distancia REAL
         with col_graf:
             st.subheader("1. Las más parecidas a la muestra" if not tecnico else "1. Vista local · distancia real")
             if tecnico:
@@ -244,7 +220,6 @@ def explorador(embebido: bool = False):
                 st.caption("Con vectores de norma 1: distancia² = 2 − 2·coseno. Por eso ordenar por distancia "
                            "o por coseno da el mismo ranking. La similitud % es la misma fórmula de la app.")
 
-        # ---------- imágenes
         with col_img:
             st.subheader("Muestra")
             st.markdown(f"*{species[sel]}*" + (f"  \n`{meta.at[sel, 'rel_path']}`" if tecnico else ""))
@@ -261,7 +236,6 @@ def explorador(embebido: bool = False):
                     if tecnico:
                         st.caption(f"d = {d:.3f} · cos = {c:.3f}")
 
-        # ---------- 2) Mapa centrado en la muestra (todas las imágenes, distancia real)
         st.subheader("2. Toda la colección alrededor de la muestra" if not tecnico else
                      "2. Mapa centrado en la consulta · distancia real")
         st.caption("Cada punto es una imagen de la colección; su distancia al centro es su diferencia real con la "
@@ -325,7 +299,6 @@ def explorador(embebido: bool = False):
                 st.session_state["pg_sel"] = nuevo
                 st.rerun()
 
-        # ---------- 3) t-SNE opcional (organización global, sin distancias)
         with st.expander("Ver organización global de la colección (no muestra distancias reales)"):
             st.caption("Este mapa agrupa imágenes parecidas, pero deforma las distancias (t-SNE). Sirve para ver si se "
                        "forman grupos (por ejemplo, por vista polar/ecuatorial), no para medir cercanía.")
@@ -348,7 +321,6 @@ def explorador(embebido: bool = False):
     if not tecnico:
         return
 
-    # ---------------------------------------------------------------- DIAGNÓSTICO
     with tab_diag:
         st.subheader("Top-k leave-one-out")
         st.caption("Cada imagen se usa como consulta, excluyéndola de la galería. Solo se evalúan las que tienen al "
@@ -370,7 +342,6 @@ def explorador(embebido: bool = False):
         st.write(f"Media misma especie: **{intra.mean():.3f}** · especies distintas: **{inter.mean():.3f}**")
         st.caption("Cuanto menos se superpongan las dos distribuciones, mejor separa especies el embedding.")
 
-    # ---------------------------------------------------------------- VARIANTES
     with tab_var:
         st.subheader("Comparación de todas las bases de outputs/")
         filas = []

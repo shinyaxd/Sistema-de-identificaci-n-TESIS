@@ -1,12 +1,4 @@
-"""Pipeline de consulta: validar -> segmentar (SAM) -> recortar -> embedding (DINOv2) -> Top-K.
 
-Cada paso corresponde a un componente del C4 / diagrama de secuencia:
-    Interfaz de usuario  -> load_image / check_sharpness   (validación inicial)
-    Preprocesamiento     -> minmax_stretch (dentro de square_crop)
-    Segmentación (SAM)   -> segmentar + assess_mask  (respaldo clásico: segmentar_respaldo)
-    Extracción de embeddings (DINOv2) -> DinoEmbedder
-    Similitud y ranking / Acceso a datos -> pollen_db.ReferenceDB
-"""
 from __future__ import annotations
 
 import io
@@ -27,9 +19,7 @@ ALLOWED_FORMATS = {"JPEG", "PNG"}
 MIN_SIDE = 256
 
 
-# ----------------------------------------------------------------- errores
 class ErrorConsulta(Exception):
-    """Error esperado del flujo. `mensaje` va directo al usuario (RNF-11)."""
     code = "ERROR"
 
     def __init__(self, mensaje: str, detalle: dict | None = None):
@@ -54,16 +44,13 @@ class BaseNoDisponible(ErrorConsulta):
     code = "BASE"
 
 
-# ----------------------------------------------------------------- configuración
 @dataclass
 class CropConfig:
-    """Parámetros de recorte/embedding. Se guardan en la base para que consulta y
-    referencia usen EXACTAMENTE el mismo procesamiento."""
     out_size: int = 224
-    apply_mask: bool = True        # quitar fondo (tesis: "solo el grano")
+    apply_mask: bool = True        # quitar fondo 
     padding: float = 0.08
     dilate_frac: float = 0.03      # engrosa la máscara para no cortar espinas
-    contrast_stretch: bool = True  # Min-Max dinámico (Módulo 2 de la tesis)
+    contrast_stretch: bool = True  # Min-Max dinámico
     pooling: str = "cls"           # "cls" | "mean" | "cls_mean"
     orientaciones: int = 1         # 1 = tal cual | 4 = rotaciones 0/90/180/270 | 8 = rotaciones + reflejo
 
@@ -77,16 +64,12 @@ class CropConfig:
 
 @dataclass
 class MaskRules:
-    """Criterios automáticos de máscara sospechosa. Son PROVISIONALES: calíbralos
-    contra tu revisión manual (evaluate.py --detector)."""
     min_area: float = 0.002
     max_area: float = 0.80
     max_border: float = 0.02
     min_solidity: float = 0.70
     max_components: int = 3
 
-
-# ----------------------------------------------------------------- carga y validación
 def load_image(source, name: str | None = None) -> np.ndarray:
     """Devuelve RGB float32 en [0,1] o lanza FormatoInvalido."""
     if isinstance(source, (str, Path)):
@@ -117,7 +100,6 @@ def load_image(source, name: str | None = None) -> np.ndarray:
 
 
 def sharpness(rgb: np.ndarray, max_side: int = 1024) -> float:
-    """Varianza del Laplaciano sobre la imagen reducida (más alto = más nítida)."""
     h, w = rgb.shape[:2]
     scale = min(1.0, max_side / max(h, w))
     if scale < 1.0:
@@ -133,8 +115,6 @@ def check_sharpness(rgb: np.ndarray, threshold: float | None) -> float:
                             {"sharpness": s, "threshold": threshold})
     return s
 
-
-# ----------------------------------------------------------------- máscara
 def mask_metrics(mask: np.ndarray, max_side: int = 512) -> dict:
     h, w = mask.shape
     scale = min(1.0, max_side / max(h, w))
@@ -168,8 +148,6 @@ def assess_mask(mask: np.ndarray, rules: MaskRules | None = None) -> tuple[bool,
         return False, "la máscara tiene demasiados fragmentos", m
     return True, "", m
 
-
-# ----------------------------------------------------------------- recorte
 def minmax_stretch(img: np.ndarray, valid: np.ndarray | None = None, p=(1, 99)) -> np.ndarray:
     """Estiramiento de contraste Min-Max (percentiles) sobre la luminancia."""
     gray = img @ np.array([0.299, 0.587, 0.114], dtype=np.float32)
@@ -179,9 +157,7 @@ def minmax_stretch(img: np.ndarray, valid: np.ndarray | None = None, p=(1, 99)) 
         return img
     return np.clip((img - lo) / (hi - lo), 0, 1).astype(np.float32)
 
-
 def square_crop(rgb: np.ndarray, mask: np.ndarray, cfg: CropConfig | None = None) -> np.ndarray:
-    """Recorte CUADRADO (sin deformar) centrado en el grano, con fondo removido si cfg.apply_mask."""
     cfg = cfg or CropConfig()
     ys, xs = np.where(mask)
     if len(xs) == 0:
@@ -217,24 +193,13 @@ def square_crop(rgb: np.ndarray, mask: np.ndarray, cfg: CropConfig | None = None
         img = minmax_stretch(img, m if cfg.apply_mask else None)
     return img.astype(np.float32)
 
-
-# ----------------------------------------------------------------- modelos
 def segmentar(rgb: np.ndarray, sam_checkpoint: str | Path | None = None) -> np.ndarray:
-    """Usa tu sam_segmentation (heurística Multi-Otsu + SAM ViT-B) sin modificarla."""
     from pollen_tools import init_sam, sam_segmentation
     init_sam(checkpoint_path=sam_checkpoint)
     return sam_segmentation(rgb).astype(bool)
 
 
 def segmentar_respaldo(rgb: np.ndarray, max_side: int = 768) -> np.ndarray:
-    """Segmentación CLÁSICA de respaldo, usada solo si la máscara de SAM no pasa assess_mask.
-
-    El informe (3.6.4) indica que las imágenes con segmentación deficiente se procesan con el
-    preprocesamiento clásico de respaldo, porque la efectividad de SAM puede caer en imágenes
-    científicas distintas a las de su entrenamiento [31]. Aquí: binarización por umbral con el método
-    de Otsu sobre la luminancia [35, 36], elección de la polaridad (grano claro u oscuro) que no toca
-    el borde, componente conexa más central, relleno de huecos y apertura morfológica.
-    """
     from skimage import filters, morphology
     h, w = rgb.shape[:2]
     scale = min(1.0, max_side / max(h, w))
@@ -264,18 +229,10 @@ def segmentar_respaldo(rgb: np.ndarray, max_side: int = 768) -> np.ndarray:
 
 
 def _entrada(out_size: int) -> int:
-    """Resolución de entrada de DINOv2: la del recorte si es múltiplo de 14 (224, 448), si no 224 [41]."""
     return out_size if out_size % 14 == 0 else 224
 
 
 def orientaciones_crop(crop: np.ndarray, n: int = 8) -> list[np.ndarray]:
-    """Las n orientaciones del recorte: rotaciones de 0°, 90°, 180°, 270° (n=4) y sus reflejos (n=8).
-
-    Promediar el embedding sobre este conjunto da un descriptor que NO cambia si el grano se gira
-    múltiplos de 90° o se refleja, porque cualquiera de esas transformaciones solo reordena el conjunto.
-    Motivo: la invariancia a la rotación es crucial en la recuperación de imágenes de microscopía [13].
-    El promedio sobre orientaciones es decisión de los autores (DECISIONES.md, D12).
-    """
     if n not in (1, 4, 8):
         raise ValueError("orientaciones debe ser 1, 4 u 8")
     rots = [np.rot90(crop, k, axes=(0, 1)) for k in range(4 if n > 1 else 1)]
@@ -285,11 +242,6 @@ def orientaciones_crop(crop: np.ndarray, n: int = 8) -> list[np.ndarray]:
 
 
 class DinoEmbedder:
-    """DINOv2 cargado UNA sola vez. Si `local_dir` existe se usa sin internet (RNF-08).
-
-    orientaciones > 1: el vector es el promedio de las orientaciones del recorte (orientaciones_crop),
-    calculadas en un solo lote para que el costo extra en CPU sea menor."""
-
     def __init__(self, model_name="facebook/dinov2-base", local_dir=None, pooling="cls", device=None, input_size=224,
                  orientaciones: int = 1):
         import torch
@@ -321,13 +273,9 @@ class DinoEmbedder:
 
 
 def guardar_modelo_local(dest: str | Path, model_name="facebook/dinov2-base") -> None:
-    """dest p. ej. 'models/dinov2-base' o 'models/dinov2-small'."""
-    """Ejecutar UNA vez con internet; después el sistema funciona sin conexión."""
     from transformers import AutoModel
     AutoModel.from_pretrained(model_name).save_pretrained(str(dest))
 
-
-# ----------------------------------------------------------------- sistema completo
 @dataclass
 class ResultadoConsulta:
     resultados: pd.DataFrame
@@ -338,7 +286,7 @@ class ResultadoConsulta:
     metricas_mascara: dict = field(default_factory=dict)
     nitidez: float = 0.0
     advertencias: list = field(default_factory=list)
-    vector: np.ndarray | None = None          # embedding crudo de la consulta (lo usa playground.py)
+    vector: np.ndarray | None = None          # embedding crudo de la consulta 
     metodo_segmentacion: str = "sam"          # "sam" | "respaldo_otsu" | "sam_dudosa"
     ti: str = ""                              # marca de tiempo de inicio (ISO 8601)
     tf: str = ""                              # marca de tiempo de fin
@@ -355,7 +303,6 @@ class PollenSystem:
         self.cfg = CropConfig()
 
     def cargar(self) -> "PollenSystem":
-        """Carga base, DINOv2 y SAM una sola vez (no cuenta en el tiempo de inferencia)."""
         from pollen_db import ReferenceDB
         self.db = ReferenceDB.load(self.db_path)
         self.cfg = self.db.crop_config
@@ -369,7 +316,6 @@ class PollenSystem:
 
     def consultar(self, source, name: str | None = None, k: int = 5, exclude_rel_path: str | None = None,
                   por_especie: bool = True, strict_mask: bool = True) -> ResultadoConsulta:
-        """Consulta completa desde un archivo/bytes. tiempo_s = Tf - Ti (comportamiento temporal [44])."""
         if self.db is None:
             self.cargar()
         ti = datetime.now().isoformat(timespec="milliseconds")
@@ -381,8 +327,6 @@ class PollenSystem:
 
     def consultar_array(self, rgb: np.ndarray, k: int = 5, exclude_rel_path: str | None = None,
                         por_especie: bool = True, strict_mask: bool = True) -> ResultadoConsulta:
-        """Mismo flujo que consultar() para una imagen ya cargada (variantes del coeficiente de variación).
-        Omite solo la lectura del archivo; segmentación, recorte, embedding y ranking son idénticos."""
         if self.db is None:
             self.cargar()
         ti = datetime.now().isoformat(timespec="milliseconds")

@@ -1,16 +1,4 @@
-"""Aplicación del sistema (Módulo 4 – Resultados del informe). Ejecutar en Windows:
 
-    streamlit run app.py --server.address 127.0.0.1
-
-Tres secciones (barra lateral):
-  * Identificar una muestra: sube una foto y muestra los candidatos más parecidos de la colección.
-  * Explorar la colección: mapa de la colección y vecinos de cada imagen (playground integrado).
-  * Resultados de la validación: gráficos de los indicadores (lee outputs/resultados).
-
-Criterios de presentación (pedidos del asesor): una sola imagen de consulta; mismo género = mismo color;
-la similitud se presenta como parecido visual, no como probabilidad; sin términos técnicos de los modelos.
-Seguridad (RNF-07/08): solo localhost; la imagen se procesa en memoria y no se guarda.
-"""
 import sys
 from pathlib import Path
 
@@ -42,7 +30,6 @@ def sistema():
 
 
 def faltantes():
-    """Comprueba los archivos necesarios antes de cargar nada (mensaje claro en vez de un error)."""
     f = []
     if not DB_PATH.exists():
         f.append("la colección de referencia (outputs\\referencia.db)")
@@ -65,8 +52,6 @@ def mostrar_imagen(ruta: Path):
     else:
         st.caption("(imagen de referencia no disponible en este equipo)")
 
-
-# ------------------------------------------------------------------ sección 1
 def identificar():
     st.caption("Suba la fotografía de un grano y el sistema le mostrará las especies de la colección de referencia "
                "que más se le parecen. La identificación final la confirma el especialista.")
@@ -165,8 +150,6 @@ def identificar():
     st.download_button("Descargar candidatos (CSV)", tabla.round(1).to_csv(index=False).encode("utf-8-sig"),
                        file_name=f"candidatos_{Path(archivo.name).stem}.csv", mime="text/csv")
 
-
-# ------------------------------------------------------------------ sección 2
 def explorar():
     if not DB_PATH.exists():
         st.error("No se encontró la colección de referencia. Contacte al administrador.")
@@ -175,7 +158,6 @@ def explorar():
     explorador(embebido=True)
 
 
-# ------------------------------------------------------------------ sección 3
 def resultados():
     st.caption("Indicadores obtenidos al evaluar el sistema con la colección de referencia.")
     mostrar_resultados(st, RESULTADOS)

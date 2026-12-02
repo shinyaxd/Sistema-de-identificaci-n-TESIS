@@ -1,11 +1,4 @@
-"""Reúne los resultados de outputs\\resultados\\ en un solo Excel con gráficos (nativos de Excel, editables).
 
-    python exportar_excel.py                    # crea outputs\\resultados_tesis.xlsx
-
-Correr después de evaluate.py (y, si se usaron, --consultas, --cv, --particiones y comparar_variantes.py).
-Cada hoja tiene la tabla de datos y su gráfico; en Excel se puede cambiar el estilo, copiar el gráfico
-a Word o PowerPoint, o hacer gráficos nuevos con las tablas.
-"""
 import json
 import sys
 from pathlib import Path
@@ -38,7 +31,6 @@ def leer(nombre):
 
 
 def tabla(ws, df, fila=1, col=1, titulo=None):
-    """Escribe df con encabezado azul. Devuelve (fila_encabezado, fila_ultima)."""
     if titulo:
         ws.cell(fila, col, titulo).font = Font(bold=True, size=12, color=AZUL)
         fila += 1
@@ -138,7 +130,6 @@ def main():
     wb = Workbook()
     hoja_resumen(wb, top, ciego, comp, cv, rec)
 
-    # --- Top-k: una columna por nivel y esquema
     ws = wb.create_sheet("Exactitud Top-k")
     piv = top.pivot(index="K", columns="nivel", values="top_k_evaluables_%")
     piv.columns = [f"{NIVEL.get(c, c)} (leave-one-out)" for c in piv.columns]
@@ -152,12 +143,10 @@ def main():
                    range(2, piv.shape[1] + 1), "H2")
     tabla(ws, top.assign(nivel=top["nivel"].map(NIVEL)), fila=f1 + 3, titulo="Detalle leave-one-out")
 
-    # --- calidad del ranking
     if rec is not None:
         ws = wb.create_sheet("Calidad del ranking")
         tabla(ws, rec.assign(nivel=rec["nivel"].map(NIVEL)), titulo="P@K, mAP@K y P@NR (leave-one-out, imagen a imagen)")
 
-    # --- tiempo
     if comp:
         ws = wb.create_sheet("Tiempo y completion")
         nombres = {"t_validacion": "Validación de la imagen", "t_segmentacion": "Aislamiento del grano",
@@ -178,7 +167,6 @@ def main():
             f0, f1 = tabla(ws, h, fila=f1 + len(gen) + 6, titulo="Distribución del tiempo por consulta")
             grafico_barras(ws, "Tiempo por consulta", "Segundos", "Nº de consultas", f0, f1, 1, [2], f"E{f0}")
 
-    # --- CV
     if cv is not None:
         ws = wb.create_sheet("Coef. de variación")
         d = cv[["rel_path", "species", "CV_%", "rango_original", "variantes_fallidas"]].sort_values("CV_%")
@@ -195,7 +183,6 @@ def main():
             f0b, f1b = tabla(ws, pv, fila=f1 + 3, titulo="Posición de la especie correcta según la modificación")
             grafico_barras(ws, "Posición media por modificación", "Modificación", "Posición", f0b, f1b, 1, [2], f"H{f0b}")
 
-    # --- particiones
     if part is not None:
         ws = wb.create_sheet("Particiones")
         f0, f1 = tabla(ws, part, titulo="Particiones aleatorias repetidas")
@@ -207,14 +194,12 @@ def main():
         grafico_lineas(ws, "Exactitud por partición", "Partición", "% de aciertos", f0, f1, 1, idx,
                        f"A{f1 + len(resumen) + 7}")
 
-    # --- similitud coseno
     if cos is not None:
         ws = wb.create_sheet("Similitud")
         f0, f1 = tabla(ws, cos, titulo="Similitud coseno de los candidatos (leave-one-out)")
         grafico_barras(ws, "Similitud media por posición", "Grupo", "Similitud (%)", f0, f1, 1,
                        [list(cos.columns).index("similitud_pct_media") + 1], "J2", maximo=100)
 
-    # --- variantes
     if comp_var.exists():
         ws = wb.create_sheet("Variantes probadas")
         tabla(ws, pd.read_csv(comp_var, encoding="utf-8-sig"), titulo="Comparación de variantes (desarrollo)")

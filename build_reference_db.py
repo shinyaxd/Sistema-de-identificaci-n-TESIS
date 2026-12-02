@@ -1,15 +1,4 @@
-"""Construye la base de referencia (SQLite) y el registro de revisión de máscaras.
 
-Uso:
-    python build_reference_db.py --data data/referencia
-
-Flujo (se puede repetir sin volver a correr SAM: las máscaras quedan en outputs/masks):
-  1. SAM genera la máscara de cada imagen -> outputs/masks/<especie>/<archivo>.png
-  2. Se guarda una miniatura con el contorno para revisarla -> outputs/auditoria/
-  3. Se escribe outputs/revision_mascaras.csv. Tú llenas la columna `revision_manual` (ok / error).
-  4. Al volver a ejecutar, las imágenes marcadas `error` quedan FUERA de la galería (sin borrar archivos).
-  5. Recorte cuadrado + DINOv2 -> embeddings -> SQLite (con el scaler guardado).
-"""
 import argparse
 import sys
 from pathlib import Path
@@ -74,7 +63,7 @@ def main():
         mpath = masks_dir / Path(rel).with_suffix(".png")
         try:
             rgb = load_image(p)
-        except Exception as e:                      # imagen ilegible o muy pequeña: se registra y se excluye
+        except Exception as e:                      # imagen ilegible o muy pequeña se registra y se excluye
             print(f"  [EXCLUIDA] {rel}: {e}")
             rows.append({"rel_path": rel, "species": p.parent.name, "file_name": p.name, "auto_ok": False,
                          "motivo_auto": f"no se pudo cargar: {e}", "carga_error": True})

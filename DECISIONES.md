@@ -124,7 +124,7 @@ Las variantes del CV (D2) se mantienen: el CV mide la estabilidad; D12 intenta m
 [+0,7; +5,1]) se observó con pooling *mean*, no con CLS. Se mantienen las 4 orientaciones por la
 invariancia exacta a giros de 90° y su bajo costo (0,36 s por consulta), no por un aumento de exactitud.
 
-### D13. K = 20 como valor principal (K = 1, 3, 5 y 10 complementarios)
+### D13. K = 20 como valor principal (K = 1, 5, 10 y 15 complementarios)
 K = 20 es el valor principal del sistema y de la evaluación, como en Pollen AI Atlas, que evalúa la
 recuperación de polen con P@20 y mAP@20 [11]; la app muestra 20 candidatos por defecto (el usuario puede
 reducirlos). El diseño inicial usaba K = 5; el cambio se hizo tras ver los resultados y debe declararse así
@@ -213,6 +213,29 @@ Cambios al integrarlo:
 - Mismo género = mismo color que en la app; la relación con la muestra se indica con la forma del punto
   (★ misma especie, ◆ mismo género, ● otro) y con texto.
 - Sin el recorte «entrada del modelo» ni términos técnicos, salvo con «Mostrar detalles técnicos».
+
+### D20. Análisis interno para el documento (observaciones del asesor)
+*Archivo:* `analisis_tesis.py`. Reúne por código todo el análisis interno: EDA de la colección (familias, géneros,
+imágenes por especie, vistas y resolución); exactitud Top-k con K = 1, 5, 10, 15 y 20 por género (nivel principal),
+especie y familia, **comparada con el azar** (ranking aleatorio, 10 repeticiones), porque a nivel de familia el azar ya
+acierta mucho (las familias grandes como Asteraceae dominan); prueba ciega y particiones aleatorias; calidad del
+ranking; exactitud por familia, por vista y según el número de imágenes del género; confusiones más frecuentes;
+distribución de similitudes en el espacio euclidiano (‖a − b‖² = 2 − 2·cos para vectores de norma 1); ejemplos
+específicos como en la app y figuras de segmentación. Usa los vectores y máscaras guardados.
+
+### D21. Validación externa
+*Archivo:* `validacion_externa.py`. Evalúa el sistema con imágenes de otras fuentes (otros microscopios y
+protocolos). La descarga solo usa una lista de URLs armada por los autores (no recorre sitios), con filtros de
+formato, resolución mínima (256 px), duplicados y género presente en la colección; al evaluar se excluyen las
+imágenes que no se pueden segmentar. Se registra la fuente y la licencia de cada imagen para citarlas.
+Las imágenes externas no se suben al repositorio (`data_externa/` en `.gitignore`).
+
+### D22. Códigos de muestra y tabla de familias
+Las carpetas «CRMP 026», «CRMP 037» y «CRMP 043» son códigos de muestras sin nombre científico. Por decisión de los
+autores se agrupan como el género «CRMP» (sin familia asignada). Los nombres que llevan código al final
+(«Enydra sessilifolia - CRMP 025») conservan su género científico.
+`data/taxonomia_borrador.csv` asigna familia (APG IV) a los 323 géneros con nombre científico y anota nombres dudosos
+o reclasificados; debe validarlo el especialista antes de copiarlo como `data/taxonomia.csv`.
 
 ## Decisiones que se mantienen
 - Segmentación: heurística Multi-Otsu en el canal *a* de LAB [35, 36] que guía a SAM ViT-B [37].

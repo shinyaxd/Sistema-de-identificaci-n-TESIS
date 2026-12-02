@@ -1,0 +1,11 @@
+﻿Posición,Especie candidata,Género,Coseno,Similitud en la app (%),Mismo género,Misma especie
+1,Bunchosia armeniaca,Bunchosia,0.6477174577705768,82.38587288852884,✓,✓
+2,Erodium malacoides,Erodium,0.5287956025487864,76.43978012743932,,
+3,Erodium cicutarium,Erodium,0.47556688218015647,73.77834410900782,,
+4,Euphorbia viridis,Euphorbia,0.39748815733289344,69.87440786664467,,
+5,Citrus limon,Citrus,0.3951868429293901,69.7593421464695,,
+6,Pectocarya anomala,Pectocarya,0.38648773598555397,69.3243867992777,,
+7,Allionia incarnata,Allionia,0.37122303914378313,68.56115195718915,,
+8,Passiflora tripartita,Passiflora,0.36679814428192475,68.33990721409624,,
+9,Dictyophragmus englerianus,Dictyophragmus,0.3623038727457425,68.11519363728713,,
+10,Olea europaea,Olea,0.3448277741438137,67.24138870719068,,

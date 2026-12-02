@@ -1,14 +1,4 @@
-"""Cálculos del playground (sin interfaz), para poder probarlos por separado.
 
-Usa la misma clase ReferenceDB que la app, así que el espacio "sistema" es
-EXACTAMENTE el que se usa para buscar: (x - mean) / scale  ->  L2.
-
-Cambios al integrarlo en la app (DECISIONES.md, D19):
-  * genero() usa la misma función que evaluate.py.
-  * leave_one_out(): por género, el ranking cuenta ESPECIES distintas (como la app y evaluate.py),
-    así las cifras coinciden con las de la tesis; y la matriz de distancias se calcula sin crear el
-    arreglo de 689 x 689 x 384 (usaba ~1,4 GB de memoria).
-"""
 from __future__ import annotations
 
 from pathlib import Path

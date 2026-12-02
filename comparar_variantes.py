@@ -1,24 +1,4 @@
-"""Compara DINOv2 ViT-S/14 vs ViT-B/14 (los dos que declara el informe [41]), recorte con/sin máscara y
-búsqueda menos sensible a la rotación (1, 4 u 8 orientaciones [13]), usando las máscaras ya guardadas
-(NO vuelve a correr SAM). Requiere haber ejecutado build_reference_db.py.
 
-    python comparar_variantes.py                         # ambos modelos x máscara sí/no x orientaciones 1/4/8
-    python comparar_variantes.py --orientaciones 1       # sin probar rotaciones (más rápido)
-    python comparar_variantes.py --modelos small         # un solo modelo
-    python comparar_variantes.py --completo              # además tamaño 160/224 y Min-Max sí/no (más lento)
-    python comparar_variantes.py --modelos small --mascara no --orientaciones 4 --tamanos 224 448 --rerank
-                                                         # resolución 448 px (D16) y re-ranking RL-Sim (D15)
-
-Reporta especie y género con K = 1, 5, 10 y 20 (y familia si existe data/taxonomia.csv).
-
-Protocolo (para que la comparación no sea "mirar el examen"):
-  * DESARROLLO: leave-one-out solo con la galería sin las imágenes ciegas. Aquí se ELIGE la variante
-    (criterio: Top-5 por especie, el K del diseño).
-  * CIEGO: ~20 % de las especies con 2+ fotos dejan 1 imagen fuera de la galería. Se reporta una vez.
-  * IC95 % bootstrap y diferencias pareadas (small vs base; con vs sin rotaciones).
-
-Tiempo aproximado en CPU: con 8 orientaciones cada imagen pasa 8 veces por DINOv2 (en un lote).
-"""
 import argparse
 import sys
 import time
@@ -73,7 +53,7 @@ def run(a, embedder_cls=DinoEmbedder):
         crops = [square_crop(load_image(data / r), np.array(Image.open(mp)) > 0, cfg)
                  for r, mp in zip(meta["rel_path"], mask_paths)]
         for name, emb in embedders.items():
-            emb.input_size = size if size % 14 == 0 else 224      # 448 -> DINOv2 ve 32x32 parches [cita 41]
+            emb.input_size = size if size % 14 == 0 else 224      # 448 -> DINOv2 ve 32x32 parches [41]
             t0 = time.perf_counter()
             V = np.stack([emb.embed_orientaciones(c, n_or) for c in crops])          # (n, n_or, d)
             ms_img[(name, n_or, size)] = 1000 * (time.perf_counter() - t0) / len(crops)
@@ -88,7 +68,6 @@ def run(a, embedder_cls=DinoEmbedder):
     def escalar(X, use):
         return StandardScaler().fit(X[gal]).transform(X) if use else X
 
-    # ---- desarrollo
     rows, hits5 = [], {}
     for (name, apply_mask, size, stretch, n, pooling), X in feats.items():
         for use_scaler in (True, False):
@@ -108,7 +87,6 @@ def run(a, embedder_cls=DinoEmbedder):
             rows.append(r)
     res = pd.DataFrame(rows).sort_values(["dev_species_top5_%", "dev_species_top1_%"], ascending=False).reset_index(drop=True)
 
-    # ---- línea base HOG (opcional, sin orientaciones)
     if not a.sin_hog:
         try:
             from pollen_tools import extract_embedding
@@ -132,7 +110,6 @@ def run(a, embedder_cls=DinoEmbedder):
     print("\n== Desarrollo (leave-one-out sin imágenes ciegas), ordenado por Top-5 de especie ==")
     print(res[cols].head(15).round(2).to_string(index=False))
 
-    # ---- mejor variante por modelo -> prueba ciega
     summary, best = [], {}
     for name in a.modelos:
         r = res[res["modelo"] == name].iloc[0]
@@ -155,7 +132,6 @@ def run(a, embedder_cls=DinoEmbedder):
     print("\n== Mejor variante de cada modelo (elegida en desarrollo; ciego reportado una vez) ==")
     print(sm.T.to_string(header=False))
 
-    # ---- diferencias pareadas (Top-5 especie, desarrollo)
     def comparar(k1, k2, etiqueta):
         if k1 in hits5 and k2 in hits5:
             d, lo, hi = ev.paired_bootstrap_diff(hits5[k1], hits5[k2])

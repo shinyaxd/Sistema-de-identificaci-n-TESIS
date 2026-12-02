@@ -1,16 +1,4 @@
-"""Validación del sistema (OE4). Guarda todo en outputs\\resultados\\  (Windows).
 
-    python evaluate.py                     # indicadores sobre la base: Top-K, mAP@K, P@NR, coseno, umbral
-    python evaluate.py --clustering        # + clustering jerárquico (análisis complementario [24])
-    python evaluate.py --detector          # detector automático de máscaras vs tu revisión manual
-    python evaluate.py --consultas 100     # Completion Rate + tiempo de inferencia con el pipeline completo
-    python evaluate.py --consultas -1      # ... con TODAS las imágenes de la base
-    python evaluate.py --cv 30             # coeficiente de variación del ranking ante modificaciones mínimas
-    python evaluate.py --particiones 10 --n-galeria 400
-                                           # 10 particiones aleatorias: 400 imágenes de base y el resto como consultas
-
-Numeración de referencias = informe de tesis (Vancouver). Detalle en DECISIONES.md.
-"""
 import argparse
 import json
 import sys
@@ -28,7 +16,7 @@ sys.path.insert(0, str(ROOT / "src"))
 import pollen_eval as ev                                    # noqa: E402
 from pollen_db import ReferenceDB, set_meta                  # noqa: E402
 
-KS = (1, 3, 5, 10, 20)    # K = 5 es el del diseño; si los resultados se alejan, se reportan 10 y 20 (D13)
+KS = (1, 3, 5, 10, 15, 20)  # K = 20 principal según literatura; 1, 5, 10 y 15 complementarios (D13)
 
 
 def guardar_json(obj, path):
@@ -72,7 +60,6 @@ def main():
           + (f", {meta['family'].nunique()} familias" if "family" in niveles else "")
           + f" | {Xs.shape[1]} dimensiones ({db.config.get('dino', '?')}, orientaciones={db.crop_config.orientaciones})")
 
-    # ---- Exactitud Top-k por especie, género y familia: leave-one-out [12] y prueba ciega
     top = pd.concat([ev.topk_accuracy(meta, Xs, ks=KS, level=nv) for nv in niveles])
     guardar_csv(top, out / "topk_loo.csv")
     guardar_csv(ev.ranking_detalle(meta, Xs), out / "loo_por_consulta.csv")      # qué imagen se consultó y dónde quedó
@@ -85,7 +72,6 @@ def main():
         guardar_csv, out / "conjunto_ciego.csv")
     print(f"\n== Prueba ciega ({len(blind)} consultas fuera de la galería) ==\n", ciego.round(2).to_string(index=False))
 
-    # ---- Particiones aleatorias repetidas (qué imágenes entran a la base y cuáles se evalúan)
     if a.particiones:
         n_gal = min(a.n_galeria, len(meta) - 1)
         pr, pdet = ev.particiones_aleatorias(meta, Xs, a.particiones, n_gal, KS, a.semilla)
@@ -96,24 +82,21 @@ def main():
         print(pr[["particion", "evaluables_especie", "evaluables_genero"] + cols].round(1).to_string(index=False))
         print("media ± DE:", ", ".join(f"{c} {pr[c].mean():.1f} ± {pr[c].std(ddof=1):.1f}" for c in cols if "top5" in c or "top20" in c))
 
-    # ---- Calidad del ranking: P@K, mAP@K [11] y P@NR [12] (ranking de imágenes)
-    rr = [ev.retrieval_metrics(meta, Xs, ks=(1, 5, 10, 20), level=nv) for nv in niveles]
+    rr = [ev.retrieval_metrics(meta, Xs, ks=(1, 5, 10, 15, 20), level=nv) for nv in niveles]
     rec = pd.concat([r[0] for r in rr])
     guardar_csv(rec, out / "recuperacion_loo.csv")
     guardar_csv(rr[0][1], out / "recuperacion_loo_por_consulta.csv")
-    rec_c = pd.concat([ev.retrieval_metrics(meta, Xs, ks=(1, 5, 10, 20), query_idx=blind, gallery_idx=gal, level=nv)[0]
+    rec_c = pd.concat([ev.retrieval_metrics(meta, Xs, ks=(1, 5, 10, 15, 20), query_idx=blind, gallery_idx=gal, level=nv)[0]
                        for nv in niveles])
     guardar_csv(rec_c, out / "recuperacion_ciego.csv")
     print("\n== Calidad del ranking (imagen a imagen): P@K, mAP@K [11], P@NR [12] ==")
     print("leave-one-out\n", rec.round(2).to_string(index=False))
     print("prueba ciega\n", rec_c.round(2).to_string(index=False))
 
-    # ---- Similitud coseno de los candidatos (distribución, no valor absoluto [26])
     cs = ev.cosine_summary(meta, Xs, k=5)
     guardar_csv(cs, out / "similitud_coseno.csv")
     print("\n== Similitud coseno de los candidatos Top-5 (leave-one-out) [26] ==\n", cs.round(3).to_string(index=False))
 
-    # ---- Umbral de especie no registrada (mundo abierto [27])
     nov = ev.novelty_threshold(meta, Xs, seed=a.semilla)
     guardar_json(nov, out / "umbral.json")
     print("\n== Umbral especie no registrada [27] ==\n", json.dumps(nov, indent=2, ensure_ascii=False))
@@ -124,20 +107,17 @@ def main():
         if not nov["aplicable"]:
             print("   -> AUC no distinguible del azar (IC95 incluye 0,5): la app NO mostrará el aviso de especie no registrada.")
 
-    # ---- Clustering jerárquico (complementario [24])
     if a.clustering:
         cl = pd.DataFrame([ev.hierarchical_clustering(meta, Xs, m) for m in ("average", "complete")])
         guardar_csv(cl, out / "clustering.csv")
         print("\n== Clustering jerárquico, coseno (complementario) [24] ==\n", cl.round(3).to_string(index=False))
 
-    # ---- Detector de máscaras vs revisión manual
     if a.detector:
         rev = pd.read_csv(Path(a.db).parent / "revision_mascaras.csv", dtype=str, encoding="utf-8-sig").fillna("")
         d = ev.detector_vs_manual(rev)
         guardar_json(d, out / "detector_mascaras.json")
         print("\n== Detector de máscaras vs revisión manual ==\n", json.dumps(d, indent=2, ensure_ascii=False))
 
-    # ---- Pipeline completo: registro de ejecución, Completion Rate, tiempo, CV
     if a.consultas or a.cv:
         from pollen_pipeline import ErrorConsulta, PollenSystem, load_image
         data = carpeta_datos(db)
@@ -199,7 +179,6 @@ def main():
 
 
 def registrar_consulta(sys_, data, meta, i, ErrorConsulta) -> dict:
-    """Una fila del registro de ejecución: Ti, Tf, tiempos por etapa, Top-5 y estado (informe, instrumento c)."""
     rp, sp = meta.at[i, "rel_path"], meta.at[i, "species"]
     fila = {"rel_path": rp, "especie_esperada": sp}
     try:

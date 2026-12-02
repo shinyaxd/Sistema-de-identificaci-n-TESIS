@@ -1,10 +1,4 @@
-"""Elementos de presentación compartidos por app.py y playground.py.
 
-* Colores por género: el mismo género tiene el mismo color en las tarjetas y en el mapa.
-* Tarjetas de candidatos con el nombre científico en cursiva (convención botánica).
-* Gráficos de la sección «Resultados de la validación» (leen outputs/resultados).
-Sin términos técnicos en lo que ve el usuario (pedido del asesor).
-"""
 import html
 import json
 from pathlib import Path
@@ -22,8 +16,6 @@ GRIS = "#C8CDD2"
 
 
 def colores_genero(especies) -> dict:
-    """Asigna un color a cada género en el orden en que aparece (los primeros candidatos reciben
-    los colores más distintos). Devuelve {género: color}."""
     out = {}
     for sp in especies:
         g = genero(sp)
@@ -63,23 +55,22 @@ def leyenda_generos(colores: dict) -> str:
 
 CSS_LIMPIO = """
 <style>
-/* Ocultar solo lo de desarrollador (menú, botón Deploy, pie); NO la barra superior. */
 #MainMenu, footer, .stDeployButton, [data-testid="stAppDeployButton"], [data-testid="stDecoration"] {display: none !important;}
 .block-container {padding-top: 1.2rem; max-width: 1400px;}
-/* Cargador de archivos en español */
+
 [data-testid="stFileUploaderDropzoneInstructions"] small, [data-testid="stFileUploaderDropzoneInstructions"] span {display: none;}
 [data-testid="stFileUploaderDropzoneInstructions"] > div::after {
     content: "Arrastre la fotografía aquí · JPG o PNG · máximo 20 MB"; font-size: 0.9rem; color: #555;}
 [data-testid="stFileUploaderDropzone"] button {font-size: 0 !important;}
 [data-testid="stFileUploaderDropzone"] button::after {content: "Elegir fotografía"; font-size: 0.95rem;}
 [data-testid="stFileUploaderDropzone"] button svg, [data-testid="stFileUploaderDropzone"] button span {display: none;}
-/* Encabezado */
+
 .polen-header {display:flex; align-items:center; gap:14px; padding:14px 20px; border-radius:10px;
     background: linear-gradient(90deg, #0b3d5c 0%, #0072B2 100%); color:white; margin-bottom:8px;}
 .polen-header h1 {color:white !important; font-size:1.6rem !important; margin:0 !important; padding:0 !important;}
 .polen-header p {margin:2px 0 0 0; opacity:0.85; font-size:0.9rem;}
 .polen-header .logo {font-size:2.2rem; line-height:1;}
-/* Quitar el ícono de enlace junto a los títulos */
+
 [data-testid="stHeaderActionElements"], .stMarkdown h1 a, .stMarkdown h2 a, .stMarkdown h3 a {display:none !important;}
 </style>
 """
@@ -90,8 +81,6 @@ ENCABEZADO = """
 <p>Herramienta de apoyo para el reconocimiento de especies por similitud visual</p></div></div>
 """
 
-
-# ------------------------------------------------------------------ sección de resultados
 def _leer(res: Path, nombre: str):
     p = res / nombre
     if not p.exists():
@@ -103,7 +92,6 @@ def _leer(res: Path, nombre: str):
 
 
 def mostrar_resultados(st, res: Path):
-    """Panel de resultados de la validación (lee lo que dejó evaluate.py)."""
     import plotly.graph_objects as go
 
     def plot(fig):

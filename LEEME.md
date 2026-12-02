@@ -17,6 +17,9 @@ evaluate.py              indicadores de la tesis + registro de ejecución
 ficha_expertos.py        ficha de validación por expertos (prueba ciega) y su resumen
 comparar_variantes.py    comparación de variantes con prueba ciega
 exportar_excel.py        reúne los resultados en outputs\resultados_tesis.xlsx con gráficos
+analisis_tesis.py        análisis completo para el documento: EDA, Top-k, ejemplos, figuras y tablas
+validacion_externa.py    validación con imágenes de otras fuentes (descarga con filtros + evaluación)
+data\taxonomia_borrador.csv  familia de cada género (borrador para que lo valide el especialista)
 app.py                   aplicación: identificar, explorar la colección y ver resultados
 playground.py            playground de distancias reales (integrado en la app; solo, muestra la vista técnica)
 src\playground_core.py   cálculos del playground (vecinos, mapa centrado, t-SNE, leave-one-out)
@@ -71,8 +74,15 @@ Coloca el checkpoint de SAM ViT-B en `src\sam_vit_b_01ec64.pth`.
    `python ficha_expertos.py resumir --ficha outputs\validacion_expertos\ficha_validacion.csv`
 10. Opcional, particiones aleatorias repetidas (qué imágenes entran a la base y cuáles se evalúan):
     `python evaluate.py --particiones 10 --n-galeria 400`
-11. `python exportar_excel.py` → `outputs\resultados_tesis.xlsx`, con una hoja y un gráfico por indicador.
-12. `streamlit run app.py` → la aplicación, con tres secciones en la barra lateral:
+11. **Análisis para el documento** (minutos; no usa SAM ni DINOv2):
+    copie `data\taxonomia_borrador.csv` como `data\taxonomia.csv` cuando el especialista lo valide, y ejecute
+    `python analisis_tesis.py` → `outputs\analisis\` con las figuras F01–F11 (PNG 300 dpi), las tablas
+    T01–T11 (CSV y `analisis_tesis.xlsx`) y `resumen.md`. Para elegir los ejemplos específicos:
+    `python analisis_tesis.py --ejemplos "Especie/archivo1.JPG" "Especie/archivo2.JPG"`
+    **Validación externa:** `python validacion_externa.py descargar --urls fuentes_externas.csv` (opcional) y
+    `python validacion_externa.py evaluar` → `outputs\validacion_externa\`.
+12. `python exportar_excel.py` → `outputs\resultados_tesis.xlsx`, con una hoja y un gráfico por indicador.
+13. `streamlit run app.py` → la aplicación, con tres secciones en la barra lateral:
     **Identificar una muestra**, **Explorar la colección** (el playground integrado) y
     **Resultados de la validación** (gráficos de los indicadores).
     La vista técnica completa del explorador: `streamlit run playground.py`, o el interruptor

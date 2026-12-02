@@ -1,15 +1,4 @@
-"""Métricas de la tesis (sección 3.6.3 y Anexo de operacionalización). Solo numpy/scipy/sklearn.
 
-Las referencias entre corchetes siguen la numeración Vancouver del informe de tesis
-(ver DECISIONES.md):
-    [11] Biricz et al. (Pollen AI Atlas)  -> mAP@K en recuperación imagen a imagen
-    [12] Martinsen et al.                 -> leave-one-out y P@NR en recuperación de polen
-    [13] Breznik et al.                   -> Top-K y sensibilidad a rotaciones
-    [24] Rebiai et al.                    -> clustering jerárquico con distancia coseno (complementario)
-    [26] Steck et al.                     -> el coseno no se interpreta en forma absoluta
-    [27] Feng et al.                      -> escenario de mundo abierto (especie no registrada)
-    [44] ISO/IEC 25010                    -> completitud funcional y comportamiento temporal
-"""
 from __future__ import annotations
 
 import numpy as np
@@ -20,28 +9,27 @@ from sklearn.metrics import (adjusted_rand_score, completeness_score, homogeneit
                              roc_curve)
 
 
-# ------------------------------------------------------------ niveles taxonómicos
 def nombre_limpio(s: str) -> str:
-    """Normaliza espacios (incluye el espacio duro \xa0 que traen algunos nombres de carpeta)."""
     import re
     import unicodedata
     return re.sub(r"\s+", " ", unicodedata.normalize("NFKC", str(s))).strip()
 
 
-def genero(especie: str) -> str:
-    """Género = primera palabra del nombre binomial (p. ej. 'Abutilon mollissimum' -> 'Abutilon')."""
+def es_codigo(especie: str) -> bool:
     t = nombre_limpio(especie).split(" ")
-    return t[0].capitalize() if t and t[0] else ""
+    return bool(t and t[0]) and t[0].isupper() and len(t[0]) > 1
+
+
+def genero(especie: str) -> str:
+    t = nombre_limpio(especie).split(" ")
+    if not (t and t[0]):
+        return ""
+    return t[0] if es_codigo(especie) else t[0].capitalize()
 
 
 def agregar_taxonomia(meta: pd.DataFrame, taxonomia_csv=None) -> pd.DataFrame:
-    """Añade la columna 'genus' (del nombre) y completa 'family' desde un CSV opcional.
-
-    El CSV puede tener columnas (genus, family) o (species, family). La familia NO se puede deducir
-    del nombre (Abutilon -> Malvaceae): debe venir de una tabla revisada por el palinólogo.
-    """
     m = meta.copy()
-    m["genus"] = m["species"].map(genero)
+    m["genus"] = m["species"].map(genero).replace("", np.nan)
     if "family" not in m:
         m["family"] = None
     from pathlib import Path
@@ -65,25 +53,7 @@ def _l2(x):
     n = np.linalg.norm(x, axis=1, keepdims=True)
     return x / np.where(n == 0, 1, n)
 
-
-# ------------------------------------------------------------ Top-K
-# ------------------------------------------------------------ re-ranking RL-Sim
 def rlsim_scores(Xs: np.ndarray, q: np.ndarray, g: np.ndarray, k: int = 5, lam: int = 100) -> np.ndarray:
-    """Re-ranking RL-Sim de Pedronette y Torres [43] con la medida de intersección, en tiempo de consulta.
-
-    Idea: dos imágenes relevantes entre sí tienden a tener listas de vecinos parecidas. Para cada consulta
-    q y cada uno de sus λ primeros candidatos j se compara la lista Top-k de q con la de j:
-        ψ(τq, τj, k) = (1/k) · Σ_{kc=1..k} |N(q, kc) ∩ N(j, kc)|        (ec. 10 de [43])
-        d(τq, τj, k) = 1 / (1 + ψ)                                       (ec. 11)
-    Los λ primeros se reordenan por d; los demás quedan detrás con 1 + distancia original (Algoritmo 1,
-    líneas 9-12). Cada lista incluye a la propia imagen en la 1.ª posición, como en [43].
-
-    Adaptación (decisión de los autores, DECISIONES.md D15):
-      * Una sola iteración (T = 1): la galería es fija y la consulta es nueva, como en la app. La lista
-        de j se calcula sobre la galería más la consulta (su similitud con j se conoce en ese momento).
-      * Empates en d se resuelven con la similitud coseno original.
-    Devuelve una matriz de puntajes (consultas x galería), mayor = mejor; la consulta misma = -inf.
-    """
     Xn = _l2(Xs)
     S = Xn[q] @ Xn[g].T
     S[q[:, None] == g[None, :]] = -np.inf
@@ -114,10 +84,6 @@ def rlsim_scores(Xs: np.ndarray, q: np.ndarray, g: np.ndarray, k: int = 5, lam: 
 
 
 def _hits(meta, Xs, ks, query_idx, gallery_idx, level, rerank: dict | None = None, S=None):
-    """Núcleo común: acierto por consulta para cada K, con la propia consulta excluida.
-
-    rerank = {"k": .., "lam": ..} aplica RL-Sim [43] antes de agrupar por especie.
-    S: matriz de puntajes ya calculada (para no repetir el re-ranking entre niveles)."""
     n = len(meta)
     q = np.arange(n) if query_idx is None else np.asarray(query_idx)
     g = np.arange(n) if gallery_idx is None else np.asarray(gallery_idx)
@@ -133,7 +99,7 @@ def _hits(meta, Xs, ks, query_idx, gallery_idx, level, rerank: dict | None = Non
             S[q[:, None] == g[None, :]] = -np.inf
     elif not (valid[q].all() and valid[g].all()):
         raise ValueError("S precalculada requiere etiquetas completas en el nivel pedido")
-    # Ranking POR ESPECIE (igual que la app): cada especie puntúa con su mejor imagen y el Top-K
+    # Ranking POR ESPECIE, cada especie puntúa con su mejor imagen y el Top-K
     # contiene K especies distintas.
     codes, _ = pd.factorize(meta["species"].to_numpy()[g])
     perm = np.argsort(codes, kind="stable")
@@ -155,11 +121,6 @@ def _hits(meta, Xs, ks, query_idx, gallery_idx, level, rerank: dict | None = Non
 
 def topk_accuracy(meta: pd.DataFrame, Xs: np.ndarray, ks=(1, 3, 5, 10), query_idx=None, gallery_idx=None,
                   level: str = "species", rerank: dict | None = None, S=None) -> pd.DataFrame:
-    """Top-K accuracy con exclusión de la propia consulta (leave-one-out).
-
-    Ranking por especie (mejor imagen de cada una). Acierto = la especie correcta está entre las K primeras.
-    'evaluables' = consultas cuya especie tiene otra imagen en la galería; solo esas pueden acertar.
-    """
     hits, evaluable, nq = _hits(meta, Xs, ks, query_idx, gallery_idx, level, rerank, S)
     rows = []
     for k in ks:
@@ -170,27 +131,8 @@ def topk_accuracy(meta: pd.DataFrame, Xs: np.ndarray, ks=(1, 3, 5, 10), query_id
                      "n_evaluables": int(evaluable.sum()), "n_consultas": nq})
     return pd.DataFrame(rows)
 
-
-# ------------------------------------------------------------ recuperación a nivel de imagen
 def retrieval_metrics(meta: pd.DataFrame, Xs: np.ndarray, ks=(1, 5, 10), query_idx=None, gallery_idx=None,
                       level: str = "species") -> tuple[pd.DataFrame, pd.DataFrame]:
-    """Métricas de recuperación IMAGEN a IMAGEN (sin agrupar por especie), con la consulta excluida.
-
-    Para cada consulta q con R = nº de OTRAS imágenes de su especie en la galería:
-      * P@K   = (nº de imágenes relevantes entre las K primeras) / K.
-      * AP@K  = (1 / min(R, K)) * sum_{i<=K} P@i * rel(i)   ->  mAP@K = promedio sobre consultas.
-                Es la métrica que reporta Pollen AI Atlas (mAP@20) para recuperación de polen [11].
-      * P@NR  = precisión tras recuperar NR imágenes, con NR = n_c - 1 (imágenes de la especie que
-                quedan al excluir la consulta), como en Martinsen et al. [12]. Se da también la versión
-                que pesa igual a cada especie ("macro"), porque [12] la usa por el desbalance de clases.
-    Solo son evaluables las consultas con R >= 1.
-
-    Nota: el ranking de la app agrupa por especie (cada especie aparece una vez); por eso la
-    "Precisión@K" sobre ese ranking quedaría acotada a 1/K. Estas métricas usan el ranking de
-    imágenes, que es como las definen [11] y [12].
-
-    Devuelve (resumen, detalle_por_consulta).
-    """
     n = len(meta)
     q = np.arange(n) if query_idx is None else np.asarray(query_idx)
     g = np.arange(n) if gallery_idx is None else np.asarray(gallery_idx)
@@ -226,12 +168,6 @@ def retrieval_metrics(meta: pd.DataFrame, Xs: np.ndarray, ks=(1, 5, 10), query_i
 
 
 def cosine_summary(meta: pd.DataFrame, Xs: np.ndarray, k: int = 5, query_idx=None, gallery_idx=None) -> pd.DataFrame:
-    """Distribución del coseno de los candidatos recuperados (ranking por especie, como la app).
-
-    Se resume por posición (1..k) y separando el Top-1 en acierto / fallo. El coseno se reporta como
-    distribución y no como un valor absoluto de "parecido", porque su significado depende de cómo se
-    aprendieron y normalizaron los embeddings [26]. Se añade el % mostrado en la app ((cos+1)/2*100).
-    """
     n = len(meta)
     q = np.arange(n) if query_idx is None else np.asarray(query_idx)
     g = np.arange(n) if gallery_idx is None else np.asarray(gallery_idx)
@@ -260,15 +196,11 @@ def cosine_summary(meta: pd.DataFrame, Xs: np.ndarray, k: int = 5, query_idx=Non
 
 def topk_hits(meta: pd.DataFrame, Xs: np.ndarray, k: int, query_idx=None, gallery_idx=None,
               level: str = "species") -> np.ndarray:
-    """Vector booleano (acierto/fallo) de las consultas evaluables, para IC y pruebas pareadas."""
     hits, evaluable, _ = _hits(meta, Xs, (k,), query_idx, gallery_idx, level)
     return hits[k][evaluable]
 
 
 def ranking_detalle(meta: pd.DataFrame, Xs: np.ndarray, query_idx=None, gallery_idx=None, n_top: int = 5) -> pd.DataFrame:
-    """Una fila por consulta: qué imagen se consultó, posición de su especie y de su género en el ranking
-    (por especie, como la app; None si no está en la galería) y los n_top candidatos con su coseno.
-    Sirve para mostrar qué imágenes se evaluaron y contra qué galería."""
     m = meta if "genus" in meta else agregar_taxonomia(meta)
     n = len(m)
     q = np.arange(n) if query_idx is None else np.asarray(query_idx)
@@ -303,14 +235,6 @@ def ranking_detalle(meta: pd.DataFrame, Xs: np.ndarray, query_idx=None, gallery_
 
 def particiones_aleatorias(meta: pd.DataFrame, Xs: np.ndarray, n_particiones: int = 10, n_galeria: int = 400,
                            ks=(1, 5, 10, 20), seed: int = 0) -> tuple[pd.DataFrame, pd.DataFrame]:
-    """Validación por particiones aleatorias repetidas (las imágenes se permutan en cada repetición).
-
-    En cada partición, n_galeria imágenes al azar forman la base de referencia y las restantes son las
-    consultas, que el sistema nunca vio. Se repite n_particiones veces con distinta permutación y se
-    reporta media y DE. Complementa al leave-one-out [12]: muestra cuánto varía el resultado según qué
-    imágenes entren a la base. Devuelve (resumen por partición, detalle: rol de cada imagen en cada partición
-    y la posición de su especie/género si fue consulta).
-    """
     m = meta if "genus" in meta else agregar_taxonomia(meta)
     rng = np.random.default_rng(seed)
     n = len(m)
@@ -342,13 +266,11 @@ def particiones_aleatorias(meta: pd.DataFrame, Xs: np.ndarray, n_particiones: in
 
 def topk_hits_all(meta: pd.DataFrame, Xs: np.ndarray, ks, query_idx=None, gallery_idx=None, level: str = "species",
                   rerank: dict | None = None, S=None) -> dict:
-    """Como topk_hits, para varios K a la vez (y re-ranking opcional)."""
     hits, evaluable, _ = _hits(meta, Xs, ks, query_idx, gallery_idx, level, rerank, S)
     return {k: hits[k][evaluable] for k in ks}
 
 
 def bootstrap_ci(hits: np.ndarray, n_boot: int = 1000, seed: int = 0, alpha: float = 0.05):
-    """IC bootstrap (percentil) del porcentaje de aciertos."""
     rng = np.random.default_rng(seed)
     h = np.asarray(hits, dtype=float)
     means = rng.choice(h, size=(n_boot, len(h)), replace=True).mean(axis=1) * 100
@@ -356,7 +278,6 @@ def bootstrap_ci(hits: np.ndarray, n_boot: int = 1000, seed: int = 0, alpha: flo
 
 
 def paired_bootstrap_diff(hits_a: np.ndarray, hits_b: np.ndarray, n_boot: int = 2000, seed: int = 0):
-    """Diferencia (A - B) en puntos porcentuales con IC95 % pareado (mismas consultas)."""
     a, b = np.asarray(hits_a, float), np.asarray(hits_b, float)
     rng = np.random.default_rng(seed)
     idx = rng.integers(0, len(a), size=(n_boot, len(a)))
@@ -365,7 +286,6 @@ def paired_bootstrap_diff(hits_a: np.ndarray, hits_b: np.ndarray, n_boot: int = 
 
 
 def split_ciego(meta: pd.DataFrame, frac: float = 0.2, seed: int = 0):
-    """Conjunto de prueba ciego: 1 imagen de ~frac de las especies con >=2 fotos. Devuelve (galería, ciego)."""
     rng = np.random.default_rng(seed)
     multi = [s for s, c in meta["species"].value_counts().items() if c >= 2]
     chosen = rng.choice(multi, size=max(1, int(len(multi) * frac)), replace=False)
@@ -373,21 +293,7 @@ def split_ciego(meta: pd.DataFrame, frac: float = 0.2, seed: int = 0):
     gallery = np.setdiff1d(np.arange(len(meta)), blind)
     return gallery, np.array(sorted(blind))
 
-
-# ------------------------------------------------------------ umbral de especie no registrada
 def novelty_threshold(meta: pd.DataFrame, Xs: np.ndarray, n_boot: int = 1000, seed: int = 0) -> dict:
-    """Umbral sobre la similitud del Top-1 (leave-one-out).
-
-    'conocida' = especie con >=2 imágenes (al excluir la consulta, su especie sigue en la base).
-    'desconocida' = especie de 1 sola imagen (al excluirla, la especie NO está en la base).
-    El umbral maximiza el índice de Youden; se devuelve en coseno y en % ((cos+1)/2*100).
-
-    El informe no fija el umbral a priori: se determina a partir de la distribución de puntajes,
-    para el escenario de mundo abierto [27]. Criterio de uso (decisión de los autores, no tomada de
-    las referencias): el umbral se considera APLICABLE solo si el límite inferior del IC95 % bootstrap
-    del AUC supera 0,5, es decir, si el Top-1 distingue especies registradas de no registradas mejor
-    que el azar. Si no, la app NO muestra el aviso, para no dar una alerta sin sustento.
-    """
     Xn = _l2(Xs)
     S = Xn @ Xn.T
     np.fill_diagonal(S, -np.inf)
@@ -412,16 +318,8 @@ def novelty_threshold(meta: pd.DataFrame, Xs: np.ndarray, n_boot: int = 1000, se
             "tpr_conocidas": float(tpr[best]), "fpr_desconocidas": float(fpr[best]),
             "n_conocidas": int(known.sum()), "n_desconocidas": int((~known).sum())}
 
-
-# ------------------------------------------------------------ clustering jerárquico
 def hierarchical_clustering(meta: pd.DataFrame, Xs: np.ndarray, method: str = "average", n_clusters: int | None = None,
                             level: str = "species") -> dict:
-    """Clustering jerárquico aglomerativo con distancia coseno — análisis COMPLEMENTARIO.
-
-    No es un indicador de la operacionalización; sirve para explorar si los embeddings agrupan las
-    especies, como hicieron Rebiai et al. con correlación coseno y enlace promedio [24].
-    Se compara contra las etiquetas reales con ARI, homogeneidad y completitud.
-    """
     labels = meta[level].to_numpy()
     ok = pd.notna(labels)
     Z = linkage(pdist(Xs[ok], metric="cosine"), method=method)
@@ -432,15 +330,7 @@ def hierarchical_clustering(meta: pd.DataFrame, Xs: np.ndarray, method: str = "a
             "homogeneidad": float(homogeneity_score(labels[ok], pred)),
             "completitud": float(completeness_score(labels[ok], pred))}
 
-
-# ------------------------------------------------------------ indicadores del Anexo 2
 def coef_variation(ranks) -> float:
-    """CV = σ / μ x 100 de la posición de la especie correcta entre las variantes (fórmula del informe).
-
-    Se usa la desviación estándar muestral (ddof=1). Las variantes que fallaron (None) no entran en el
-    cálculo; se reportan aparte como fallos. CV = 0 significa que la especie quedó siempre en la misma
-    posición.
-    """
     r = np.asarray([x for x in ranks if x is not None], dtype=float)
     if len(r) < 2 or r.mean() == 0:
         return float("nan")
@@ -448,13 +338,11 @@ def coef_variation(ranks) -> float:
 
 
 def completion_rate(n_ok: int, n_total: int) -> float:
-    """% de consultas que terminan todo el flujo (completitud funcional, ISO/IEC 25010 [44])."""
     return 100.0 * n_ok / n_total if n_total else float("nan")
 
 
-# Modificaciones mínimas de la MISMA imagen (informe, recolección de datos, paso 4): rotaciones de 90°,
-# 180° y 270°, reflejo horizontal y variaciones leves de brillo y contraste. Se eligen porque la
-# sensibilidad a rotaciones afecta la recuperación de imágenes de microscopía [13].
+# Modificaciones mínimas de la MISMA imagen: rotaciones de 90°, 180° y 270°, reflejo horizontal y variaciones leves de brillo y contraste. 
+# Se eligen porque la sensibilidad a rotaciones afecta la recuperación de imágenes de microscopía según la literatura.
 # Solo se usan para EVALUAR la confiabilidad; NO se usan para entrenar (DINOv2 está congelado).
 # Rotaciones múltiplos de 90° con np.rot90: no interpolan ni recortan, así que no introducen bordes.
 # "Leve" = ±10 % (valor elegido por los autores; las referencias no fijan un porcentaje).
@@ -472,11 +360,6 @@ PERTURBACIONES = [
 
 
 def perturb(rgb: np.ndarray, rot: int = 0, flip: bool = False, brillo: float = 1.0, contraste: float = 1.0) -> np.ndarray:
-    """Aplica una modificación mínima a una imagen RGB float en [0,1].
-
-    rot: nº de giros de 90° (antihorario); flip: reflejo horizontal;
-    brillo: factor multiplicativo; contraste: factor alrededor de la media de la imagen.
-    """
     out = np.asarray(rgb, dtype=np.float32)
     if rot:
         out = np.rot90(out, k=rot, axes=(0, 1))
@@ -491,7 +374,6 @@ def perturb(rgb: np.ndarray, rot: int = 0, flip: bool = False, brillo: float = 1
 
 
 def detector_vs_manual(rev: pd.DataFrame) -> dict:
-    """Compara el detector automático con tu revisión manual (revision_manual = ok/error)."""
     r = rev[rev["revision_manual"].isin(["ok", "error"])].copy()
     if r.empty:
         return {"error": "completa la columna revision_manual (ok / error) en revision_mascaras.csv"}

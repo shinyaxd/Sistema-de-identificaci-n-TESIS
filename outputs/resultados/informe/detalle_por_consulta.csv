@@ -1,0 +1,690 @@
+﻿idx,rel_path,especie,genero,evaluable_genero,evaluable_especie,pos_genero,pos_especie,primer_candidato,coseno_primer_candidato
+0,Abutilon mollissimum/Abutilon mollissimum_vista.JPG,Abutilon mollissimum,Abutilon,True,False,9.0,,Wedelia latifolia,0.7291875403617372
+1,Abutilon reflexum/Abutilon reflexum_vista.JPG,Abutilon reflexum,Abutilon,True,False,4.0,,Urocarpidium mathewsii,0.7860840561958032
+2,Acalypha macrostachya/Acalypha macrostachya_vista ecuatorial.JPG,Acalypha macrostachya,Acalypha,True,True,101.0,101.0,Sporobolus virginicus,0.6751628211977364
+3,Acalypha macrostachya/Acalypha macrostachya_vista polar.JPG,Acalypha macrostachya,Acalypha,True,True,82.0,82.0,Melochia lupulina,0.5243238612652151
+4,Acanthoxanthium spinosum/Acanthoxanthium spinosum_VISTA ECUATORIAL.JPG,Acanthoxanthium spinosum,Acanthoxanthium,True,True,72.0,72.0,Tarasa operculata,0.45664953494215693
+5,Acanthoxanthium spinosum/Acanthoxanthium spinosum_VISTA POLAR.JPG,Acanthoxanthium spinosum,Acanthoxanthium,True,True,73.0,73.0,Heliopsis buphthalmoides,0.7160818033673103
+6,Achyrocline alata/Achyrocline alata_VISTA POLAR.JPG,Achyrocline alata,Achyrocline,False,False,,,Urocarpidium macrocarpum,0.7860688657536821
+7,Acmella alba/Acmella alba_VISTA ECUATORIAL.JPG,Acmella alba,Acmella,True,True,132.0,132.0,Gnaphalium dombeyanum,0.7115222878809134
+8,Acmella alba/Acmella alba_VISTA POLAR.JPG,Acmella alba,Acmella,True,True,114.0,114.0,Perityle emoryi,0.7828180856465847
+9,Acnistus arborescens/Acnistus arborescens_vista ecuatorial.JPG,Acnistus arborescens,Acnistus,True,True,11.0,11.0,Solanum pennellii,0.7351304897174106
+10,Acnistus arborescens/Acnistus arborescens_vista polar.JPG,Acnistus arborescens,Acnistus,True,True,2.0,2.0,Solanum radicans,0.5537640212465518
+11,Ageratina lobulifera/Ageratina lobulifera_VISTA POLAR.JPG,Ageratina lobulifera,Ageratina,True,False,47.0,,Aristeguietia discolor,0.5693918947129837
+12,Ageratina simulans/Ageratina simulans_VISTA ECUATORIAL.JPG,Ageratina simulans,Ageratina,True,True,2.0,2.0,Chromolaena serratuloides,0.706394036785301
+13,Ageratina simulans/Ageratina simulans_VISTA POLAR.JPG,Ageratina simulans,Ageratina,True,True,2.0,2.0,Tagetes multiflora,0.7198300796393927
+14,Ageratina sternbergiana/Ageratina sternbergiana_VISTA ECUATORIAL.JPG,Ageratina sternbergiana,Ageratina,True,True,4.0,4.0,Senecio chavanilloensis,0.6030354481940067
+15,Ageratina sternbergiana/Ageratina sternbergiana_VISTA POLAR.JPG,Ageratina sternbergiana,Ageratina,True,True,13.0,13.0,Senecio chiquianensis,0.7931754450658989
+16,Ageratum conyzoides/Ageratum conyzoides_VISTA ECUATORIAL.JPG,Ageratum conyzoides,Ageratum,True,True,73.0,73.0,Aristeguietia discolor,0.7460120871846502
+17,Ageratum conyzoides/Ageratum conyzoides_VISTA POLAR.JPG,Ageratum conyzoides,Ageratum,True,True,44.0,44.0,Aristeguietia discolor,0.7911578271187907
+18,Agrostis breviculmis/Agrostis breviculmis_vista.JPG,Agrostis breviculmis,Agrostis,True,False,29.0,,Eragrostis pectinacea,0.7645639553050856
+19,Agrostis haenkeana/Agrostis haenkeana_vista.JPG,Agrostis haenkeana,Agrostis,True,False,64.0,,Eragrostis pectinacea,0.729845720422257
+20,Alchornea discolor/Alchornea discolor_vista ecuatorial.JPG,Alchornea discolor,Alchornea,True,True,211.0,211.0,Hyptis pectinata,0.5543271844721175
+21,Alchornea discolor/Alchornea discolor_vista polar.JPG,Alchornea discolor,Alchornea,True,True,207.0,207.0,Solanum kioniotrichum,0.6116768371836041
+22,Allionia incarnata/Allionia incarnata_vista.JPG,Allionia incarnata,Allionia,False,False,,,Boerhavia coccinea,0.7096134300608999
+23,Alnus acuminata/Alnus acuminata_VISTA POLAR (4).JPG,Alnus acuminata,Alnus,False,False,,,Polypogon interruptus,0.6587448309066001
+24,Aloe vera/Aloe vera_vista (2).JPG,Aloe vera,Aloe,False,False,,,Puya boliviensis,0.6269635278092371
+25,Alonsoa meridionalis/Alonsoa meridionalis_vista polar.JPG,Alonsoa meridionalis,Alonsoa,False,False,,,Cenchrus myosuroides,0.5935330999801495
+26,Alstroemeria graminea/Alstroemeria graminea_VISTA POLAR.JPG,Alstroemeria graminea,Alstroemeria,False,False,,,Tecoma fulva,0.6031848369792684
+27,Alternanthera ficoidea/Alternanthera ficoidea_VISTA.JPG,Alternanthera ficoidea,Alternanthera,True,False,1.0,,Alternanthera halimifolia,0.7647020921466734
+28,Alternanthera halimifolia/Alternanthera halimifolia_VISTA ECUATORIAL.JPG,Alternanthera halimifolia,Alternanthera,True,False,1.0,,Alternanthera ficoidea,0.7647020921466734
+29,Alternanthera macbridei/Alternanthera macbridei_VISTA ECUATORIAL.JPG,Alternanthera macbridei,Alternanthera,True,False,1.0,,Alternanthera halimifolia,0.53614604466966
+30,Alternanthera porrigens/Alternanthera porrigens_VISTA ECUATORIAL.JPG,Alternanthera porrigens,Alternanthera,True,False,14.0,,Mentzelia fendleriana,0.5674559289235276
+31,Amanoa guianensis/Amanoa guianensis_vista polar.JPG,Amanoa guianensis,Amanoa,False,False,,,Passiflora ligularis,0.5256307138622176
+32,Amaranthus dubius/Amaranthus dubius_ORNAMENTACION POLAR.JPG,Amaranthus dubius,Amaranthus,True,False,6.0,,Ullucus tuberosus,0.6536675722342655
+33,Amaranthus spinosus/Amaranthus spinosus_VISTA POLAR.JPG,Amaranthus spinosus,Amaranthus,True,False,7.0,,Salicornia fruticosa,0.7138490928054048
+34,Amaranthus viridis/Amaranthus viridis_VISTA POLAR.JPG,Amaranthus viridis,Amaranthus,True,False,281.0,,Cistanthe calycina,0.648502705368569
+35,Ambrosia dentata/Ambrosia dentata_VISTA ECUATORIAL.JPG,Ambrosia dentata,Ambrosia,True,True,1.0,1.0,Ambrosia dentata,0.7543133901691563
+36,Ambrosia dentata/Ambrosia dentata_VISTA POLAR.JPG,Ambrosia dentata,Ambrosia,True,True,1.0,1.0,Ambrosia dentata,0.7543133901691563
+37,Ambrosia peruviana/Ambrosia peruviana_VISTA ECUATORIAL.JPG,Ambrosia peruviana,Ambrosia,True,True,1.0,1.0,Ambrosia peruviana,0.6053341351143184
+38,Ambrosia peruviana/Ambrosia peruviana_VISTA POLAR.JPG,Ambrosia peruviana,Ambrosia,True,True,3.0,3.0,Acanthoxanthium spinosum,0.6518085577788177
+39,Anacardium occidentale/Anacardium occidentale_VISTA ECUATORIAL.JPG,Anacardium occidentale,Anacardium,True,True,37.0,37.0,Presliophytum heucheraefolium,0.5026241487203786
+40,Anacardium occidentale/Anacardium occidentale_VISTA POLAR.JPG,Anacardium occidentale,Anacardium,True,True,49.0,49.0,Tetragonia ovata,0.7089294279372698
+41,Anagallis arvensis/Anagallis arvensis_vista ecuatorial.JPG,Anagallis arvensis,Anagallis,True,True,224.0,224.0,Guazuma ulmifolia,0.47088398572233625
+42,Anagallis arvensis/Anagallis arvensis_vista polar.JPG,Anagallis arvensis,Anagallis,True,True,251.0,251.0,Tropaeolum hjertingii,0.7397375743822827
+43,Andrachne microphylla/Andrachne microphylla_vista ecuatorial.JPG,Andrachne microphylla,Andrachne,False,False,,,Minthostachys mollis,0.5595712895055093
+44,annona muricata/annona muricata_VISTA 1.JPG,annona muricata,Annona,True,True,4.0,4.0,Opuntia ficus-indica,0.4882035128746235
+45,annona muricata/annona muricata_VISTA 2.JPG,annona muricata,Annona,True,True,21.0,21.0,Puya ferruginea,0.6997065881026022
+46,Anthephora hermaphrodita/Anthephora hermaphrodita_vista.JPG,Anthephora hermaphrodita,Anthephora,False,False,,,Cynodon dactylon,0.7819675870884893
+47,Anthericum eccremorrhizum/Anthericum eccremorrhizum_vista.JPG,Anthericum eccremorrhizum,Anthericum,False,False,,,Dicliptera paponasa,0.6213583621679535
+48,Apium graveolens/Apium graveolens_VISTA ECUATORIAL.JPG,Apium graveolens,Apium,True,True,95.0,95.0,Tropaeolum tuberosum,0.690492720480227
+49,Apium graveolens/Apium graveolens_VISTA POLAR.JPG,Apium graveolens,Apium,True,True,99.0,99.0,Jaltomata umbellata,0.6236132797752348
+50,Arcytophyllum thymifolium/Arcytophyllum thymifolium_vista ecuatorial.JPG,Arcytophyllum thymifolium,Arcytophyllum,True,True,1.0,1.0,Arcytophyllum thymifolium,0.6107506167971306
+51,Arcytophyllum thymifolium/Arcytophyllum thymifolium_vista polar.JPG,Arcytophyllum thymifolium,Arcytophyllum,True,True,1.0,1.0,Arcytophyllum thymifolium,0.6107506167971306
+52,Argylia radiata/Argylia radiata_VISTA POLAR (1).JPG,Argylia radiata,Argylia,False,False,,,Leptoglossis schwenckioides,0.538294690343627
+53,Aristeguietia discolor/Aristeguietia discolor_VISTA ECUATORIAL.JPG,Aristeguietia discolor,Aristeguietia,True,True,101.0,101.0,Ageratum conyzoides,0.7460120871846502
+54,Aristeguietia discolor/Aristeguietia discolor_VISTA POLAR.JPG,Aristeguietia discolor,Aristeguietia,True,True,70.0,70.0,Ageratum conyzoides,0.7911578271187907
+55,Aristida adscensionis/Aristida adscensionis_vista.JPG,Aristida adscensionis,Aristida,False,False,,,Eragrostis pectinacea,0.842229602199006
+56,Armatocereus godingianus/Armatocereus godingianus_VISTA POLAR (2).JPG,Armatocereus godingianus,Armatocereus,False,False,,,Salvia tubiflora,0.5404525024290452
+57,Asparagus officinalis/Asparagus officinalis_vista.JPG,Asparagus officinalis,Asparagus,False,False,,,Apium graveolens,0.4983154838438985
+58,Astrephia chaerophylloides/Astrephia chaerophylloides_vista ecuatorial.JPG,Astrephia chaerophylloides,Astrephia,False,False,,,Ranunculus praemorsus,0.5713848046833632
+59,Avena sterilis/Avena sterilis_vista.JPG,Avena sterilis,Avena,False,False,,,Vulpia megalura,0.798130045433412
+60,Baccharis genistelloides/Baccharis genistelloides_VISTA ECUATORIAL.JPG,Baccharis genistelloides,Baccharis,True,False,1.0,,Baccharis salicifolia,0.7266603600633021
+61,Baccharis odorata/Baccharis odorata_VISTA ECUATORIAL.JPG,Baccharis odorata,Baccharis,True,True,8.0,8.0,Galinsoga parviflora,0.7226688855785278
+62,Baccharis odorata/Baccharis odorata_VISTA POLAR.JPG,Baccharis odorata,Baccharis,True,True,1.0,1.0,Baccharis odorata,0.6475135735741642
+63,Baccharis salicifolia/Baccharis salicifolia_VISTA ECUATORIAL.JPG,Baccharis salicifolia,Baccharis,True,True,1.0,17.0,Baccharis genistelloides,0.7266603600633021
+64,Baccharis salicifolia/Baccharis salicifolia_VISTA POLAR.JPG,Baccharis salicifolia,Baccharis,True,True,5.0,14.0,Verbesina saubinetioides,0.7282750350511713
+65,Baccharis sternbergiana/Baccharis sternbergiana_VISTA POLAR.JPG,Baccharis sternbergiana,Baccharis,True,False,13.0,,Acmella alba,0.7015900688642622
+66,Baccharis alnifolia/Baccharis alnifolia_VISTA POLAR.JPG,Baccharis alnifolia,Baccharis,True,False,21.0,,Schkuhria multiflora var. Aristata,0.8161636604398461
+67,Bacopa monnieri/Bacopa monnieri_vista ecuatorial.JPG,Bacopa monnieri,Bacopa,True,True,230.0,398.0,Guazuma ulmifolia,0.6302387437225406
+68,Bacopa monnieri/Bacopa monnieri_vista polar.JPG,Bacopa monnieri,Bacopa,True,True,366.0,386.0,Trianthema portulacastrum,0.7320369398552957
+69,Bacopa salzmannii/Bacopa salzmannii_vista polar.JPG,Bacopa salzmannii,Bacopa,True,False,196.0,,Hyptis elongata,0.549617399035789
+70,Balbisia meyeniana/Balbisia meyeniana_IMG_5591.JPG,Balbisia meyeniana,Balbisia,True,True,34.0,34.0,Tribulus longipetalus,0.6199209640400916
+71,Balbisia meyeniana/Balbisia meyeniana_IMG_5596.JPG,Balbisia meyeniana,Balbisia,True,True,43.0,43.0,Cuscuta odorata,0.6531912921670939
+72,Barnadesia dombeyana/Barnadesia dombeyana_VISTA ECUATORIAL.JPG,Barnadesia dombeyana,Barnadesia,False,False,,,Ruellia floribunda,0.4126734493532098
+73,Bastardia bivalvis/Bastardia bivalvis_vista.JPG,Bastardia bivalvis,Bastardia,False,False,,,Sida rhombifolia,0.681128828095974
+74,Batis maritima/Batis maritima_VISTA POLAR.JPG,Batis maritima,Batis,False,False,,,Trianthema portulacastrum,0.8079883651516178
+75,Begonia geraniifolia/Begonia geraniifolia_VISTA ECUATORIAL.JPG,Begonia geraniifolia,Begonia,True,True,14.0,392.0,Heliotropium pilosum,0.6280062467413488
+76,Begonia geraniifolia/Begonia geraniifolia_VISTA POLAR.JPG,Begonia geraniifolia,Begonia,True,True,89.0,384.0,Apium graveolens,0.5823289653661572
+77,Begonia octopetala/Begonia octopetala_VISTA ECUATORIAL (1).JPG,Begonia octopetala,Begonia,True,True,15.0,160.0,Domeykoa saniculifolia,0.7606770878808324
+78,Begonia octopetala/Begonia octopetala_VISTA POLAR (2).JPG,Begonia octopetala,Begonia,True,True,65.0,125.0,Oenothera rosea,0.4274142438761487
+79,Berberis litoralis/Berberis litoralis_VISTA  (4).JPG,Berberis litoralis,Berberis,False,False,,,Nerium oleander,0.6946740420279951
+80,Bidens andicola/Bidens andicola_VISTA POLAR.jpg,Bidens andicola,Bidens,True,False,4.0,,Diplostephium meyenii,0.7403510825919312
+81,Bidens exigua/Bidens exigua_VISTA ECUATORIAL.JPG,Bidens exigua,Bidens,True,True,19.0,27.0,Philoglossa peruviana,0.9087014734402385
+82,Bidens exigua/Bidens exigua_VISTA POLAR.JPG,Bidens exigua,Bidens,True,True,1.0,30.0,Bidens pilosa,0.9034936056556887
+83,Bidens pilosa/Bidens pilosa_VISTA POLAR.JPG,Bidens pilosa,Bidens,True,False,1.0,,Bidens exigua,0.9034936056556887
+84,Bidens triplinervia/Bidens triplinervia_VISTA ECUATORIAL.JPG,Bidens triplinervia,Bidens,True,False,56.0,,Urocarpidium shepardae,0.5420520940144714
+85,Bixa orellana/Bixa orellana_VISTA ECUATORIAL (1).JPG,Bixa orellana,Bixa,False,False,,,Gilia laciniata,0.48463400150057656
+86,Boerhavia coccinea/Boerhavia coccinea_exina.JPG,Boerhavia coccinea,Boerhavia,False,False,,,Allionia incarnata,0.7096134300608999
+87,Bomarea dulcis/Bomarea dulcis_vista.JPG,Bomarea dulcis,Bomarea,False,False,,,Ismene amancaes,0.6304657728008551
+88,Bougainvillea pachyphylla/Bougainvillea pachyphylla_EXINA.JPG,Bougainvillea pachyphylla,Bougainvillea,False,False,,,Allionia incarnata,0.5222675475079105
+89,Boussingaultia diffusa/Boussingaultia diffusa_ORNAMENTACION VISTA ECUATORIAL.JPG,Boussingaultia diffusa,Boussingaultia,True,True,1.0,1.0,Boussingaultia diffusa,0.9342078100212547
+90,Boussingaultia diffusa/Boussingaultia diffusa_VISTA ECUATORIAL.JPG,Boussingaultia diffusa,Boussingaultia,True,True,1.0,1.0,Boussingaultia diffusa,0.9342078100212547
+91,Bouteloua curtipendula/Bouteloua curtipendula_vista.JPG,Bouteloua curtipendula,Bouteloua,False,False,,,Imperata minutiflora,0.8160233201226503
+92,Brassica rapa/Brassica rapa_VISTA POLAR.JPG,Brassica rapa,Brassica,False,False,,,Rorippa nasturtium,0.7037732657354774
+93,Brayopsis alpaminae/Brayopsis alpaminae_VISTA ECUATORIAL.JPG,Brayopsis alpaminae,Brayopsis,True,True,11.0,11.0,Oxalis lomana,0.7978336071519332
+94,Brayopsis alpaminae/Brayopsis alpaminae_VISTA POLAR.JPG,Brayopsis alpaminae,Brayopsis,True,True,1.0,1.0,Brayopsis alpaminae,0.504020350363913
+95,Bredemeyera altissima/Bredemeyera altissima_vista ecuatorial.JPG,Bredemeyera altissima,Bredemeyera,False,False,,,Capsicum annuum,0.5425979777390673
+96,Bulnesia retamo/Bulnesia retamo_vista ecuatorial.JPG,Bulnesia retamo,Bulnesia,False,False,,,Calceolaria rugulosa,0.6185317288941087
+97,Bunchosia armeniaca/Bunchosia armeniaca_vista ecuatorial.JPG,Bunchosia armeniaca,Bunchosia,True,True,1.0,1.0,Bunchosia armeniaca,0.6477174577705767
+98,Bunchosia armeniaca/Bunchosia armeniaca_vista polar.JPG,Bunchosia armeniaca,Bunchosia,True,True,1.0,1.0,Bunchosia armeniaca,0.6477174577705767
+99,Burdachia prismatocarpa/Burdachia prismatocarpa_vista ecuatorial.JPG,Burdachia prismatocarpa,Burdachia,True,True,385.0,385.0,Heliotropium angiospermum,0.5010395562220944
+100,Burdachia prismatocarpa/Burdachia prismatocarpa_vista polar.JPG,Burdachia prismatocarpa,Burdachia,True,True,341.0,341.0,Sisymbrium llatasii,0.7205718417049496
+101,Byrsonima arthropoda/Byrsonima arthropoda_vista polar.JPG,Byrsonima arthropoda,Byrsonima,False,False,,,Solanum medians,0.6015332584170235
+102,Caiophora pauciseta/Caiophora pauciseta_vista ecuatorial.JPG,Caiophora pauciseta,Caiophora,False,False,,,Heliotropium krauseanum,0.6303385687544838
+103,Calamagrostis densiflora/Calamagrostis densiflora_IMG_4357.JPG,Calamagrostis densiflora,Calamagrostis,True,True,9.0,9.0,Eragrostis pectinacea,0.8408461381008664
+104,Calamagrostis densiflora/Calamagrostis densiflora_IMG_4362.JPG,Calamagrostis densiflora,Calamagrostis,True,True,1.0,1.0,Calamagrostis densiflora,0.9810201001501262
+105,Calamagrostis densiflora/Calamagrostis densiflora_IMG_4363.JPG,Calamagrostis densiflora,Calamagrostis,True,True,1.0,1.0,Calamagrostis densiflora,0.9810201001501262
+106,Calandrinia ciliata/Calandrinia ciliata_vista.JPG,Calandrinia ciliata,Calandrinia,True,False,35.0,,Opuntia ficus-indica,0.39637234742239696
+107,Calandrinia paniculata/Calandrinia paniculata_vista polar.JPG,Calandrinia paniculata,Calandrinia,True,False,63.0,,Merremia aegyptia,0.5629154374511939
+108,Calceolaria ajugoides/Calceolaria ajugoides_vista ecuatorial.JPG,Calceolaria ajugoides,Calceolaria,True,False,2.0,,Urtica circularis,0.61781101632037
+109,Calceolaria angustiflora/Calceolaria angustiflora_vista polar.JPG,Calceolaria angustiflora,Calceolaria,True,False,3.0,,Salix martiana,0.5133967673488188
+110,Calceolaria dichotoma/Calceolaria dichotoma_vista polar.JPG,Calceolaria dichotoma,Calceolaria,True,False,31.0,,Stachys lamioides,0.6956781160296928
+111,Calceolaria pinnata/Calceolaria pinnata_vista ecuatorial.JPG,Calceolaria pinnata,Calceolaria,True,True,1.0,8.0,Calceolaria rugulosa,0.6059732220036174
+112,Calceolaria pinnata/Calceolaria pinnata_vista polar.JPG,Calceolaria pinnata,Calceolaria,True,True,18.0,23.0,Sapindus saponaria,0.6922957999826793
+113,Calceolaria rugulosa/Calceolaria rugulosa_vista ecuatorial.JPG,Calceolaria rugulosa,Calceolaria,True,True,2.0,25.0,Bulnesia retamo,0.6185317288941087
+114,Calceolaria rugulosa/Calceolaria rugulosa_vista polar.JPG,Calceolaria rugulosa,Calceolaria,True,True,10.0,10.0,Galvezia fruticosa,0.5571885274156358
+115,Calceolaria tripartita/Calceolaria tripartita_vista ecuatorial.JPG,Calceolaria tripartita,Calceolaria,True,True,1.0,1.0,Calceolaria tripartita,0.6646560054330128
+116,Calceolaria tripartita/Calceolaria tripartita_vista polar.JPG,Calceolaria tripartita,Calceolaria,True,True,1.0,1.0,Calceolaria tripartita,0.6646560054330128
+117,Calceolaria utricularioides/Calceolaria utricularioides_vista polar.JPG,Calceolaria utricularioides,Calceolaria,True,False,4.0,,Capsella bursa pastoris,0.5599614217633923
+118,Campomanesia lineatifolia/Campomanesia lineatifolia_vista ecuatorial.JPG,Campomanesia lineatifolia,Campomanesia,True,True,16.0,16.0,Minthostachys mollis,0.6570524912157869
+119,Campomanesia lineatifolia/Campomanesia lineatifolia_vista polar.JPG,Campomanesia lineatifolia,Campomanesia,True,True,4.0,4.0,Tiquilia grandiflora,0.48563185726497676
+120,Cantua buxifolia/Cantua buxifolia_vista.JPG,Cantua buxifolia,Cantua,False,False,,,Silene gallica,0.5145051930043252
+121,Capparis angulata/Capparis angulata_VISTA ECUATORIAL.JPG,Capparis angulata,Capparis,True,False,46.0,,Stachys arvensis,0.7560128731308557
+122,Capparis cordata/Capparis cordata_VISTA ECUATORIAL.JPG,Capparis cordata,Capparis,True,True,22.0,269.0,Ophryosporus floribundus,0.7095379864571956
+123,Capparis cordata/Capparis cordata_VISTA POLAR (2).JPG,Capparis cordata,Capparis,True,True,18.0,264.0,Cyclospermum laciniatum,0.711767088306948
+124,Capparis crotonoides/Capparis crotonoides_VISTA ECUATORIAL.JPG,Capparis crotonoides,Capparis,True,True,16.0,111.0,Mentzelia scabra,0.7145643247939677
+125,Capparis crotonoides/Capparis crotonoides_VISTA POLAR.JPG,Capparis crotonoides,Capparis,True,True,5.0,127.0,Batis maritima,0.8010897406104212
+126,Capparis prisca/Capparis prisca_VISTA ECUATORIAL.JPG,Capparis prisca,Capparis,True,True,3.0,502.0,Trianthema portulacastrum,0.6003592012914412
+127,Capparis prisca/Capparis prisca_VISTA POLAR.JPG,Capparis prisca,Capparis,True,True,4.0,491.0,Lycopersicon pimpinellifolium,0.8216439848014094
+128,Capparis scabrida/Capparis scabrida_VISTA ECUATORIAL.JPG,Capparis scabrida,Capparis,True,True,44.0,365.0,Fortunatia biflora,0.4987221065670208
+129,Capparis scabrida/Capparis scabrida_VISTA POLAR.JPG,Capparis scabrida,Capparis,True,True,9.0,359.0,Sesuvium portulacastrum,0.606491175304478
+130,Capparis avicenniifolia/Capparis avicenniifolia_VISTA ECUATORIAL.JPG,Capparis avicenniifolia,Capparis,True,True,45.0,285.0,Spergularia congestifolia,0.7180609182905411
+131,Capparis avicenniifolia/Capparis avicenniifolia_VISTA POLAR.JPG,Capparis avicenniifolia,Capparis,True,True,7.0,299.0,Hypericum silenoides,0.6964516508845627
+132,Capsella bursa pastoris/Capsella bursa pastoris_VISTA ECUATORIAL (2).JPG,Capsella bursa pastoris,Capsella,True,True,12.0,12.0,Eragrostis pectinacea,0.6876232417494789
+133,Capsella bursa pastoris/Capsella bursa pastoris_VISTA POLAR (2).JPG,Capsella bursa pastoris,Capsella,True,True,14.0,14.0,Trianthema portulacastrum,0.6763334400292825
+134,Capsicum annuum/Capsicum annuum_vista ecuatorial.JPG,Capsicum annuum,Capsicum,True,False,258.0,,Solanum kioniotrichum,0.6932409046480432
+135,Capsicum pubescens/Capsicum pubescens_vista ecuatorial.JPG,Capsicum pubescens,Capsicum,True,False,267.0,,Hierobotana inflata,0.6618740792365585
+136,Carica candicans/Carica candicans_VISTA ECUATORIAL.JPG,Carica candicans,Carica,True,True,1.0,1.0,Carica candicans,0.7355319528715654
+137,Carica candicans/Carica candicans_VISTA POLAR.JPG,Carica candicans,Carica,True,True,1.0,1.0,Carica candicans,0.7355319528715654
+138,CarIca papaya/CarIca papaya_VISTA ECUATORIAL.JPG,CarIca papaya,Carica,True,True,114.0,385.0,Ricinus communis,0.6853001781256859
+139,CarIca papaya/CarIca papaya_VISTA POLAR.JPG,CarIca papaya,Carica,True,True,19.0,333.0,Rorippa nasturtium,0.6823086474622486
+140,Carpobrotus aequilateralis/Carpobrotus aequilateralis_VISTA ECUATORIAL.JPG,Carpobrotus aequilateralis,Carpobrotus,True,True,3.0,404.0,Pilea lamioides,0.667013898131399
+141,Carpobrotus aequilateralis/Carpobrotus aequilateralis_VISTA POLAR.JPG,Carpobrotus aequilateralis,Carpobrotus,True,True,9.0,409.0,Tarasa thyrsoidea,0.5737499869783562
+142,Carpobrotus edulis/Carpobrotus edulis_VISTA ECUATORIAL.JPG,Carpobrotus edulis,Carpobrotus,True,True,3.0,309.0,Sagina apelata,0.6060893029655012
+143,Carpobrotus edulis/Carpobrotus edulis_VISTA POLAR.JPG,Carpobrotus edulis,Carpobrotus,True,True,57.0,303.0,Rumex obtusifolius,0.7341560363452123
+144,Castilleja cerroana/Castilleja cerroana_vista polar.JPG,Castilleja cerroana,Castilleja,True,False,29.0,,Solanum furcatum,0.4967688242367294
+145,Castilleja fissifolia/Castilleja fissifolia_vista ecuatorial.JPG,Castilleja fissifolia,Castilleja,True,True,35.0,83.0,Richardia scabra,0.5162853275209054
+146,Castilleja fissifolia/Castilleja fissifolia_vista polar.JPG,Castilleja fissifolia,Castilleja,True,True,101.0,118.0,Bacopa monnieri,0.5367354527436828
+147,Casuarina equisetifolia/Casuarina equisetifolia_VISTA ECUATORIAL.JPG,Casuarina equisetifolia,Casuarina,False,False,,,Myrsine manglilla,0.6050842744660211
+148,Ceiba samauma/Ceiba samauma_VISTA ECUATORIAL (2).JPG,Ceiba samauma,Ceiba,True,True,3.0,3.0,annona muricata,0.5540981018363129
+149,Ceiba samauma/Ceiba samauma_VISTA POLAR (2).JPG,Ceiba samauma,Ceiba,True,True,3.0,3.0,Geranium huantense,0.5552182449791299
+150,Celtis dichotoma/Celtis dichotoma_vista ecuatorial.JPG,Celtis dichotoma,Celtis,False,False,,,Sporobolus virginicus,0.8390013905462494
+151,Cenchrus myosuroides/Cenchrus myosuroides_vista.JPG,Cenchrus myosuroides,Cenchrus,False,False,,,Dactylis aglomerata,0.6665292154234798
+152,Centaurium lomae/Centaurium lomae_vista polar.JPG,Centaurium lomae,Centaurium,False,False,,,Carpobrotus edulis,0.6732948305002482
+153,Cerastium glomeratum/Cerastium glomeratum_VISTA POLAR.JPG,Cerastium glomeratum,Cerastium,False,False,,,Corryocactus brachypetalus,0.5401163826969848
+154,Cestrum auriculatum/Cestrum auriculatum_vista polar.JPG,Cestrum auriculatum,Cestrum,False,False,,,Capparis cordata,0.5932093591334333
+155,Chamaesyce hirta/Chamaesyce hirta_vista ecuatorial.JPG,Chamaesyce hirta,Chamaesyce,True,False,383.0,,Mentzelia scabra,0.6218900430837564
+156,Chamaesyce hypericifolia/Chamaesyce hypericifolia_vista polar.JPG,Chamaesyce hypericifolia,Chamaesyce,True,False,436.0,,Dicliptera peruviana,0.45848736097846104
+157,Chenopodium album/Chenopodium album_VISTA POLAR.JPG,Chenopodium album,Chenopodium,True,False,3.0,,Euphorbia viridis,0.6127811100689348
+158,Chenopodium ambrosioides/Chenopodium ambrosioides_VISTA POLAR.JPG,Chenopodium ambrosioides,Chenopodium,True,False,1.0,,Chenopodium murale,0.7155147269931972
+159,Chenopodium macrospermum/Chenopodium macrospermum_VISTA POLAR.JPG,Chenopodium macrospermum,Chenopodium,True,False,27.0,,Salicornia fruticosa,0.595286096356435
+160,Chenopodium murale/Chenopodium murale_VISTA POLAR.JPG,Chenopodium murale,Chenopodium,True,False,1.0,,Chenopodium ambrosioides,0.7155147269931972
+161,Chenopodium petiolare/Chenopodium petiolare_VISTA POLAR.JPG,Chenopodium petiolare,Chenopodium,True,False,2.0,,Colletia spinosissima,0.4195543262041025
+162,Chenopodium quinoa/Chenopodium quinoa_VISTA POLAR.JPG,Chenopodium quinoa,Chenopodium,True,False,41.0,,Phyllanthus graveolens,0.623927557188014
+163,Chloris radiata/Chloris radiata_vista.JPG,Chloris radiata,Chloris,True,False,5.0,,Eragrostis cilianensis,0.7923849964080925
+164,Chloris virgata/Chloris virgata_vista.JPG,Chloris virgata,Chloris,True,False,5.0,,Eragrostis cilianensis,0.8360398578659638
+165,Chromolaena haughtii/Chromolaena haughtii_VISTA ECUATORIAL.JPG,Chromolaena haughtii,Chromolaena,True,True,69.0,100.0,Gnaphalium dombeyanum,0.6481616606570935
+166,Chromolaena haughtii/Chromolaena haughtii_VISTA POLAR.JPG,Chromolaena haughtii,Chromolaena,True,True,8.0,77.0,Aristeguietia discolor,0.5799096142190738
+167,Chromolaena serratuloides/Chromolaena serratuloides_VISTA ECUATORIAL.JPG,Chromolaena serratuloides,Chromolaena,True,True,8.0,8.0,Ageratina simulans,0.706394036785301
+168,Chromolaena serratuloides/Chromolaena serratuloides_VISTA POLAR.JPG,Chromolaena serratuloides,Chromolaena,True,True,32.0,32.0,Vasquezia oppositifolia,0.7228625704878573
+169,Chuquiraga spinosa/Chuquiraga spinosa_VISTA ECUATORIAL.JPG,Chuquiraga spinosa,Chuquiraga,False,False,,,Anagallis arvensis,0.387949098417588
+170,Cissus sicyoides/Cissus sicyoides_vista ecuatorial.JPG,Cissus sicyoides,Cissus,True,True,13.0,13.0,Berberis litoralis,0.475753375782749
+171,Cissus sicyoides/Cissus sicyoides_vista polar.JPG,Cissus sicyoides,Cissus,True,True,54.0,54.0,Morus nigra,0.5605309944444654
+172,Cistanthe calycina/Cistanthe calycina_vista polar.JPG,Cistanthe calycina,Cistanthe,True,False,438.0,,Eragrostis pectinacea,0.7933352992965719
+173,Cistanthe lingulata/Cistanthe lingulata_vista ecuatorial.JPG,Cistanthe lingulata,Cistanthe,True,True,1.0,1.0,Cistanthe lingulata,0.7799431516239057
+174,Cistanthe lingulata/Cistanthe lingulata_vista polar.JPG,Cistanthe lingulata,Cistanthe,True,True,1.0,1.0,Cistanthe lingulata,0.7799431516239057
+175,Citrus limon/Citrus limon_vista ecuatorial.JPG,Citrus limon,Citrus,True,True,94.0,94.0,Euphorbia viridis,0.6782084863049008
+176,Citrus limon/Citrus limon_vista polar.JPG,Citrus limon,Citrus,True,True,114.0,114.0,Bunchosia armeniaca,0.5910662322019763
+177,Cleome aculeata/Cleome aculeata_VISTA ECUATORIAL.JPG,Cleome aculeata,Cleome,False,False,,,Exodeconus maritimus,0.5967114741063728
+178,Codiaeum variegatum/Codiaeum variegatum_Codiaeum variegatum 3.JPG,Codiaeum variegatum,Codiaeum,False,False,,,Ranunculus praemorsus,0.6508415414768753
+179,Colletia spinosissima/Colletia spinosissima_vista ecuatorial.JPG,Colletia spinosissima,Colletia,True,True,36.0,36.0,Valeriana pinnatifida,0.49457775202250787
+180,Colletia spinosissima/Colletia spinosissima_vista polar.JPG,Colletia spinosissima,Colletia,True,True,48.0,48.0,Jaltomata umbellata,0.6270784034904069
+181,Commelina hispida/Commelina hispida_VISTA 2.JPG,Commelina hispida,Commelina,False,False,,,Puya ferruginea,0.6023142873539348
+182,Commicarpus tuberosus/Commicarpus tuberosus_EXINA.JPG,Commicarpus tuberosus,Commicarpus,False,False,,,Codiaeum variegatum,0.5382053453646325
+183,Conyza bonariensis/Conyza bonariensis_VISTA POLAR.JPG,Conyza bonariensis,Conyza,False,False,,,Grindelia montana,0.7696170472010815
+184,Cordia decantra/Cordia decantra_VISTA ECUATORIAL (1).JPG,Cordia decantra,Cordia,True,False,489.0,,Onoseris albicans,0.6542397389156471
+185,Cordia poeppigii/Cordia poeppigii_VISTA ECUATORIAL.JPG,Cordia poeppigii,Cordia,True,False,484.0,,Boussingaultia diffusa,0.7776835877742996
+186,Coreopsis fasciculata/Coreopsis fasciculata_VISTA POLAR.JPG,Coreopsis fasciculata,Coreopsis,False,False,,,Bidens exigua,0.771456761891009
+187,Corryocactus brachypetalus/Corryocactus brachypetalus_VISTA ECUATORIAL.JPG,Corryocactus brachypetalus,Corryocactus,True,False,4.0,,Onoseris albicans,0.5461283656671583
+188,Corryocactus brevistylus/Corryocactus brevistylus_VISTA  (5).JPG,Corryocactus brevistylus,Corryocactus,True,False,3.0,,Fortunatia biflora,0.6056562750024723
+189,Cotula australis/Cotula australis_VISTA ECUATORIAL.JPG,Cotula australis,Cotula,True,True,3.0,3.0,Urocarpidium albiflorum,0.5806843926954783
+190,Cotula australis/Cotula australis_VISTA POLAR.JPG,Cotula australis,Cotula,True,True,25.0,25.0,Verbesina saubinetioides,0.7076236326776896
+191,Crassula connata/Crassula connata_VISTA ECUATORIAL.JPG,Crassula connata,Crassula,True,True,38.0,38.0,Capsella bursa pastoris,0.6120631483032817
+192,Crassula connata/Crassula connata_VISTA POLAR.JPG,Crassula connata,Crassula,True,True,36.0,36.0,Tournefortia microcalyx,0.7254375227346491
+193,Cremolobus chilensis/Cremolobus chilensis_VISTA  (1).JPG,Cremolobus chilensis,Cremolobus,False,False,,,Erodium cicutarium,0.6238753128343908
+194,Cressa truxillensis/Cressa truxillensis_VISTA ECUATORIAL.JPG,Cressa truxillensis,Cressa,False,False,,,Phyllanthus graveolens,0.7443586832130831
+195,Cristaria multifida/Cristaria multifida_vista.JPG,Cristaria multifida,Cristaria,False,False,,,Viguiera pazensis,0.7821031650812983
+196,CRMP 026/CRMP 026_vista.JPG,CRMP 026,CRMP,True,False,25.0,,Oxalis dombeyi,0.6134481846812814
+197,CRMP 037/CRMP 037_vista.JPG,CRMP 037,CRMP,True,False,55.0,,Eragrostis pectinacea,0.6832419364151532
+198,CRMP 043/CRMP 043_vista.JPG,CRMP 043,CRMP,True,False,33.0,,Eragrostis nigricans,0.8001777088329093
+199,Croton alnifolius/Croton alnifolius_exina.JPG,Croton alnifolius,Croton,True,True,9.0,13.0,Erodium cicutarium,0.5318117989102568
+200,Croton alnifolius/Croton alnifolius_ornamentacion.JPG,Croton alnifolius,Croton,True,True,26.0,26.0,Chenopodium ambrosioides,0.581086182851681
+201,Croton peruvianus/Croton peruvianus_Croton peruvianus_621 v.gnral.JPG,Croton peruvianus,Croton,True,False,7.0,,Lepidium bipinnatifidum,0.5277764312188302
+202,Cryptantha parviflora/Cryptantha parviflora_VISTA  (3).JPG,Cryptantha parviflora,Cryptantha,False,False,,,Drymaria rotundifolia,0.5660624001644895
+203,Cryptocarpus pyriformis/Cryptocarpus pyriformis_VISTA POLAR.JPG,Cryptocarpus pyriformis,Cryptocarpus,False,False,,,Capparis crotonoides,0.7341068552274337
+204,Cucurbita andreana/Cucurbita andreana_VISTA.JPG,Cucurbita andreana,Cucurbita,True,False,61.0,,Sida spinosa,0.535801081075763
+205,Cucurbita maxima/Cucurbita maxima_VISTA.JPG,Cucurbita maxima,Cucurbita,True,False,18.0,,Hibiscus brasiliensis,0.6687569832260997
+206,Cuphea strigulosa/Cuphea strigulosa_vista ecuatorial.JPG,Cuphea strigulosa,Cuphea,True,True,295.0,295.0,Mentzelia aspera,0.42984295686707064
+207,Cuphea strigulosa/Cuphea strigulosa_vista polar.JPG,Cuphea strigulosa,Cuphea,True,True,298.0,298.0,Gnaphalium elegans,0.38602816065141266
+208,Cuscuta foetida/Cuscuta foetida_VISTA ECUATORIAL.JPG,Cuscuta foetida,Cuscuta,True,True,1.0,25.0,Cuscuta odorata,0.8410603075537627
+209,Cuscuta foetida/Cuscuta foetida_VISTA POLAR.JPG,Cuscuta foetida,Cuscuta,True,True,2.0,62.0,Cistanthe calycina,0.7479293953506321
+210,Cuscuta grandiflora/Cuscuta grandiflora_VISTA ECUATORIAL.JPG,Cuscuta grandiflora,Cuscuta,True,True,1.0,183.0,Cuscuta odorata,0.6894113283797612
+211,Cuscuta grandiflora/Cuscuta grandiflora_VISTA POLAR.JPG,Cuscuta grandiflora,Cuscuta,True,True,1.0,222.0,Cuscuta odorata,0.7960125503333941
+212,Cuscuta odorata/Cuscuta odorata_VISTA ECUATORIAL.JPG,Cuscuta odorata,Cuscuta,True,True,1.0,27.0,Cuscuta foetida,0.8410603075537627
+213,Cuscuta odorata/Cuscuta odorata_VISTA POLAR.JPG,Cuscuta odorata,Cuscuta,True,True,1.0,41.0,Cuscuta grandiflora,0.7960125503333941
+214,Cyclanthera pedata/Cyclanthera pedata_VISTA POLAR.JPG,Cyclanthera pedata,Cyclanthera,False,False,,,Anacardium occidentale,0.49396180029817527
+215,Cyclospermum laciniatum/Cyclospermum laciniatum_VISTA ECUATORIAL.JPG,Cyclospermum laciniatum,Cyclospermum,True,True,60.0,60.0,Domeykoa saniculifolia,0.6121081109128188
+216,Cyclospermum laciniatum/Cyclospermum laciniatum_VISTA POLAR.JPG,Cyclospermum laciniatum,Cyclospermum,True,True,57.0,57.0,Domeykoa amplexicaulis,0.732504119782581
+217,Cynodon dactylon/Cynodon dactylon_vista.JPG,Cynodon dactylon,Cynodon,False,False,,,Vulpia myuros,0.8720223586898748
+218,Cyperus corymbosus/Cyperus corymbosus_VISTA (2).JPG,Cyperus corymbosus,Cyperus,True,False,7.0,,Scirpus americanus,0.6652335842051927
+219,Cyperus laevigatus/Cyperus laevigatus_VISTA.JPG,Cyperus laevigatus,Cyperus,True,False,32.0,,Morus nigra,0.6260319222544636
+220,Dactylis aglomerata/Dactylis aglomerata_vista.JPG,Dactylis aglomerata,Dactylis,False,False,,,Echinochloa colona,0.7340452576548071
+221,Descurainia athrocarpa/Descurainia athrocarpa_VISTA POLAR.JPG,Descurainia athrocarpa,Descurainia,False,False,,,Cressa truxillensis,0.4404943834606296
+222,Desmoscelis villosa/Desmoscelis villosa_vista ecuatorial.JPG,Desmoscelis villosa,Desmoscelis,True,True,43.0,43.0,Heliotropium pilosum,0.6231559957143638
+223,Desmoscelis villosa/Desmoscelis villosa_vista polar.JPG,Desmoscelis villosa,Desmoscelis,True,True,28.0,28.0,Apium graveolens,0.6146150126261215
+224,Dicliptera paponasa/Dicliptera paponasa_VISTA ECUATORIAL.JPG,Dicliptera paponasa,Dicliptera,True,True,204.0,204.0,Anthericum eccremorrhizum,0.6213583621679535
+225,Dicliptera paponasa/Dicliptera paponasa_VISTA POLAR.JPG,Dicliptera paponasa,Dicliptera,True,True,9.0,202.0,Brayopsis alpaminae,0.4554921875710224
+226,Dicliptera peruviana/Dicliptera peruviana_VISTA POLAR.JPG,Dicliptera peruviana,Dicliptera,True,False,20.0,,Salvia haenkei,0.5298467363174539
+227,Dictyophragmus englerianus/Dictyophragmus englerianus_VISTA ECUATORIAL.JPG,Dictyophragmus englerianus,Dictyophragmus,True,True,1.0,1.0,Dictyophragmus englerianus,0.6846442280967107
+228,Dictyophragmus englerianus/Dictyophragmus englerianus_VISTA POLAR.JPG,Dictyophragmus englerianus,Dictyophragmus,True,True,1.0,1.0,Dictyophragmus englerianus,0.6846442280967107
+229,Diodia teres/Diodia teres_vista ecuatorial.JPG,Diodia teres,Diodia,True,True,33.0,33.0,Valeriana pinnatifida,0.5271655859946262
+230,Diodia teres/Diodia teres_vista polar.JPG,Diodia teres,Diodia,True,True,29.0,29.0,Ranunculus praemorsus,0.4939035387278893
+231,Dioscorea chancayensis/Dioscorea chancayensis_polo distal.JPG,Dioscorea chancayensis,Dioscorea,True,True,116.0,116.0,Euphorbia viridis,0.5753597144832194
+232,Dioscorea chancayensis/Dioscorea chancayensis_vista lateral.JPG,Dioscorea chancayensis,Dioscorea,True,True,189.0,189.0,Tetragonia ovata,0.7206729636145903
+233,Diplostephium meyenii/Diplostephium meyenii_VISTA ECUATORIAL.JPG,Diplostephium meyenii,Diplostephium,False,False,,,Galinsoga caligensis,0.8690971041120104
+234,Dissanthelium brevifolium/Dissanthelium brevifolium_vista.JPG,Dissanthelium brevifolium,Dissanthelium,False,False,,,Prunus serotina,0.6714474448663598
+235,Distichlis spicata/Distichlis spicata_vista.JPG,Distichlis spicata,Distichlis,False,False,,,Chloris virgata,0.7643853112942292
+236,Dodonaea viscosa/Dodonaea viscosa_vista ecuatorial.JPG,Dodonaea viscosa,Dodonaea,True,True,76.0,76.0,Urtica circularis,0.5382422051615087
+237,Dodonaea viscosa/Dodonaea viscosa_vista polar.JPG,Dodonaea viscosa,Dodonaea,True,True,101.0,101.0,Melochia lupulina,0.5373459020424971
+238,Doliocarpus dentatus/Doliocarpus dentatus_vista ecuatorial.JPG,Doliocarpus dentatus,Doliocarpus,False,False,,,Myrsine manglilla,0.6877027427164365
+239,Domeykoa amplexicaulis/Domeykoa amplexicaulis_VISTA ECUATORIAL.JPG,Domeykoa amplexicaulis,Domeykoa,True,False,16.0,,Cyclospermum laciniatum,0.732504119782581
+240,Domeykoa saniculifolia/Domeykoa saniculifolia_VISTA ECUATORIAL.JPG,Domeykoa saniculifolia,Domeykoa,True,True,133.0,133.0,Begonia octopetala,0.7606770878808324
+241,Domeykoa saniculifolia/Domeykoa saniculifolia_VISTA POLAR.JPG,Domeykoa saniculifolia,Domeykoa,True,True,7.0,138.0,Cyclospermum laciniatum,0.6180034937534797
+242,Drymaria cordata/Drymaria cordata_VISTA POLAR.JPG,Drymaria cordata,Drymaria,True,False,1.0,,Drymaria rotundifolia,0.7675912036515073
+243,Drymaria paposana/Drymaria paposana_VISTA POLAR.JPG,Drymaria paposana,Drymaria,True,False,2.0,,Sagina apelata,0.7874335923220948
+244,Drymaria rotundifolia/Drymaria rotundifolia_VISTA POLAR.JPG,Drymaria rotundifolia,Drymaria,True,False,1.0,,Drymaria paposana,0.7854792654008836
+245,Duranta triacantha/Duranta triacantha_vista ecuatorial.JPG,Duranta triacantha,Duranta,False,False,,,Caiophora pauciseta,0.5098110866237905
+246,Echinochloa colona/Echinochloa colona_vista.JPG,Echinochloa colona,Echinochloa,False,False,,,Dactylis aglomerata,0.7340452576548071
+247,Eclipta postrata - CRMP 035/Eclipta postrata - CRMP 035_VISTA ECUATORIAL.JPG,Eclipta postrata - CRMP 035,Eclipta,False,False,,,Baccharis genistelloides,0.7080118028014655
+248,Eleocharis elegans/Eleocharis elegans_VISTA.JPG,Eleocharis elegans,Eleocharis,True,False,165.0,,Eragrostis pectinacea,0.626536909385658
+249,Eleocharis geniculata/Eleocharis geniculata_VISTA.JPG,Eleocharis geniculata,Eleocharis,True,False,54.0,,Scirpus americanus,0.4947949881853734
+250,Encelia canescens/Encelia canescens_VISTA ECUATORIAL.JPG,Encelia canescens,Encelia,False,False,,,Schkuhria multiflora var. Aristata,0.7280869331931914
+251,Enydra sessilifolia - CRMP 025/Enydra sessilifolia - CRMP 025_VISTA ECUATORIAL.JPG,Enydra sessilifolia - CRMP 025,Enydra,True,True,12.0,12.0,Simsia dombeyana,0.8413768080421848
+252,Enydra sessilifolia - CRMP 025/Enydra sessilifolia - CRMP 025_VISTA POLAR.JPG,Enydra sessilifolia - CRMP 025,Enydra,True,True,15.0,15.0,Bidens pilosa,0.8211035696373088
+253,Epilobium denticulatum/Epilobium denticulatum_vista polar.JPG,Epilobium denticulatum,Epilobium,False,False,,,Polypogon interruptus,0.5801051572138847
+254,Eragrostis attenuata/Eragrostis attenuata_vista.JPG,Eragrostis attenuata,Eragrostis,True,False,6.0,,Panicum maximum,0.7820485954540385
+255,Eragrostis cilianensis/Eragrostis cilianensis_vista.JPG,Eragrostis cilianensis,Eragrostis,True,False,2.0,,Chloris virgata,0.8360398578659638
+256,Eragrostis mexicana/Eragrostis mexicana_vista.JPG,Eragrostis mexicana,Eragrostis,True,False,1.0,,Eragrostis nigricans,0.8110912337698511
+257,Eragrostis nigricans/Eragrostis nigricans_vista.JPG,Eragrostis nigricans,Eragrostis,True,False,1.0,,Eragrostis mexicana,0.8110912337698511
+258,Eragrostis pectinacea/Eragrostis pectinacea_IMG_4256.JPG,Eragrostis pectinacea,Eragrostis,True,True,1.0,1.0,Eragrostis pectinacea,0.7927402005407687
+259,Eragrostis pectinacea/Eragrostis pectinacea_IMG_4262.JPG,Eragrostis pectinacea,Eragrostis,True,True,2.0,2.0,Stachys lamioides,0.9137145747368991
+260,Eragrostis pectinacea/Eragrostis pectinacea_IMG_4263.JPG,Eragrostis pectinacea,Eragrostis,True,True,1.0,1.0,Eragrostis pectinacea,0.9079099031102453
+261,Eragrostis pectinacea/Eragrostis pectinacea_IMG_4265.JPG,Eragrostis pectinacea,Eragrostis,True,True,1.0,1.0,Eragrostis pectinacea,0.8701832571413055
+262,Eragrostis pectinacea/Eragrostis pectinacea_IMG_4266.JPG,Eragrostis pectinacea,Eragrostis,True,True,1.0,1.0,Eragrostis pectinacea,0.8701832571413055
+263,Eragrostis pectinacea/Eragrostis pectinacea_IMG_4269.JPG,Eragrostis pectinacea,Eragrostis,True,True,1.0,1.0,Eragrostis pectinacea,0.8061935022740159
+264,Eragrostis pectinacea/Eragrostis pectinacea_IMG_4273.JPG,Eragrostis pectinacea,Eragrostis,True,True,1.0,1.0,Eragrostis pectinacea,0.954188654372526
+265,Eragrostis pectinacea/Eragrostis pectinacea_IMG_4274.JPG,Eragrostis pectinacea,Eragrostis,True,True,1.0,1.0,Eragrostis pectinacea,0.905117041439792
+266,Eragrostis pectinacea/Eragrostis pectinacea_IMG_4275.JPG,Eragrostis pectinacea,Eragrostis,True,True,1.0,1.0,Eragrostis pectinacea,0.954188654372526
+267,Eremocharis longiramea/Eremocharis longiramea_VISTA POLAR.JPG,Eremocharis longiramea,Eremocharis,True,False,23.0,,Domeykoa saniculifolia,0.5551847255619077
+268,Eremocharis piscoensis/Eremocharis piscoensis_VISTA POLAR.JPG,Eremocharis piscoensis,Eremocharis,True,False,7.0,,Paspalum vaginatum,0.427568792534121
+269,Erigeron leptorhizon/Erigeron leptorhizon_VISTA ECUATORIAL.JPG,Erigeron leptorhizon,Erigeron,True,True,60.0,60.0,Diplostephium meyenii,0.8505204874457825
+270,Erigeron leptorhizon/Erigeron leptorhizon_VISTA POLAR.JPG,Erigeron leptorhizon,Erigeron,True,True,23.0,23.0,Diplostephium meyenii,0.668448833277674
+271,Eriobotrya japonica/Eriobotrya japonica_vista ecuatorial.JPG,Eriobotrya japonica,Eriobotrya,False,False,,,Morus nigra,0.6389281054641351
+272,Erodium malacoides/Erodium malacoides_vista ecuatorial.JPG,Erodium malacoides,Erodium,True,False,1.0,,Erodium cicutarium,0.6927957103263552
+273,Erodium cicutarium/Erodium cicutarium_vista ecuatorial.JPG,Erodium cicutarium,Erodium,True,True,1.0,50.0,Erodium malacoides,0.6927957103263552
+274,Erodium cicutarium/Erodium cicutarium_vista polar.JPG,Erodium cicutarium,Erodium,True,True,33.0,33.0,Cremolobus chilensis,0.6238753128343908
+275,Erythroxylum coca/Erythroxylum coca_vista ecuatorial.JPG,Erythroxylum coca,Erythroxylum,False,False,,,Citrus limon,0.5522204418483125
+276,Euphorbia hirta/Euphorbia hirta_vista ecuatorial.JPG,Euphorbia hirta,Euphorbia,True,False,2.0,,Jungia paniculata,0.6061450873165146
+277,Euphorbia serpens/Euphorbia serpens_vista ecuatorial.JPG,Euphorbia serpens,Euphorbia,True,False,5.0,,Loasa nitida,0.6439692421269254
+278,Euphorbia viridis/Euphorbia viridis_vista ecuatorial.JPG,Euphorbia viridis,Euphorbia,True,True,152.0,152.0,Citrus limon,0.6782084863049008
+279,Euphorbia viridis/Euphorbia viridis_vista polar.JPG,Euphorbia viridis,Euphorbia,True,True,109.0,109.0,Mutisia hastata,0.42304861621003964
+280,Exodeconus maritimus/Exodeconus maritimus_vista ecuatorial.JPG,Exodeconus maritimus,Exodeconus,True,True,2.0,2.0,Cleome aculeata,0.5967114741063728
+281,Exodeconus maritimus/Exodeconus maritimus_vista polar.JPG,Exodeconus maritimus,Exodeconus,True,True,2.0,2.0,Sagina apelata,0.6073849712095665
+282,Exodeconus prostratus/Exodeconus prostratus_vista ecuatorial.JPG,Exodeconus prostratus,Exodeconus,True,True,4.0,4.0,Verbena clavata,0.5401345704786094
+283,Exodeconus prostratus/Exodeconus prostratus_vista polar.JPG,Exodeconus prostratus,Exodeconus,True,True,4.0,4.0,Physalis angulata,0.5247556153610864
+284,Flaveria bidentis/Flaveria bidentis_ORNAMENTACION VISTA ECUATORIAL.JPG,Flaveria bidentis,Flaveria,True,True,34.0,34.0,Pluchea chingoyo,0.8132332382654608
+285,Flaveria bidentis/Flaveria bidentis_VISTA POLAR.JPG,Flaveria bidentis,Flaveria,True,True,29.0,29.0,Coreopsis fasciculata,0.7380173481506702
+286,Fortunatia biflora/Fortunatia biflora_VISTA.JPG,Fortunatia biflora,Fortunatia,False,False,,,Tecoma fulva,0.6496268526392515
+287,Frankenia chilensis/Frankenia chilensis_vista polar.JPG,Frankenia chilensis,Frankenia,False,False,,,Pereskia horrida,0.6330779507507796
+288,Fumaria capreolata/Fumaria capreolata_DSCN0204.JPG,Fumaria capreolata,Fumaria,True,True,1.0,1.0,Fumaria capreolata,0.9999999999999998
+289,Fumaria capreolata/Fumaria capreolata_vista.JPG,Fumaria capreolata,Fumaria,True,True,1.0,1.0,Fumaria capreolata,0.9999999999999998
+290,Galinsoga caligensis/Galinsoga caligensis_VISTA POLAR.JPG,Galinsoga caligensis,Galinsoga,True,False,12.0,,Bidens exigua,0.8972664100479198
+291,Galinsoga parviflora/Galinsoga parviflora_VISTA ECUATORIAL.JPG,Galinsoga parviflora,Galinsoga,True,True,3.0,27.0,Philoglossa peruviana,0.7685195902039924
+292,Galinsoga parviflora/Galinsoga parviflora_VISTA POLAR.JPG,Galinsoga parviflora,Galinsoga,True,True,19.0,28.0,Bidens exigua,0.7936076713831284
+293,Galvezia fruticosa/Galvezia fruticosa_vista ecuatorial.JPG,Galvezia fruticosa,Galvezia,False,False,,,Alternanthera porrigens,0.5653983728266659
+294,Gaya pilosa/Gaya pilosa_vista.JPG,Gaya pilosa,Gaya,True,False,3.0,,Sida rhombifolia,0.7417924226233487
+295,Gaya weberbaueri/Gaya weberbaueri_vista.JPG,Gaya weberbaueri,Gaya,True,False,1.0,,Gaya pilosa,0.7105964789411076
+296,Geranium huantense/Geranium huantense_vista ecuatorial.JPG,Geranium huantense,Geranium,True,True,39.0,111.0,Pelargonium roseum,0.7324364741423882
+297,Geranium huantense/Geranium huantense_vista polar.JPG,Geranium huantense,Geranium,True,True,68.0,68.0,Olea europaea,0.6681996316983005
+298,Geranium limae/Geranium limae_vista ecuatorial.JPG,Geranium limae,Geranium,True,False,17.0,,Lepidium bipinnatifidum,0.589458143613064
+299,Gilia glutinosa/Gilia glutinosa_vista.JPG,Gilia glutinosa,Gilia,True,False,404.0,,Dioscorea chancayensis,0.5503873187971652
+300,Gilia laciniata/Gilia laciniata_vista.JPG,Gilia laciniata,Gilia,True,False,360.0,,Cryptocarpus pyriformis,0.6120288860794124
+301,Gnaphalium dombeyanum/Gnaphalium dombeyanum_VISTA ECUATORIAL.JPG,Gnaphalium dombeyanum,Gnaphalium,True,False,94.0,,Senecio collinus,0.7118741063225202
+302,Gnaphalium elegans/Gnaphalium elegans_VISTA ECUATORIAL.JPG,Gnaphalium elegans,Gnaphalium,True,True,80.0,80.0,Helogyne hutchisonii,0.6802353802881691
+303,Gnaphalium elegans/Gnaphalium elegans_VISTA POLAR.JPG,Gnaphalium elegans,Gnaphalium,True,True,68.0,68.0,Ambrosia peruviana,0.6156239691006342
+304,Gossypium barbadense/Gossypium barbadense_vista.JPG,Gossypium barbadense,Gossypium,False,False,,,Gynoxys longistyla,0.7489075835914403
+305,Grabowskia boerhaaviifolia/Grabowskia boerhaaviifolia_vista ecuatorial.JPG,Grabowskia boerhaaviifolia,Grabowskia,True,True,8.0,8.0,Alonsoa meridionalis,0.582933907017943
+306,Grabowskia boerhaaviifolia/Grabowskia boerhaaviifolia_vista polar.JPG,Grabowskia boerhaaviifolia,Grabowskia,True,True,6.0,6.0,Acalypha macrostachya,0.5040132588430137
+307,Grindelia glutinosa/Grindelia glutinosa_VISTA POLAR.JPG,Grindelia glutinosa,Grindelia,True,False,50.0,,Senecio chiquianensis,0.8135636269553702
+308,Grindelia montana/Grindelia montana_VISTA ECUATORIAL.JPG,Grindelia montana,Grindelia,True,True,82.0,82.0,Pluchea chingoyo,0.8590811606718263
+309,Grindelia montana/Grindelia montana_VISTA POLAR.JPG,Grindelia montana,Grindelia,True,True,74.0,74.0,Conyza bonariensis,0.7696170472010815
+310,Guazuma ulmifolia/Guazuma ulmifolia_vista ecuatorial.JPG,Guazuma ulmifolia,Guazuma,True,True,2.0,2.0,Ouratea aromatica,0.5589861470608505
+311,Guazuma ulmifolia/Guazuma ulmifolia_vista polar.JPG,Guazuma ulmifolia,Guazuma,True,True,2.0,2.0,Bacopa monnieri,0.6302387437225406
+312,Gynoxys longistyla/Gynoxys longistyla_VISTA ECUATORIAL.JPG,Gynoxys longistyla,Gynoxys,True,True,32.0,32.0,Senecio collinus,0.8448797852690805
+313,Gynoxys longistyla/Gynoxys longistyla_VISTA POLAR.JPG,Gynoxys longistyla,Gynoxys,True,True,27.0,27.0,Gossypium barbadense,0.7489075835914403
+314,Haegeocereus decumbens/Haegeocereus decumbens_VISTA POLAR (1).JPG,Haegeocereus decumbens,Haegeocereus,False,False,,,Trichocereus chalaensis,0.7371828802431195
+315,Heliopsis buphthalmoides/Heliopsis buphthalmoides_VISTA POLAR.JPG,Heliopsis buphthalmoides,Heliopsis,False,False,,,Simsia dombeyana,0.7498476558018716
+316,Heliotropium angiospermum/Heliotropium angiospermum_VISTA ECUATORIAL.JPG,Heliotropium angiospermum,Heliotropium,True,True,1.0,226.0,Heliotropium pilosum,0.7271281194496405
+317,Heliotropium angiospermum/Heliotropium angiospermum_VISTA POLAR (2).JPG,Heliotropium angiospermum,Heliotropium,True,True,7.0,234.0,Solanum americanum,0.662212581435504
+318,Heliotropium curassavicum/Heliotropium curassavicum_VISTA ECUATORIAL (2).JPG,Heliotropium curassavicum,Heliotropium,True,False,2.0,,Begonia octopetala,0.7372208835862898
+319,Heliotropium krauseanum/Heliotropium krauseanum_VISTA ECUATORIAL (3).JPG,Heliotropium krauseanum,Heliotropium,True,False,1.0,,Heliotropium pilosum,0.7505281063045484
+320,Heliotropium pilosum/Heliotropium pilosum_VISTA ECUATORIAL (3).JPG,Heliotropium pilosum,Heliotropium,True,True,9.0,195.0,Ophryosporus chilca,0.6045283830341923
+321,Heliotropium pilosum/Heliotropium pilosum_VISTA POLAR (1).JPG,Heliotropium pilosum,Heliotropium,True,True,1.0,241.0,Heliotropium krauseanum,0.7505281063045484
+322,Helogyne hutchisonii/Helogyne hutchisonii_VISTA ECUATORIAL.JPG,Helogyne hutchisonii,Helogyne,False,False,,,Ophryosporus floribundus,0.7347749241436985
+323,Heterosperma diversifolium/Heterosperma diversifolium_VISTA POLAR.JPG,Heterosperma diversifolium,Heterosperma,False,False,,,Baccharis alnifolia,0.7992875228639719
+324,Hevea brasiliensis/Hevea brasiliensis_vista ecuatorial.JPG,Hevea brasiliensis,Hevea,False,False,,,Pasithea caerulea,0.5675255785745565
+325,Hibiscus rosa-sinensis/Hibiscus rosa-sinensis_exina.JPG,Hibiscus rosa-sinensis,Hibiscus,True,True,24.0,24.0,Palaua dissecta,0.6162070108280514
+326,Hibiscus rosa-sinensis/Hibiscus rosa-sinensis_ornamentacion.JPG,Hibiscus rosa-sinensis,Hibiscus,True,True,4.0,4.0,Tarasa operculata,0.5420395859043324
+327,Hibiscus brasiliensis/Hibiscus brasiliensis_vista.JPG,Hibiscus brasiliensis,Hibiscus,True,False,2.0,,Cucurbita maxima,0.6687569832260997
+328,Hieracium abscissum/Hieracium abscissum_VISTA ECUATORIAL.JPG,Hieracium abscissum,Hieracium,True,True,146.0,146.0,Heterosperma diversifolium,0.6739882646711612
+329,Hieracium abscissum/Hieracium abscissum_VISTA POLAR.JPG,Hieracium abscissum,Hieracium,True,True,208.0,208.0,Tarasa operculata,0.6124331895987745
+330,Hierobotana inflata/Hierobotana inflata_vista ecuatorial.JPG,Hierobotana inflata,Hierobotana,True,True,163.0,163.0,Capsicum pubescens,0.6618740792365585
+331,Hierobotana inflata/Hierobotana inflata_vista polar.JPG,Hierobotana inflata,Hierobotana,True,True,131.0,131.0,Dodonaea viscosa,0.41230059119164275
+332,Hydrocotyle bonariensis/Hydrocotyle bonariensis_VISTA ECUATORIAL.JPG,Hydrocotyle bonariensis,Hydrocotyle,False,False,,,Lycopersicon pimpinellifolium,0.5533714583807782
+333,Hypericum silenoides/Hypericum silenoides_vista ecuatorial.JPG,Hypericum silenoides,Hypericum,True,True,268.0,268.0,Solanum radicans,0.46268064268337605
+334,Hypericum silenoides/Hypericum silenoides_vista polar.JPG,Hypericum silenoides,Hypericum,True,True,255.0,255.0,Nicotiana knightiana,0.725831118208057
+335,Hypochaeris taraxacoides/Hypochaeris taraxacoides_VISTA POLAR.JPG,Hypochaeris taraxacoides,Hypochaeris,False,False,,,Achyrocline alata,0.771229758848674
+336,Hyptis elongata/Hyptis elongata_vista ecuatorial.JPG,Hyptis elongata,Hyptis,True,True,5.0,5.0,Mentzelia fendleriana,0.5644202200766539
+337,Hyptis elongata/Hyptis elongata_vista polar.JPG,Hyptis elongata,Hyptis,True,True,1.0,5.0,Hyptis pectinata,0.5482311651288846
+338,Hyptis pectinata/Hyptis pectinata_vista polar.JPG,Hyptis pectinata,Hyptis,True,False,6.0,,Salvia paposana,0.5856990377808396
+339,Hyptis sidifolia/Hyptis sidifolia_vista ecuatorial.JPG,Hyptis sidifolia,Hyptis,True,False,2.0,,Tecoma fulva,0.4147120771785703
+340,Ilex inundata/Ilex inundata_VISTA ECUATORIAL.JPG,Ilex inundata,Ilex,True,True,2.0,2.0,Cuscuta foetida,0.5373919495478179
+341,Ilex inundata/Ilex inundata_VISTA POLAR.JPG,Ilex inundata,Ilex,True,True,1.0,1.0,Ilex inundata,0.5156245266050952
+342,Imperata minutiflora/Imperata minutiflora_vista.JPG,Imperata minutiflora,Imperata,False,False,,,Panicum maximum,0.8509766046253507
+343,Ipomoea batatas/Ipomoea batatas_VISTA POLAR.JPG,Ipomoea batatas,Ipomoea,True,False,60.0,,Urocarpidium peruvianum,0.6548343301360848
+344,Ipomoea philomega/Ipomoea philomega_VISTA.JPG,Ipomoea philomega,Ipomoea,True,False,75.0,,Gossypium barbadense,0.6179664812048407
+345,Ismene amancaes/Ismene amancaes_vista.JPG,Ismene amancaes,Ismene,False,False,,,Bomarea dulcis,0.6304657728008551
+346,Jaegeria hirta/Jaegeria hirta_VISTA POLAR.JPG,Jaegeria hirta,Jaegeria,False,False,,,Bidens pilosa,0.8851242913784034
+347,Jaltomata bicolor/Jaltomata bicolor_vista polar.JPG,Jaltomata bicolor,Jaltomata,True,False,58.0,,Lycianthes lycioides,0.5566987319464297
+348,Jaltomata umbellata/Jaltomata umbellata_vista ecuatorial.JPG,Jaltomata umbellata,Jaltomata,True,False,62.0,,Verbena clavata,0.6532898643476337
+349,Jungia paniculata/Jungia paniculata_VISTA ECUATORIAL.JPG,Jungia paniculata,Jungia,False,False,,,Euphorbia hirta,0.6061450873165146
+350,Lactuca sativa/Lactuca sativa_VISTA 5.JPG,Lactuca sativa,Lactuca,False,False,,,Sonchus oleraceus,0.46667415892816577
+351,Lagenaria siceraria/Lagenaria siceraria_VISTA POLAR.JPG,Lagenaria siceraria,Lagenaria,False,False,,,Tetragonia ovata,0.7259982220451359
+352,Lavatera arborea/Lavatera arborea_exina.JPG,Lavatera arborea,Lavatera,True,True,10.0,10.0,Ipomoea philomega,0.6088070963037346
+353,Lavatera arborea/Lavatera arborea_ornamentacion.JPG,Lavatera arborea,Lavatera,True,True,17.0,17.0,Stevia weberbaueri,0.6570935088145907
+354,Lepidium bipinnatifidum/Lepidium bipinnatifidum_VISTA ECUATORIAL.JPG,Lepidium bipinnatifidum,Lepidium,True,True,235.0,235.0,Brayopsis alpaminae,0.7655886391183782
+355,Lepidium bipinnatifidum/Lepidium bipinnatifidum_VISTA POLAR (1).JPG,Lepidium bipinnatifidum,Lepidium,True,True,234.0,234.0,Tetragonia macrocarpa,0.5576926827163328
+356,Lepidium pubescens/Lepidium pubescens_VISTA ECUATORIAL.JPG,Lepidium pubescens,Lepidium,True,False,307.0,,Capsella bursa pastoris,0.5650974312309447
+357,Lepidocaryum tessmannii/Lepidocaryum tessmannii_VISTA ECUATORIAL.JPG,Lepidocaryum tessmannii,Lepidocaryum,False,False,,,Gnaphalium elegans,0.6024325411705449
+358,Leptoglossis ferreyraei/Leptoglossis ferreyraei_vista ecuatorial.JPG,Leptoglossis ferreyraei,Leptoglossis,True,False,18.0,,Boussingaultia diffusa,0.5401867146136261
+359,Leptoglossis lomana/Leptoglossis lomana_vista polar.JPG,Leptoglossis lomana,Leptoglossis,True,False,16.0,,Cremolobus chilensis,0.5638205391303119
+360,Leptoglossis schwenckioides/Leptoglossis schwenckioides_vista ecuatorial.JPG,Leptoglossis schwenckioides,Leptoglossis,True,True,63.0,63.0,Solanum pennellii,0.5557528579561822
+361,Leptoglossis schwenckioides/Leptoglossis schwenckioides_vista polar.JPG,Leptoglossis schwenckioides,Leptoglossis,True,True,62.0,71.0,Lycium americanum,0.6307858890526858
+362,Lippia nodiflora/Lippia nodiflora_vista ecuatorial.JPG,Lippia nodiflora,Lippia,False,False,,,Capparis crotonoides,0.630462756862375
+363,Loasa nitida/Loasa nitida_vista ecuatorial.JPG,Loasa nitida,Loasa,False,False,,,Euphorbia serpens,0.6439692421269254
+364,Lobelia decurrens/Lobelia decurrens_VISTA ECUATORIAL (1).JPG,Lobelia decurrens,Lobelia,False,False,,,Heliotropium pilosum,0.6508805173531502
+365,Ludwigia nervosa/Ludwigia nervosa_vista polar tetrada.JPG,Ludwigia nervosa,Ludwigia,False,False,,,Tetragonia vestita,0.5417081490464972
+366,Luzula racemosa/Luzula racemosa_IMG_5582.JPG,Luzula racemosa,Luzula,False,False,,,Mentzelia aspera,0.5950482797679025
+367,Lycianthes lycioides/Lycianthes lycioides_vista ecuatorial.JPG,Lycianthes lycioides,Lycianthes,True,True,32.0,32.0,Mutisia hastata,0.6013372229388247
+368,Lycianthes lycioides/Lycianthes lycioides_vista polar.JPG,Lycianthes lycioides,Lycianthes,True,True,22.0,22.0,Jaltomata bicolor,0.5566987319464297
+369,Lycium americanum/Lycium americanum_vista ecuatorial.JPG,Lycium americanum,Lycium,True,True,7.0,124.0,Nicotiana glauca,0.69176232233753
+370,Lycium americanum/Lycium americanum_vista polar.JPG,Lycium americanum,Lycium,True,True,3.0,98.0,Leptoglossis schwenckioides,0.6307858890526858
+371,Lycium stenophyllum/Lycium stenophyllum_vista ecuatorial.JPG,Lycium stenophyllum,Lycium,True,True,5.0,77.0,Spermacoce tenuior,0.6732152274425602
+372,Lycium stenophyllum/Lycium stenophyllum_vista polar.JPG,Lycium stenophyllum,Lycium,True,True,3.0,51.0,Trianthema portulacastrum,0.5772289679182036
+373,Lycopersicon pimpinellifolium/Lycopersicon pimpinellifolium_vista ecuatorial.JPG,Lycopersicon pimpinellifolium,Lycopersicon,True,True,117.0,365.0,Capparis crotonoides,0.6580905650550516
+374,Lycopersicon pimpinellifolium/Lycopersicon pimpinellifolium_vista polar.JPG,Lycopersicon pimpinellifolium,Lycopersicon,True,True,134.0,360.0,Capparis prisca,0.8216439848014094
+375,Lycopersicon hirsutum/Lycopersicon hirsutum_vista ecuatorial.JPG,Lycopersicon hirsutum,Lycopersicon,True,True,19.0,19.0,Solanum phyllanthum,0.6538235163820556
+376,Lycopersicon hirsutum/Lycopersicon hirsutum_vista polar.JPG,Lycopersicon hirsutum,Lycopersicon,True,True,10.0,10.0,Ophryosporus peruvianus,0.6003101337754941
+377,Lythrum maritimum/Lythrum maritimum_vista polar.JPG,Lythrum maritimum,Lythrum,False,False,,,Verbena clavata,0.6107836882444506
+378,Malesherbia arequipensis/Malesherbia arequipensis_vista ecuatorial.JPG,Malesherbia arequipensis,Malesherbia,False,False,,,Castilleja fissifolia,0.42853198560326433
+379,Mangifera indica/Mangifera indica_VISTA ECUATORIAL.JPG,Mangifera indica,Mangifera,True,True,226.0,226.0,Carica candicans,0.5757414238455163
+380,Mangifera indica/Mangifera indica_VISTA POLAR 2.JPG,Mangifera indica,Mangifera,True,True,191.0,191.0,Lycianthes lycioides,0.46594115329579233
+381,Manihot esculenta/Manihot esculenta_Manihot sculenta v.gnral.2JPG.JPG,Manihot esculenta,Manihot,True,True,7.0,7.0,Polygonum hydropiperoides,0.5127458788408095
+382,Manihot esculenta/Manihot esculenta_Manihot sculenta v.gnral.JPG,Manihot esculenta,Manihot,True,True,11.0,11.0,Ruellia tuberosa,0.5200469084367743
+383,Marrubium vulgare/Marrubium vulgare_vista ecuatorial.JPG,Marrubium vulgare,Marrubium,False,False,,,Begonia octopetala,0.6121810153477893
+384,Matthiola incana/Matthiola incana_VISTA ECUATORIAL.JPG,Matthiola incana,Matthiola,True,True,1.0,1.0,Matthiola incana,0.739674074480301
+385,Matthiola incana/Matthiola incana_VISTA POLAR.JPG,Matthiola incana,Matthiola,True,True,1.0,1.0,Matthiola incana,0.739674074480301
+386,Maytenus orbicularis/Maytenus orbicularis_VISTA ECUATORIAL.JPG,Maytenus orbicularis,Maytenus,False,False,,,Spermacoce tenuior,0.5828744323127839
+387,Melochia lupulina/Melochia lupulina_vista polar.JPG,Melochia lupulina,Melochia,False,False,,,Hypericum silenoides,0.5594749815708485
+388,Mentzelia aspera/Mentzelia aspera_vista ecuatorial.JPG,Mentzelia aspera,Mentzelia,True,True,9.0,88.0,Luzula racemosa,0.5950482797679025
+389,Mentzelia aspera/Mentzelia aspera_vista polar.JPG,Mentzelia aspera,Mentzelia,True,True,13.0,42.0,Tristerix longebracteatus,0.45157584601769607
+390,Mentzelia fendleriana/Mentzelia fendleriana_vista ecuatorial.JPG,Mentzelia fendleriana,Mentzelia,True,True,12.0,61.0,Domeykoa saniculifolia,0.5865909326224423
+391,Mentzelia fendleriana/Mentzelia fendleriana_vista polar.JPG,Mentzelia fendleriana,Mentzelia,True,True,30.0,48.0,Hyptis elongata,0.5644202200766539
+392,Mentzelia scabra/Mentzelia scabra_vista ecuatorial.JPG,Mentzelia scabra,Mentzelia,True,True,219.0,219.0,Capparis crotonoides,0.7145643247939677
+393,Mentzelia scabra/Mentzelia scabra_vista polar.JPG,Mentzelia scabra,Mentzelia,True,True,192.0,192.0,Batis maritima,0.7504776034417786
+394,Merremia aegyptia/Merremia aegyptia_VISTA POLAR.JPG,Merremia aegyptia,Merremia,False,False,,,Calandrinia paniculata,0.5629154374511939
+395,Merrenia quinquefolia/Merrenia quinquefolia_VISTA ECUATORIAL.JPG,Merrenia quinquefolia,Merrenia,True,True,24.0,24.0,Tecoma arequipensis,0.6112277621246469
+396,Merrenia quinquefolia/Merrenia quinquefolia_VISTA POLAR.JPG,Merrenia quinquefolia,Merrenia,True,True,32.0,32.0,Tecoma arequipensis,0.7126010762524221
+397,Microcala quadrangularis/Microcala quadrangularis_vista polar.JPG,Microcala quadrangularis,Microcala,False,False,,,Carpobrotus edulis,0.628956211852967
+398,Minthostachys mollis/Minthostachys mollis_vista ecuatorial.JPG,Minthostachys mollis,Minthostachys,False,False,,,Campomanesia lineatifolia,0.6570524912157869
+399,Monnina salicifolia/Monnina salicifolia_vista ecuatorial.JPG,Monnina salicifolia,Monnina,True,True,12.0,30.0,Mangifera indica,0.4896845299460847
+400,Monnina salicifolia/Monnina salicifolia_vista polar.JPG,Monnina salicifolia,Monnina,True,True,1.0,21.0,Monnina weberbaueri,0.5864259347875042
+401,Monnina weberbaueri/Monnina weberbaueri_vista ecuatorial.JPG,Monnina weberbaueri,Monnina,True,True,7.0,136.0,Capparis angulata,0.40141531663134655
+402,Monnina weberbaueri/Monnina weberbaueri_vista polar.JPG,Monnina weberbaueri,Monnina,True,True,1.0,112.0,Monnina salicifolia,0.5864259347875042
+403,Morus nigra/Morus nigra_vista ecuatorial.JPG,Morus nigra,Morus,False,False,,,Polypogon interruptus,0.7089868965551178
+404,Muhlenbergia peruviana/Muhlenbergia peruviana_vista.JPG,Muhlenbergia peruviana,Muhlenbergia,False,False,,,Vulpia myuros,0.712243269863549
+405,Mutisia acuminata/Mutisia acuminata_VISTA ECUATORIAL.JPG,Mutisia acuminata,Mutisia,True,False,27.0,,Oenothera peruana,0.41585121241621453
+406,Mutisia hastata/Mutisia hastata_VISTA ECUATORIAL.JPG,Mutisia hastata,Mutisia,True,True,42.0,42.0,Tiquilia grandiflora,0.5921776985897786
+407,Mutisia hastata/Mutisia hastata_VISTA POLAR.JPG,Mutisia hastata,Mutisia,True,True,19.0,19.0,Lycianthes lycioides,0.6013372229388247
+408,Myrciaria nubia/Myrciaria nubia_vista polar.JPG,Myrciaria nubia,Myrciaria,False,False,,,Psidium guajava,0.633240575101551
+409,Myrsine manglilla/Myrsine manglilla_vista ecuatorial.JPG,Myrsine manglilla,Myrsine,True,True,27.0,27.0,Nerium oleander,0.7200640852101069
+410,Myrsine manglilla/Myrsine manglilla_vista polar.JPG,Myrsine manglilla,Myrsine,True,True,11.0,11.0,Schefflera ulei,0.7075306084696263
+411,Nasa cymbopetala/Nasa cymbopetala_vista ecuatorial.JPG,Nasa cymbopetala,Nasa,True,True,77.0,135.0,Begonia octopetala,0.606687456199809
+412,Nasa cymbopetala/Nasa cymbopetala_vista polar.JPG,Nasa cymbopetala,Nasa,True,True,121.0,121.0,Sisymbrium llatasii,0.5769393649893609
+413,Nasa urens/Nasa urens_vista ecuatorial.JPG,Nasa urens,Nasa,True,False,131.0,,Pasithea caerulea,0.7036402340876422
+414,Nassella asplundii/Nassella asplundii_vista.JPG,Nassella asplundii,Nassella,False,False,,,Siphocampylus tupaeformis var. tupaeformis,0.5861430270473659
+415,Neoraimondia arequipensis/Neoraimondia arequipensis_VISTA ECUATORIAL (1).JPG,Neoraimondia arequipensis,Neoraimondia,True,False,11.0,,Corryocactus brachypetalus,0.5444643220758134
+416,Neoraimondia macrostibas/Neoraimondia macrostibas_VISTA (4).JPG,Neoraimondia macrostibas,Neoraimondia,True,False,12.0,,Merremia aegyptia,0.5490024888266272
+417,Nerium oleander/Nerium oleander_VISTA ECUATORIAL.JPG,Nerium oleander,Nerium,True,True,246.0,246.0,Cordia poeppigii,0.6298150653637038
+418,Nerium oleander/Nerium oleander_VISTA POLAR.JPG,Nerium oleander,Nerium,True,True,279.0,279.0,Myrsine manglilla,0.7200640852101069
+419,Nicandra physalodes/Nicandra physalodes_vista ecuatorial.JPG,Nicandra physalodes,Nicandra,False,False,,,Solanum multifidum,0.5463438755057873
+420,Nicotiana glauca/Nicotiana glauca_vista ecuatorial.JPG,Nicotiana glauca,Nicotiana,True,False,45.0,,Lycium americanum,0.69176232233753
+421,Nicotiana knightiana/Nicotiana knightiana_vista ecuatorial.JPG,Nicotiana knightiana,Nicotiana,True,True,12.0,26.0,Siphocampylus tupaeformis var. tupaeformis,0.5155348810424308
+422,Nicotiana knightiana/Nicotiana knightiana_vista polar.JPG,Nicotiana knightiana,Nicotiana,True,True,1.0,48.0,Nicotiana paniculata,0.7295364804493651
+423,Nicotiana paniculata/Nicotiana paniculata_vista ecuatorial.JPG,Nicotiana paniculata,Nicotiana,True,True,13.0,362.0,Lycium stenophyllum,0.5825586447442828
+424,Nicotiana paniculata/Nicotiana paniculata_vista polar.JPG,Nicotiana paniculata,Nicotiana,True,True,1.0,339.0,Nicotiana knightiana,0.7295364804493651
+425,Nicotiana undulata/Nicotiana undulata_vista ecuatorial.JPG,Nicotiana undulata,Nicotiana,True,True,21.0,259.0,Solanum phyllanthum,0.6322801302052699
+426,Nicotiana undulata/Nicotiana undulata_vista polar.JPG,Nicotiana undulata,Nicotiana,True,True,20.0,280.0,Batis maritima,0.643759474663087
+427,Nothoscordum bivalve/Nothoscordum bivalve_VISTA.JPG,Nothoscordum bivalve,Nothoscordum,False,False,,,Scirpus americanus,0.5721455672111107
+428,Novenia acaulis/Novenia acaulis_VISTA ECUATORIAL.JPG,Novenia acaulis,Novenia,True,True,53.0,53.0,Stevia macbridei,0.8328293275949015
+429,Novenia acaulis/Novenia acaulis_VISTA POLAR.jpg,Novenia acaulis,Novenia,True,True,34.0,34.0,Werneria nubigena,0.7266709296322229
+430,Ocimum basilicum/Ocimum basilicum_vista polar.JPG,Ocimum basilicum,Ocimum,False,False,,,Desmoscelis villosa,0.575858898776476
+431,Oenothera rosea/Oenothera rosea_vista ecuatorial.JPG,Oenothera rosea,Oenothera,True,True,81.0,81.0,Agrostis haenkeana,0.5560076694562623
+432,Oenothera rosea/Oenothera rosea_vista polar.JPG,Oenothera rosea,Oenothera,True,True,32.0,32.0,Begonia octopetala,0.4274142438761487
+433,Oenothera arequipensis/Oenothera arequipensis_vista ecuatorial.JPG,Oenothera arequipensis,Oenothera,True,False,111.0,,Pennisetum purpureum,0.5349726470095896
+434,Oenothera peruana/Oenothera peruana_vista polar.JPG,Oenothera peruana,Oenothera,True,False,145.0,,Ophryosporus hoppii,0.46831493145428205
+435,Olea europaea/Olea europaea_vista polar.JPG,Olea europaea,Olea,False,False,,,Geranium huantense,0.6681996316983005
+436,Onoseris albicans/Onoseris albicans_VISTA ECUATORIAL.JPG,Onoseris albicans,Onoseris,True,True,2.0,2.0,Cordia decantra,0.6542397389156471
+437,Onoseris albicans/Onoseris albicans_VISTA POLAR.JPG,Onoseris albicans,Onoseris,True,True,2.0,2.0,Haegeocereus decumbens,0.6001605871137372
+438,Onoseris humboldtiana/Onoseris humboldtiana_VISTA POLAR.JPG,Onoseris humboldtiana,Onoseris,True,False,449.0,,Cuscuta foetida,0.5930871257475417
+439,Ophryosporus chilca/Ophryosporus chilca_VISTA POLAR.JPG,Ophryosporus chilca,Ophryosporus,True,False,1.0,,Ophryosporus floribundus,0.6734092037007064
+440,Ophryosporus hartwegii/Ophryosporus hartwegii_VISTA POLAR.JPG,Ophryosporus hartwegii,Ophryosporus,True,False,6.0,,Capparis cordata,0.6597109190057446
+441,Ophryosporus heptanthus/Ophryosporus heptanthus_VISTA ECUATORIAL.JPG,Ophryosporus heptanthus,Ophryosporus,True,False,2.0,,Helogyne hutchisonii,0.5055425163465495
+442,Ophryosporus hoppii/Ophryosporus hoppii_VISTA POLAR 1.JPG,Ophryosporus hoppii,Ophryosporus,True,False,2.0,,Senecio comosus,0.638120586161228
+443,Ophryosporus peruvianus/Ophryosporus peruvianus_VISTA ECUATORIAL.JPG,Ophryosporus peruvianus,Ophryosporus,True,True,13.0,362.0,Heliotropium pilosum,0.575372321093253
+444,Ophryosporus peruvianus/Ophryosporus peruvianus_VISTA POLAR.JPG,Ophryosporus peruvianus,Ophryosporus,True,True,5.0,373.0,Oxalis pachyrrhiza,0.6290078226218697
+445,Ophryosporus pubescens/Ophryosporus pubescens_VISTA POLAR.JPG,Ophryosporus pubescens,Ophryosporus,True,False,1.0,,Ophryosporus chilca,0.6102893806985312
+446,Ophryosporus floribundus/Ophryosporus floribundus_VISTA ECUATORIAL.JPG,Ophryosporus floribundus,Ophryosporus,True,True,5.0,279.0,Helogyne hutchisonii,0.7347749241436985
+447,Ophryosporus floribundus/Ophryosporus floribundus_VISTA POLAR.JPG,Ophryosporus floribundus,Ophryosporus,True,True,1.0,286.0,Ophryosporus chilca,0.6734092037007064
+448,Opuntia dillenii/Opuntia dillenii_VISTA  (3).JPG,Opuntia dillenii,Opuntia,True,False,1.0,,Opuntia ficus-indica,0.4454264510023246
+449,Opuntia ficus-indica/Opuntia ficus-indica_VISTA  (2).JPG,Opuntia ficus-indica,Opuntia,True,False,2.0,,annona muricata,0.4882035128746235
+450,Opuntia quitensis/Opuntia quitensis_VISTA (4).JPG,Opuntia quitensis,Opuntia,True,False,1.0,,Opuntia ficus-indica,0.43107747638202715
+451,Opuntia floccosa/Opuntia floccosa_VISTA  (4).JPG,Opuntia floccosa,Opuntia,True,False,4.0,,Corryocactus brachypetalus,0.4428147320663081
+452,Ouratea aromatica/Ouratea aromatica_vista ecuatorial.JPG,Ouratea aromatica,Ouratea,False,False,,,Guazuma ulmifolia,0.5589861470608505
+453,Oxalis latifolia/Oxalis latifolia_vista ecuatorial.JPG,Oxalis latifolia,Oxalis,True,True,5.0,51.0,Dictyophragmus englerianus,0.42235030563448095
+454,Oxalis latifolia/Oxalis latifolia_vista polar.JPG,Oxalis latifolia,Oxalis,True,True,37.0,56.0,Sisymbrium llatasii,0.650661720626411
+455,Oxalis lomana/Oxalis lomana_vista ecuatorial.JPG,Oxalis lomana,Oxalis,True,False,12.0,,Brayopsis alpaminae,0.7978336071519332
+456,Oxalis megalorrhiza/Oxalis megalorrhiza_vista ecuatorial.JPG,Oxalis megalorrhiza,Oxalis,True,True,6.0,50.0,Richardia scabra,0.6939696412804788
+457,Oxalis megalorrhiza/Oxalis megalorrhiza_vista polar.JPG,Oxalis megalorrhiza,Oxalis,True,True,2.0,29.0,Plumbago coerulea,0.706898524083156
+458,Oxalis dombeyi/Oxalis dombeyi_vista ecuatorial.JPG,Oxalis dombeyi,Oxalis,True,True,15.0,106.0,Phyllanthus graveolens,0.6436729524126628
+459,Oxalis dombeyi/Oxalis dombeyi_vista polar.JPG,Oxalis dombeyi,Oxalis,True,True,19.0,107.0,Frankenia chilensis,0.6306219099763526
+460,Oxalis micrantha/Oxalis micrantha_vista polar.JPG,Oxalis micrantha,Oxalis,True,False,14.0,,Hypericum silenoides,0.6424864437701179
+461,Oxalis pachyrrhiza/Oxalis pachyrrhiza_vista polar.JPG,Oxalis pachyrrhiza,Oxalis,True,False,1.0,,Oxalis megalorrhiza,0.6825838608238686
+462,Palaua dissecta/Palaua dissecta_vista.JPG,Palaua dissecta,Palaua,False,False,,,Abutilon reflexum,0.7593542099715589
+463,Panicum maximum/Panicum maximum_vista.JPG,Panicum maximum,Panicum,False,False,,,Imperata minutiflora,0.8509766046253507
+464,Paranephelius ovatus/Paranephelius ovatus_VISTA ECUATORIAL.JPG,Paranephelius ovatus,Paranephelius,False,False,,,Tagetes elliptica,0.7959980166782872
+465,Pasithea caerulea/Pasithea caerulea_vista ecuatorial.JPG,Pasithea caerulea,Pasithea,True,True,67.0,67.0,Nasa urens,0.7036402340876422
+466,Pasithea caerulea/Pasithea caerulea_vista polar.JPG,Pasithea caerulea,Pasithea,True,True,21.0,21.0,Tristerix chodatianus,0.5459084347175338
+467,Paspalidium geminatum/Paspalidium geminatum_vista.JPG,Paspalidium geminatum,Paspalidium,False,False,,,Pennisetum purpureum,0.689412460124754
+468,Paspalum polyphyllum/Paspalum polyphyllum_vista.JPG,Paspalum polyphyllum,Paspalum,True,False,18.0,,Sporobolus virginicus,0.7550081895909265
+469,Paspalum vaginatum/Paspalum vaginatum_vista.JPG,Paspalum vaginatum,Paspalum,True,False,25.0,,Pennisetum purpureum,0.7678500920513183
+470,Passiflora ligularis/Passiflora ligularis_vista ecuatorial.JPG,Passiflora ligularis,Passiflora,True,False,1.0,,Passiflora tripartita,0.5618619758247847
+471,Passiflora trifoliata/Passiflora trifoliata_vista polar.JPG,Passiflora trifoliata,Passiflora,True,False,7.0,,Tristerix chodatianus,0.5266651147088636
+472,Passiflora tripartita/Passiflora tripartita_vista ecuatorial.JPG,Passiflora tripartita,Passiflora,True,True,40.0,40.0,Balbisia meyeniana,0.5829897282747607
+473,Passiflora tripartita/Passiflora tripartita_vista polar.JPG,Passiflora tripartita,Passiflora,True,True,7.0,49.0,Pelargonium roseum,0.698374750398219
+474,Pectocarya anomala/Pectocarya anomala_VISTA ECUATORIAL.JPG,Pectocarya anomala,Pectocarya,True,True,89.0,89.0,Chromolaena haughtii,0.4185600172545917
+475,Pectocarya anomala/Pectocarya anomala_VISTA POLAR.JPG,Pectocarya anomala,Pectocarya,True,True,147.0,147.0,Ageratina simulans,0.6193291517133167
+476,Pelargonium roseum/Pelargonium roseum_vista ecuatorial.JPG,Pelargonium roseum,Pelargonium,True,True,53.0,53.0,Geranium huantense,0.7324364741423882
+477,Pelargonium roseum/Pelargonium roseum_vista polar.JPG,Pelargonium roseum,Pelargonium,True,True,69.0,69.0,Cuscuta odorata,0.7786023657244132
+478,Pennisetum purpureum/Pennisetum purpureum_vista.JPG,Pennisetum purpureum,Pennisetum,False,False,,,Imperata minutiflora,0.8195801184193785
+479,Peperomia dolabriformis/Peperomia dolabriformis_IMG_8801.JPG,Peperomia dolabriformis,Peperomia,True,True,1.0,1.0,Peperomia dolabriformis,0.9335599914510467
+480,Peperomia dolabriformis/Peperomia dolabriformis_vista.JPG,Peperomia dolabriformis,Peperomia,True,True,1.0,1.0,Peperomia dolabriformis,0.9335599914510467
+481,Pereskia horrida/Pereskia horrida_VISTA POLAR (1).JPG,Pereskia horrida,Pereskia,False,False,,,Frankenia chilensis,0.6330779507507796
+482,Perityle emoryi/Perityle emoryi_VISTA ECUATORIAL.JPG,Perityle emoryi,Perityle,True,True,70.0,70.0,Bidens exigua,0.7866838543960912
+483,Perityle emoryi/Perityle emoryi_VISTA POLAR.JPG,Perityle emoryi,Perityle,True,True,64.0,64.0,Acmella alba,0.7828180856465847
+484,Phenax hirtus/Phenax hirtus_vista.JPG,Phenax hirtus,Phenax,False,False,,,Salix martiana,0.5907705513324872
+485,Philoglossa peruviana/Philoglossa peruviana_ORNAMENTACION VISTA ECUATORIAL.JPG,Philoglossa peruviana,Philoglossa,True,True,44.0,44.0,Bidens exigua,0.9087014734402385
+486,Philoglossa peruviana/Philoglossa peruviana_VISTA POLAR 1.JPG,Philoglossa peruviana,Philoglossa,True,True,40.0,42.0,Galinsoga parviflora,0.7685195902039924
+487,Philoglossa purposeudisca/Philoglossa purposeudisca_VISTA ECUATORIAL.JPG,Philoglossa purposeudisca,Philoglossa,True,False,33.0,,Verbesina saubinetioides,0.6684556454980236
+488,Phyla canescens/Phyla canescens_vista polar.JPG,Phyla canescens,Phyla,False,False,,,Solanum pennellii,0.7177259476068023
+489,Phyllanthus graveolens/Phyllanthus graveolens_vista general 1.JPG,Phyllanthus graveolens,Phyllanthus,True,True,85.0,85.0,Eragrostis pectinacea,0.7659716560631067
+490,Phyllanthus graveolens/Phyllanthus graveolens_vista general 2.JPG,Phyllanthus graveolens,Phyllanthus,True,True,47.0,47.0,Cuscuta odorata,0.7493770862576381
+491,Physalis angulata/Physalis angulata_vista ecuatorial.JPG,Physalis angulata,Physalis,False,False,,,Schefflera ulei,0.5516069859503292
+492,Pilea lamioides/Pilea lamioides_vista.JPG,Pilea lamioides,Pilea,False,False,,,Panicum maximum,0.7336702238596405
+493,Plantago australis/Plantago australis_vista.JPG,Plantago australis,Plantago,True,False,65.0,,Myrsine manglilla,0.5191461842325696
+494,Plantago lanceolata/Plantago lanceolata_vista.JPG,Plantago lanceolata,Plantago,True,False,33.0,,Desmoscelis villosa,0.4617605266424588
+495,Plantago major/Plantago major_vista.JPG,Plantago major,Plantago,True,False,64.0,,Drymaria rotundifolia,0.6063089139231477
+496,Pluchea chingoyo/Pluchea chingoyo_VISTA ECUATORIAL.JPG,Pluchea chingoyo,Pluchea,False,False,,,Wedelia latifolia,0.869003005491344
+497,Plumbago scandens/Plumbago scandens_vista ecuatorial.JPG,Plumbago scandens,Plumbago,True,True,13.0,13.0,Richardia scabra,0.43143511753138497
+498,Plumbago scandens/Plumbago scandens_vista polar.JPG,Plumbago scandens,Plumbago,True,True,3.0,8.0,Oxalis megalorrhiza,0.6272447397447912
+499,Plumbago coerulea/Plumbago coerulea_vista polar.JPG,Plumbago coerulea,Plumbago,True,False,6.0,,Oxalis megalorrhiza,0.706898524083156
+500,Poa gilgiana/Poa gilgiana_vista.JPG,Poa gilgiana,Poa,True,False,41.0,,Eragrostis mexicana,0.6340172098407655
+501,Poa horridula/Poa horridula_vista.JPG,Poa horridula,Poa,True,False,43.0,,Muhlenbergia peruviana,0.5990733429190783
+502,Polyachurus annuus/Polyachurus annuus_VISTA POLAR.JPG,Polyachurus annuus,Polyachurus,False,False,,,Hypericum silenoides,0.5364588721935634
+503,Polygonum hydropiperoides/Polygonum hydropiperoides_vista.JPG,Polygonum hydropiperoides,Polygonum,False,False,,,Bastardia bivalvis,0.5565068679078236
+504,Polylepis weberbaueri/Polylepis weberbaueri_vista ecuatorial.JPG,Polylepis weberbaueri,Polylepis,True,True,1.0,1.0,Polylepis weberbaueri,0.5774578782365043
+505,Polylepis weberbaueri/Polylepis weberbaueri_vista polar.JPG,Polylepis weberbaueri,Polylepis,True,True,1.0,1.0,Polylepis weberbaueri,0.5774578782365043
+506,Polypogon interruptus/Polypogon interruptus_vista.JPG,Polypogon interruptus,Polypogon,False,False,,,Morus nigra,0.7089868965551178
+507,Presliophytum heucheraefolium/Presliophytum heucheraefolium_vista ecuatorial.JPG,Presliophytum heucheraefolium,Presliophytum,True,True,330.0,333.0,Doliocarpus dentatus,0.6532995946024958
+508,Presliophytum heucheraefolium/Presliophytum heucheraefolium_vista polar.JPG,Presliophytum heucheraefolium,Presliophytum,True,True,248.0,373.0,Paspalum vaginatum,0.5463431168078996
+509,Presliophytum incanum/Presliophytum incanum_vista polar.JPG,Presliophytum incanum,Presliophytum,True,False,235.0,,Mentzelia fendleriana,0.5296524452641123
+510,Prunus persica/Prunus persica_vista polar.JPG,Prunus persica,Prunus,True,False,52.0,,Frankenia chilensis,0.5352818473346534
+511,Prunus serotina/Prunus serotina_vista ecuatorial.JPG,Prunus serotina,Prunus,True,False,84.0,,Dissanthelium brevifolium,0.6714474448663598
+512,Psidium guajava/Psidium guajava_vista ecuatorial.JPG,Psidium guajava,Psidium,True,True,176.0,176.0,Lycium americanum,0.5243882202500734
+513,Psidium guajava/Psidium guajava_vista polar.JPG,Psidium guajava,Psidium,True,True,239.0,239.0,Myrciaria nubia,0.633240575101551
+514,Puya boliviensis/Puya boliviensis_VISTA  (2).JPG,Puya boliviensis,Puya,True,False,5.0,,Aloe vera,0.6269635278092371
+515,Puya ferruginea/Puya ferruginea_VISTA  (2).JPG,Puya ferruginea,Puya,True,False,6.0,,annona muricata,0.6997065881026022
+516,Ranunculus praemorsus/Ranunculus praemorsus_vista.JPG,Ranunculus praemorsus,Ranunculus,False,False,,,Codiaeum variegatum,0.6508415414768753
+517,Relbunium hypocarpium/Relbunium hypocarpium_vista polar.JPG,Relbunium hypocarpium,Relbunium,False,False,,,Trianthema portulacastrum,0.707670820503594
+518,Richardia scabra/Richardia scabra_vista.JPG,Richardia scabra,Richardia,False,False,,,Oxalis megalorrhiza,0.6939696412804788
+519,Ricinus communis/Ricinus communis_vista ecuatorial.JPG,Ricinus communis,Ricinus,False,False,,,CarIca papaya,0.6853001781256859
+520,Rorippa nasturtium/Rorippa nasturtium_VISTA POLAR.JPG,Rorippa nasturtium,Rorippa,False,False,,,Brassica rapa,0.7037732657354774
+521,Rosa canina/Rosa canina_vista ecuatorial.JPG,Rosa canina,Rosa,True,True,2.0,2.0,Dissanthelium brevifolium,0.6531493210901634
+522,Rosa canina/Rosa canina_vista polar.JPG,Rosa canina,Rosa,True,True,2.0,2.0,Calceolaria tripartita,0.6310584808027975
+523,Ruellia floribunda/Ruellia floribunda_VISTA POLAR.JPG,Ruellia floribunda,Ruellia,True,False,1.0,,Ruellia tuberosa,0.5796210566064003
+524,Ruellia tuberosa/Ruellia tuberosa_VISTA POLAR.JPG,Ruellia tuberosa,Ruellia,True,False,1.0,,Ruellia floribunda,0.5796210566064003
+525,Rumex obtusifolius/Rumex obtusifolius_vista ecuatorial.JPG,Rumex obtusifolius,Rumex,True,True,2.0,2.0,Carica candicans,0.7348394371990339
+526,Rumex obtusifolius/Rumex obtusifolius_vista polar.JPG,Rumex obtusifolius,Rumex,True,True,2.0,2.0,Carpobrotus edulis,0.7341560363452123
+527,Saccharum officinarum/Saccharum officinarum_vista.JPG,Saccharum officinarum,Saccharum,False,False,,,Pennisetum purpureum,0.7136871463494872
+528,Sagina apelata/Sagina apelata_VISTA POLAR.JPG,Sagina apelata,Sagina,False,False,,,Drymaria paposana,0.7874335923220948
+529,Salicornia fruticosa/Salicornia fruticosa_VISTA POLAR.JPG,Salicornia fruticosa,Salicornia,False,False,,,Amaranthus spinosus,0.7138490928054048
+530,Salix martiana/Salix martiana_vista polar.JPG,Salix martiana,Salix,False,False,,,Aristida adscensionis,0.7422648128795626
+531,Salvia haenkei/Salvia haenkei_vista ecuatorial.JPG,Salvia haenkei,Salvia,True,True,8.0,111.0,Colletia spinosissima,0.4120868304345979
+532,Salvia haenkei/Salvia haenkei_vista polar.JPG,Salvia haenkei,Salvia,True,True,8.0,112.0,Dicliptera peruviana,0.5298467363174539
+533,Salvia paposana/Salvia paposana_vista polar.JPG,Salvia paposana,Salvia,True,False,4.0,,Hyptis pectinata,0.5856990377808396
+534,Salvia rhombifolia/Salvia rhombifolia_vista ecuatorial.JPG,Salvia rhombifolia,Salvia,True,True,3.0,3.0,Tournefortia microcalyx,0.5688484628738666
+535,Salvia rhombifolia/Salvia rhombifolia_vista polar.JPG,Salvia rhombifolia,Salvia,True,True,1.0,1.0,Salvia rhombifolia,0.5178132824042445
+536,Salvia tubiflora/Salvia tubiflora_vista ecuatorial.JPG,Salvia tubiflora,Salvia,True,True,2.0,4.0,Fortunatia biflora,0.5388750627752469
+537,Salvia tubiflora/Salvia tubiflora_vista polar.JPG,Salvia tubiflora,Salvia,True,True,5.0,8.0,Hyptis pectinata,0.5630750707329016
+538,Salvia revoluta/Salvia revoluta_vista ecuatorial.JPG,Salvia revoluta,Salvia,True,False,1.0,,Salvia tubiflora,0.5219568261426349
+539,Sapindus saponaria/Sapindus saponaria_vista polar.JPG,Sapindus saponaria,Sapindus,False,False,,,Lycopersicon pimpinellifolium,0.7038663144303163
+540,Schefflera ulei/Schefflera ulei_VISTA ECUATORIAL.JPG,Schefflera ulei,Schefflera,True,True,309.0,309.0,Solanum phyllanthum,0.7852185543532727
+541,Schefflera ulei/Schefflera ulei_VISTA POLAR.JPG,Schefflera ulei,Schefflera,True,True,313.0,313.0,Stachytarpheta cayennensis,0.7127781022914716
+542,Schinus molle/Schinus molle_VISTA ECUATORIAL.JPG,Schinus molle,Schinus,True,True,70.0,70.0,Calceolaria tripartita,0.49179502250666296
+543,Schinus molle/Schinus molle_VISTA POLAR.JPG,Schinus molle,Schinus,True,True,117.0,142.0,Solanum pennellii,0.6791546699335227
+544,Schinus terebinthifolia/Schinus terebinthifolia_VISTA POLAR.JPG,Schinus terebinthifolia,Schinus,True,False,49.0,,Casuarina equisetifolia,0.5841048993283929
+545,Schkuhria multiflora var. Aristata/Schkuhria multiflora var. Aristata_VISTA ECUATORIAL.JPG,Schkuhria multiflora var. Aristata,Schkuhria,True,True,29.0,29.0,Siegesbeckia flosculosa,0.7508316309536962
+546,Schkuhria multiflora var. Aristata/Schkuhria multiflora var. Aristata_VISTA POLAR.JPG,Schkuhria multiflora var. Aristata,Schkuhria,True,True,39.0,39.0,Baccharis alnifolia,0.8161636604398461
+547,Scirpus americanus/Scirpus americanus_VISTA.JPG,Scirpus americanus,Scirpus,True,False,10.0,,Cyperus corymbosus,0.6652335842051927
+548,Scirpus pungens/Scirpus pungens_VISTA.JPG,Scirpus pungens,Scirpus,True,False,21.0,,Polypogon interruptus,0.6078541014229181
+549,Scoparia dulcis/Scoparia dulcis_vista ecuatorial.JPG,Scoparia dulcis,Scoparia,True,True,175.0,175.0,Calceolaria ajugoides,0.5778364534922816
+550,Scoparia dulcis/Scoparia dulcis_vista polar.JPG,Scoparia dulcis,Scoparia,True,True,196.0,196.0,Calceolaria dichotoma,0.6145383023803072
+551,Senecio chavanilloensis/Senecio chavanilloensis_VISTA ECUATORIAL.JPG,Senecio chavanilloensis,Senecio,True,False,1.0,,Senecio spinosus,0.7138753411456187
+552,Senecio chiquianensis/Senecio chiquianensis_VISTA ECUATORIAL.JPG,Senecio chiquianensis,Senecio,True,True,1.0,33.0,Senecio chavanilloensis,0.6870019446789336
+553,Senecio chiquianensis/Senecio chiquianensis_VISTA POLAR.JPG,Senecio chiquianensis,Senecio,True,True,4.0,11.0,Grindelia glutinosa,0.8135636269553702
+554,Senecio collinus/Senecio collinus_VISTA ECUATORIAL.JPG,Senecio collinus,Senecio,True,False,17.0,,Gynoxys longistyla,0.8448797852690805
+555,Senecio spinosus/Senecio spinosus_VISTA POLAR (2).JPG,Senecio spinosus,Senecio,True,False,2.0,,Tagetes elliptica,0.7346914522929895
+556,Senecio comosus/Senecio comosus_VISTA POLAR.JPG,Senecio comosus,Senecio,True,False,167.0,,Ophryosporus hoppii,0.638120586161228
+557,Sesuvium portulacastrum/Sesuvium portulacastrum_VISTA POLAR.JPG,Sesuvium portulacastrum,Sesuvium,False,False,,,Nicotiana knightiana,0.6747996051969614
+558,Sida acuta/Sida acuta_vista.JPG,Sida acuta,Sida,True,False,72.0,,Tarasa thyrsoidea,0.4994641547227183
+559,Sida jatrophioides/Sida jatrophioides_exina.JPG,Sida jatrophioides,Sida,True,False,5.0,,Urocarpidium macrocarpum,0.7921618801608705
+560,Sida rhombifolia/Sida rhombifolia_vista.JPG,Sida rhombifolia,Sida,True,False,5.0,,Urocarpidium macrocarpum,0.8307474293713429
+561,Sida spinosa/Sida spinosa_vista.JPG,Sida spinosa,Sida,True,False,1.0,,Sida rhombifolia,0.6493316109371121
+562,Sida paniculata/Sida paniculata_vista.JPG,Sida paniculata,Sida,True,False,29.0,,Cordia poeppigii,0.5153999622288058
+563,Siegesbeckia flosculosa/Siegesbeckia flosculosa_VISTA ECUATORIAL.JPG,Siegesbeckia flosculosa,Siegesbeckia,True,True,52.0,52.0,Simsia dombeyana,0.7952508897247539
+564,Siegesbeckia flosculosa/Siegesbeckia flosculosa_VISTA POLAR.JPG,Siegesbeckia flosculosa,Siegesbeckia,True,True,52.0,52.0,Enydra sessilifolia - CRMP 025,0.6962564358558212
+565,Silene gallica/Silene gallica_VISTA POLAR.JPG,Silene gallica,Silene,False,False,,,Cantua buxifolia,0.5145051930043252
+566,Simaba orinocensis/Simaba orinocensis_vista ecuatorial.JPG,Simaba orinocensis,Simaba,False,False,,,Mentzelia scabra,0.6316153283015038
+567,Simsia dombeyana/Simsia dombeyana_ORNAMENTACION VISTA ECUATORIAL.JPG,Simsia dombeyana,Simsia,True,True,64.0,64.0,Enydra sessilifolia - CRMP 025,0.8413768080421848
+568,Simsia dombeyana/Simsia dombeyana_VISTA POLAR (4).JPG,Simsia dombeyana,Simsia,True,True,63.0,63.0,Heterosperma diversifolium,0.7959014323001312
+569,Siphocampylus tupaeformis var. tupaeformis/Siphocampylus tupaeformis var. tupaeformis_VISTA ECUATORIAL (3).JPG,Siphocampylus tupaeformis var. tupaeformis,Siphocampylus,False,False,,,Nassella asplundii,0.5861430270473659
+570,Sisymbrium llatasii/Sisymbrium llatasii_VISTA POLAR (2).JPG,Sisymbrium llatasii,Sisymbrium,False,False,,,Burdachia prismatocarpa,0.7205718417049496
+571,Solanum americanum/Solanum americanum_vista ecuatorial.JPG,Solanum americanum,Solanum,True,True,14.0,42.0,Rumex obtusifolius,0.6035389925233866
+572,Solanum americanum/Solanum americanum_vista polar.JPG,Solanum americanum,Solanum,True,True,8.0,64.0,Batis maritima,0.7292585454886851
+573,Solanum chiquidenum/Solanum chiquidenum_vista polar.JPG,Solanum chiquidenum,Solanum,True,False,1.0,,Solanum pennellii,0.7347852052224645
+574,Solanum pimpinellifolium/Solanum pimpinellifolium_vista ecuatorial.JPG,Solanum pimpinellifolium,Solanum,True,True,1.0,177.0,Solanum phyllanthum,0.6533245143862042
+575,Solanum pimpinellifolium/Solanum pimpinellifolium_vista polar.JPG,Solanum pimpinellifolium,Solanum,True,True,6.0,239.0,Sapindus saponaria,0.6532466580557245
+576,Solanum corymbosum/Solanum corymbosum_vista ecuatorial.JPG,Solanum corymbosum,Solanum,True,True,1.0,82.0,Solanum kioniotrichum,0.558996759841362
+577,Solanum corymbosum/Solanum corymbosum_vista polar.JPG,Solanum corymbosum,Solanum,True,True,2.0,159.0,Stachytarpheta cayennensis,0.662027174431233
+578,Solanum furcatum/Solanum furcatum_vista polar.JPG,Solanum furcatum,Solanum,True,False,1.0,,Solanum pimpinellifolium,0.608718830172623
+579,Solanum kioniotrichum/Solanum kioniotrichum_vista ecuatorial.JPG,Solanum kioniotrichum,Solanum,True,True,2.0,143.0,Capsicum annuum,0.6932409046480432
+580,Solanum kioniotrichum/Solanum kioniotrichum_vista polar.JPG,Solanum kioniotrichum,Solanum,True,True,2.0,166.0,Stachytarpheta cayennensis,0.6702245296349263
+581,Solanum medians/Solanum medians_vista ecuatorial.JPG,Solanum medians,Solanum,True,True,2.0,2.0,Eragrostis nigricans,0.6353891447329506
+582,Solanum medians/Solanum medians_vista polar.JPG,Solanum medians,Solanum,True,True,12.0,12.0,Urtica urens,0.7251998654395382
+583,Solanum multifidum/Solanum multifidum_vista ecuatorial.JPG,Solanum multifidum,Solanum,True,False,1.0,,Solanum phyllanthum,0.6670437109372713
+584,Solanum pennellii/Solanum pennellii_vista ecuatorial.JPG,Solanum pennellii,Solanum,True,True,1.0,234.0,Solanum multifidum,0.6378286588668284
+585,Solanum pennellii/Solanum pennellii_vista polar.JPG,Solanum pennellii,Solanum,True,True,2.0,268.0,Acnistus arborescens,0.7351304897174106
+586,Solanum phyllanthum/Solanum phyllanthum_vista ecuatorial.JPG,Solanum phyllanthum,Solanum,True,True,2.0,28.0,Schefflera ulei,0.7852185543532727
+587,Solanum phyllanthum/Solanum phyllanthum_vista polar.JPG,Solanum phyllanthum,Solanum,True,True,1.0,33.0,Solanum radicans,0.5717796951642428
+588,Solanum radicans/Solanum radicans_vista ecuatorial.JPG,Solanum radicans,Solanum,True,True,1.0,2.0,Solanum pimpinellifolium,0.6377235886568072
+589,Solanum radicans/Solanum radicans_vista polar.JPG,Solanum radicans,Solanum,True,True,2.0,2.0,Lycium americanum,0.5834392810325058
+590,Sonchus oleraceus/Sonchus oleraceus_VISTA.JPG,Sonchus oleraceus,Sonchus,False,False,,,Achyrocline alata,0.5707949634202955
+591,Spergularia collina/Spergularia collina_VISTA ECUATORIAL.JPG,Spergularia collina,Spergularia,True,False,40.0,,Drymaria paposana,0.5781802655151537
+592,Spergularia congestifolia/Spergularia congestifolia_VISTA POLAR.JPG,Spergularia congestifolia,Spergularia,True,False,28.0,,Capparis avicenniifolia,0.7180609182905411
+593,Spermacoce tenuior/Spermacoce tenuior_vista ecuatorial.JPG,Spermacoce tenuior,Spermacoce,True,True,187.0,187.0,Lycium stenophyllum,0.6732152274425602
+594,Spermacoce tenuior/Spermacoce tenuior_vista polar.JPG,Spermacoce tenuior,Spermacoce,True,True,222.0,222.0,Capparis avicenniifolia,0.665535611006208
+595,Sporobolus virginicus/Sporobolus virginicus_vista.JPG,Sporobolus virginicus,Sporobolus,False,False,,,Celtis dichotoma,0.8390013905462494
+596,Stachys arvensis/Stachys arvensis_vista ecuatorial.JPG,Stachys arvensis,Stachys,True,True,18.0,59.0,Capparis angulata,0.7560128731308557
+597,Stachys arvensis/Stachys arvensis_vista polar.JPG,Stachys arvensis,Stachys,True,True,56.0,56.0,Tecoma sambucifolia,0.5058241079562045
+598,Stachys lamioides/Stachys lamioides_vista ecuatorial.JPG,Stachys lamioides,Stachys,True,False,188.0,,Eragrostis pectinacea,0.9137145747368991
+599,Stachys peruviana/Stachys peruviana_vista polar.JPG,Stachys peruviana,Stachys,True,False,17.0,,Burdachia prismatocarpa,0.6426349472075031
+600,Stachytarpheta cayennensis/Stachytarpheta cayennensis_vista polar.JPG,Stachytarpheta cayennensis,Stachytarpheta,False,False,,,Schefflera ulei,0.7127781022914716
+601,Stenomesson coccineum/Stenomesson coccineum_VISTA ECUATORIAL.JPG,Stenomesson coccineum,Stenomesson,True,False,2.0,,annona muricata,0.6322304554053538
+602,Stenomesson flavum/Stenomesson flavum_ORNAMENTACION.JPG,Stenomesson flavum,Stenomesson,True,False,1.0,,Stenomesson coccineum,0.6314707144377238
+603,Stevia macbridei/Stevia macbridei_VISTA ECUATORIAL.JPG,Stevia macbridei,Stevia,True,True,65.0,76.0,Novenia acaulis,0.8328293275949015
+604,Stevia macbridei/Stevia macbridei_VISTA POLAR.JPG,Stevia macbridei,Stevia,True,True,29.0,57.0,Coreopsis fasciculata,0.7681653836685695
+605,Stevia weberbaueri/Stevia weberbaueri_VISTA ECUATORIAL.JPG,Stevia weberbaueri,Stevia,True,True,199.0,387.0,Lavatera arborea,0.6570935088145907
+606,Stevia weberbaueri/Stevia weberbaueri_VISTA POLAR.JPG,Stevia weberbaueri,Stevia,True,True,17.0,374.0,Baccharis alnifolia,0.7700532798776594
+607,Stipa ichu/Stipa ichu_vista.JPG,Stipa ichu,Stipa,False,False,,,Celtis dichotoma,0.7335452147977155
+608,Symphonia globulifera/Symphonia globulifera_vista ecuatorial.JPG,Symphonia globulifera,Symphonia,False,False,,,Tetragonia vestita,0.43259211574029144
+609,Tabernaemontana juruana/Tabernaemontana juruana_VISTA ECUATORIAL.JPG,Tabernaemontana juruana,Tabernaemontana,False,False,,,Ludwigia nervosa,0.46917807337391476
+610,Tagetes elliptica/Tagetes elliptica_VISTA ECUATORIAL.JPG,Tagetes elliptica,Tagetes,True,True,1.0,1.0,Tagetes elliptica,0.8686130433966301
+611,Tagetes elliptica/Tagetes elliptica_VISTA POLAR.JPG,Tagetes elliptica,Tagetes,True,True,1.0,1.0,Tagetes elliptica,0.8686130433966301
+612,Tagetes multiflora/Tagetes multiflora_VISTA ECUATORIAL.JPG,Tagetes multiflora,Tagetes,True,True,1.0,1.0,Tagetes multiflora,0.8099747855538951
+613,Tagetes multiflora/Tagetes multiflora_VISTA POLAR.JPG,Tagetes multiflora,Tagetes,True,True,1.0,1.0,Tagetes multiflora,0.8099747855538951
+614,Tarasa operculata/Tarasa operculata_vista ecuatorial.JPG,Tarasa operculata,Tarasa,True,False,1.0,,Tarasa thyrsoidea,0.7623576467964888
+615,Tarasa thyrsoidea/Tarasa thyrsoidea_vista ecuatorial.JPG,Tarasa thyrsoidea,Tarasa,True,True,1.0,282.0,Tarasa operculata,0.7623576467964888
+616,Tarasa thyrsoidea/Tarasa thyrsoidea_vista polar.JPG,Tarasa thyrsoidea,Tarasa,True,True,208.0,208.0,Urocarpidium shepardae,0.7611513943469926
+617,Taraxacum officinale/Taraxacum officinale_VISTA (8).JPG,Taraxacum officinale,Taraxacum,False,False,,,Grindelia montana,0.4807635895719107
+618,Tecoma arequipensis/Tecoma arequipensis_VISTA ECUATORIAL.JPG,Tecoma arequipensis,Tecoma,True,True,18.0,23.0,Oxalis lomana,0.6252273376807744
+619,Tecoma arequipensis/Tecoma arequipensis_VISTA POLAR.JPG,Tecoma arequipensis,Tecoma,True,True,57.0,76.0,Capparis crotonoides,0.772021410948821
+620,Tecoma fulva/Tecoma fulva_VISTA ECUATORIAL (1).JPG,Tecoma fulva,Tecoma,True,False,104.0,,Fortunatia biflora,0.6496268526392515
+621,Tecoma sambucifolia/Tecoma sambucifolia_VISTA ECUATORIAL (1).JPG,Tecoma sambucifolia,Tecoma,True,True,48.0,306.0,Myrsine manglilla,0.6690401433035333
+622,Tecoma sambucifolia/Tecoma sambucifolia_VISTA POLAR (2).JPG,Tecoma sambucifolia,Tecoma,True,True,96.0,286.0,Trichocereus chalaensis,0.5759736224688558
+623,Tetragonia crystallina/Tetragonia crystallina_VISTA ECUATORIAL.JPG,Tetragonia crystallina,Tetragonia,True,False,19.0,,Rumex obtusifolius,0.6192169731456997
+624,Tetragonia macrocarpa/Tetragonia macrocarpa_VISTA POLAR.JPG,Tetragonia macrocarpa,Tetragonia,True,False,29.0,,CarIca papaya,0.5732167458594918
+625,Tetragonia ovata/Tetragonia ovata_VISTA POLAR.JPG,Tetragonia ovata,Tetragonia,True,False,17.0,,Cuscuta foetida,0.7280210900222801
+626,Tetragonia vestita/Tetragonia vestita_VISTA ECUATORIAL.JPG,Tetragonia vestita,Tetragonia,True,False,9.0,,Tecoma sambucifolia,0.6256364811570523
+627,Tillandsia latifolia/Tillandsia latifolia_VISTA  (2).JPG,Tillandsia latifolia,Tillandsia,True,False,1.0,,Tillandsia purpurea,0.5017609251513249
+628,Tillandsia purpurea/Tillandsia purpurea_VISTA  (6).JPG,Tillandsia purpurea,Tillandsia,True,False,4.0,,Puya ferruginea,0.6429704622192008
+629,Tinantia erecta/Tinantia erecta_VISTA 1.JPG,Tinantia erecta,Tinantia,False,False,,,annona muricata,0.6413574488973267
+630,Tiquilia conspicua/Tiquilia conspicua_VISTA POLAR (1).JPG,Tiquilia conspicua,Tiquilia,True,False,14.0,,Capparis angulata,0.5304722502454274
+631,Tiquilia dichotoma/Tiquilia dichotoma_VISTA ECUATORIAL.JPG,Tiquilia dichotoma,Tiquilia,True,True,30.0,148.0,Exodeconus maritimus,0.5023645534951963
+632,Tiquilia dichotoma/Tiquilia dichotoma_VISTA POLAR (1).JPG,Tiquilia dichotoma,Tiquilia,True,True,53.0,192.0,Centaurium lomae,0.6120698625170168
+633,Tiquilia grandiflora/Tiquilia grandiflora_VISTA ECUATORIAL (1).JPG,Tiquilia grandiflora,Tiquilia,True,True,2.0,6.0,Tournefortia microcalyx,0.7149670484696246
+634,Tiquilia grandiflora/Tiquilia grandiflora_VISTA POLAR (2).JPG,Tiquilia grandiflora,Tiquilia,True,True,1.0,6.0,Tiquilia litoralis,0.7483899872649663
+635,Tiquilia litoralis/Tiquilia litoralis_VISTA ECUATORIAL (2).JPG,Tiquilia litoralis,Tiquilia,True,True,1.0,3.0,Tiquilia grandiflora,0.6385225464195784
+636,Tiquilia litoralis/Tiquilia litoralis_VISTA POLAR (2).JPG,Tiquilia litoralis,Tiquilia,True,True,1.0,4.0,Tiquilia paronychioides,0.8368628899782681
+637,Tiquilia paronychioides/Tiquilia paronychioides_VISTA ECUATORIAL (1).JPG,Tiquilia paronychioides,Tiquilia,True,True,1.0,3.0,Tiquilia grandiflora,0.6819165643534794
+638,Tiquilia paronychioides/Tiquilia paronychioides_VISTA POLAR (2).JPG,Tiquilia paronychioides,Tiquilia,True,True,1.0,4.0,Tiquilia litoralis,0.8368628899782681
+639,Tournefortia undulata/Tournefortia undulata_VISTA ECUATORIAL.JPG,Tournefortia undulata,Tournefortia,True,False,3.0,,Sisymbrium llatasii,0.6036707822180174
+640,Tournefortia microcalyx/Tournefortia microcalyx_VISTA ECUATORIAL (2).JPG,Tournefortia microcalyx,Tournefortia,True,True,6.0,191.0,Tiquilia litoralis,0.7749472457596525
+641,Tournefortia microcalyx/Tournefortia microcalyx_VISTA POLAR (2).JPG,Tournefortia microcalyx,Tournefortia,True,True,227.0,227.0,Crassula connata,0.7254375227346491
+642,Tourretia lappacea/Tourretia lappacea_VISTA POLAR (1).JPG,Tourretia lappacea,Tourretia,False,False,,,Nicotiana knightiana,0.7012851204307344
+643,Trianthema portulacastrum/Trianthema portulacastrum_ORNAMENTACION ECUATORIAL.JPG,Trianthema portulacastrum,Trianthema,True,True,282.0,282.0,Euphorbia serpens,0.6040822864547474
+644,Trianthema portulacastrum/Trianthema portulacastrum_VISTA POLAR.JPG,Trianthema portulacastrum,Trianthema,True,True,287.0,287.0,Batis maritima,0.8079883651516178
+645,Tribulus longipetalus/Tribulus longipetalus_vista.JPG,Tribulus longipetalus,Tribulus,False,False,,,Balbisia meyeniana,0.6199209640400916
+646,Trichocereus chalaensis/Trichocereus chalaensis_VISTA ECUATORIAL.JPG,Trichocereus chalaensis,Trichocereus,True,True,1.0,1.0,Trichocereus chalaensis,0.5408220768273937
+647,Trichocereus chalaensis/Trichocereus chalaensis_VISTA POLAR.JPG,Trichocereus chalaensis,Trichocereus,True,True,3.0,3.0,Haegeocereus decumbens,0.7371828802431195
+648,Triodanis perfoliata/Triodanis perfoliata_VISTA ECUATORIAL (1).JPG,Triodanis perfoliata,Triodanis,True,True,54.0,54.0,Bouteloua curtipendula,0.5316867748775935
+649,Triodanis perfoliata/Triodanis perfoliata_VISTA POLAR (1).JPG,Triodanis perfoliata,Triodanis,True,True,29.0,29.0,Bacopa salzmannii,0.5010327700478794
+650,Tristerix chodatianus/Tristerix chodatianus_vista polar.JPG,Tristerix chodatianus,Tristerix,True,False,1.0,,Tristerix longebracteatus,0.6470061391559591
+651,Tristerix longebracteatus/Tristerix longebracteatus_vista polar.JPG,Tristerix longebracteatus,Tristerix,True,False,1.0,,Tristerix chodatianus,0.6470061391559591
+652,Triumfetta semitriloba/Triumfetta semitriloba_vista ecuatorial.JPG,Triumfetta semitriloba,Triumfetta,False,False,,,Tetragonia vestita,0.6232221683929547
+653,Trixis cacalioides/Trixis cacalioides_VISTA ECUATORIAL.JPG,Trixis cacalioides,Trixis,True,True,18.0,18.0,Alchornea discolor,0.46081024708384377
+654,Trixis cacalioides/Trixis cacalioides_VISTA POLAR.JPG,Trixis cacalioides,Trixis,True,True,15.0,15.0,Apium graveolens,0.5773251978187917
+655,Tropaeolum hjertingii/Tropaeolum hjertingii_vista polar.JPG,Tropaeolum hjertingii,Tropaeolum,True,False,313.0,,Anagallis arvensis,0.7397375743822827
+656,Tropaeolum majus/Tropaeolum majus_vista ecuatorial.JPG,Tropaeolum majus,Tropaeolum,True,True,25.0,25.0,Brayopsis alpaminae,0.6200216672169683
+657,Tropaeolum majus/Tropaeolum majus_vista polar.JPG,Tropaeolum majus,Tropaeolum,True,True,1.0,25.0,Tropaeolum minus,0.6765742640993909
+658,Tropaeolum minus/Tropaeolum minus_vista polar.JPG,Tropaeolum minus,Tropaeolum,True,False,1.0,,Tropaeolum majus,0.6765742640993909
+659,Tropaeolum tuberosum/Tropaeolum tuberosum_vista ecuatorial.JPG,Tropaeolum tuberosum,Tropaeolum,True,False,9.0,,Apium graveolens,0.690492720480227
+660,Ullucus tuberosus/Ullucus tuberosus_VISTA  (5).JPG,Ullucus tuberosus,Ullucus,False,False,,,Amaranthus dubius,0.6536675722342655
+661,Urocarpidium albiflorum/Urocarpidium albiflorum_vista.JPG,Urocarpidium albiflorum,Urocarpidium,True,False,2.0,,Tarasa thyrsoidea,0.7150069550847653
+662,Urocarpidium mathewsii/Urocarpidium mathewsii_vista.JPG,Urocarpidium mathewsii,Urocarpidium,True,False,1.0,,Urocarpidium peruvianum,0.8730889481981303
+663,Urocarpidium chilense/Urocarpidium chilense_vista.JPG,Urocarpidium chilense,Urocarpidium,True,False,55.0,,Sida acuta,0.4171209819134505
+664,Urocarpidium macrocarpum/Urocarpidium macrocarpum_vista.JPG,Urocarpidium macrocarpum,Urocarpidium,True,False,7.0,,Sida rhombifolia,0.8307474293713429
+665,Urocarpidium peruvianum/Urocarpidium peruvianum_vista.JPG,Urocarpidium peruvianum,Urocarpidium,True,False,1.0,,Urocarpidium mathewsii,0.8730889481981303
+666,Urocarpidium shepardae/Urocarpidium shepardae_vista.JPG,Urocarpidium shepardae,Urocarpidium,True,False,2.0,,Tarasa thyrsoidea,0.7611513943469926
+667,Urtica circularis/Urtica circularis_vista ecuatorial.JPG,Urtica circularis,Urtica,True,True,45.0,45.0,Calceolaria ajugoides,0.61781101632037
+668,Urtica circularis/Urtica circularis_vista polar.JPG,Urtica circularis,Urtica,True,True,19.0,19.0,Phenax hirtus,0.4741020828924852
+669,Urtica urens/Urtica urens_vista.JPG,Urtica urens,Urtica,True,False,84.0,,Eragrostis pectinacea,0.7804721733740566
+670,Valeriana pinnatifida/Valeriana pinnatifida_vista ecuatorial.JPG,Valeriana pinnatifida,Valeriana,True,True,1.0,1.0,Valeriana pinnatifida,0.5789866921445972
+671,Valeriana pinnatifida/Valeriana pinnatifida_vista polar.JPG,Valeriana pinnatifida,Valeriana,True,True,1.0,1.0,Valeriana pinnatifida,0.5789866921445972
+672,Vasquezia oppositifolia/Vasquezia oppositifolia_VISTA POLAR.JPG,Vasquezia oppositifolia,Vasquezia,False,False,,,Chromolaena serratuloides,0.7228625704878573
+673,Verbena clavata/Verbena clavata_vista ecuatorial.JPG,Verbena clavata,Verbena,True,True,80.0,80.0,Stachys arvensis,0.6537460449694863
+674,Verbena clavata/Verbena clavata_vista polar.JPG,Verbena clavata,Verbena,True,True,48.0,75.0,Tiquilia dichotoma,0.5403225351043124
+675,Verbena litoralis/Verbena litoralis_vista polar.JPG,Verbena litoralis,Verbena,True,False,73.0,,Frankenia chilensis,0.6213344507131968
+676,Verbesina saubinetioides/Verbesina saubinetioides_VISTA POLAR.JPG,Verbesina saubinetioides,Verbesina,False,False,,,Jaegeria hirta,0.8131663674436542
+677,Vernonia patens/Vernonia patens_VISTA ECUATORIAL.JPG,Vernonia patens,Vernonia,True,True,30.0,30.0,Heterosperma diversifolium,0.6799926121975498
+678,Vernonia patens/Vernonia patens_VISTA POLAR.JPG,Vernonia patens,Vernonia,True,True,14.0,14.0,Grindelia montana,0.5866606476052523
+679,Viguiera pazensis/Viguiera pazensis_VISTA ECUATORIAL.JPG,Viguiera pazensis,Viguiera,True,False,9.0,,Bidens exigua,0.8749577448836144
+680,Viguiera weberbaueri/Viguiera weberbaueri_VISTA POLAR.JPG,Viguiera weberbaueri,Viguiera,True,False,8.0,,Galinsoga caligensis,0.850348410696987
+681,Virola calophylla/Virola calophylla_vista polar.JPG,Virola calophylla,Virola,False,False,,,Eragrostis pectinacea,0.5879892382729426
+682,Vulpia myuros/Vulpia myuros_vista.JPG,Vulpia myuros,Vulpia,True,False,22.0,,Cynodon dactylon,0.8720223586898748
+683,Vulpia megalura/Vulpia megalura_vista.JPG,Vulpia megalura,Vulpia,True,False,5.0,,Avena sterilis,0.798130045433412
+684,Wedelia latifolia/Wedelia latifolia_VISTA ECUATORIAL.JPG,Wedelia latifolia,Wedelia,True,True,6.0,6.0,Bidens exigua,0.9021550558544138
+685,Wedelia latifolia/Wedelia latifolia_VISTA POLAR.JPG,Wedelia latifolia,Wedelia,True,True,9.0,9.0,Viguiera pazensis,0.8556046715617049
+686,Werneria nubigena/Werneria nubigena_VISTA ECUATORIAL.JPG,Werneria nubigena,Werneria,True,True,55.0,55.0,Gynoxys longistyla,0.717806008180136
+687,Werneria nubigena/Werneria nubigena_VISTA POLAR.JPG,Werneria nubigena,Werneria,True,True,18.0,18.0,Novenia acaulis,0.7266709296322229
+688,Zea mays/Zea mays_vista.JPG,Zea mays,Zea,False,False,,,Siphocampylus tupaeformis var. tupaeformis,0.3933260940281858

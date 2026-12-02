@@ -1,14 +1,4 @@
-"""Acceso a datos (SQLite): metadatos + embeddings + scaler + configuración.
 
-Tablas:
-    imagenes(id, species, family, file_name, rel_path, mask_area)
-    embeddings(image_id, vector)          -- float32, embedding SIN normalizar
-    meta(key, value)                      -- scaler (mean, scale), CropConfig, umbrales, etc.
-
-Similitud: coseno entre vectores estandarizados (StandardScaler ajustado SOLO con la
-referencia y guardado). El coseno está en [-1, 1]; para reportarlo en [0, 1] / % se usa
-    similitud_pct = (coseno + 1) / 2 * 100
-"""
 from __future__ import annotations
 
 import json
@@ -124,7 +114,6 @@ class ReferenceDB:
             return None
         return self._opt_float("umbral_pct")
 
-    # ---- búsqueda
     def transform(self, vec: np.ndarray) -> np.ndarray:
         return (np.asarray(vec, dtype=np.float64) - self.mean) / self.scale
 
